@@ -1,0 +1,8 @@
+olcu,deger
+train_satir,8659
+dev_satir,1034
+train_db_sayisi,146
+dev_db_sayisi,20
+ortak_db,0
+eksik_db,0
+dev_hatali_sql,0
