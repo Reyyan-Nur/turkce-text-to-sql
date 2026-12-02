@@ -1,0 +1,5 @@
+[
+  {"soru_id": 0, "db_yolu": "C:/Users/reyyn/projeler/turkce-text-to-sql/deneme.db", "dogru_sql": "SELECT 1", "zorluk": "easy"},
+  {"soru_id": 1, "db_yolu": "C:/Users/reyyn/projeler/turkce-text-to-sql/deneme.db", "dogru_sql": "SELECT 1", "zorluk": "medium"},
+  {"soru_id": 2, "db_yolu": "C:/Users/reyyn/projeler/turkce-text-to-sql/deneme.db", "dogru_sql": "SELECT 2", "zorluk": "hard"}
+]

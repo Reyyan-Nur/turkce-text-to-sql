@@ -227,3 +227,6 @@ data/*
 
 # Sanal ortam
 .venv/
+
+third_party/
+*.db

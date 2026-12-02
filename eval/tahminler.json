@@ -1,0 +1,5 @@
+[
+  {"soru_id": 0, "model": "ornek-model", "tahmin_sql": "SELECT 1", "giris_token": 100, "cikis_token": 10, "sure": 1.0},
+  {"soru_id": 1, "model": "ornek-model", "tahmin_sql": "SELECT 2", "giris_token": 200, "cikis_token": 20, "sure": 2.0},
+  {"soru_id": 2, "model": "ornek-model", "tahmin_sql": "SELECT 2", "giris_token": 300, "cikis_token": 30, "sure": 3.0}
+]
