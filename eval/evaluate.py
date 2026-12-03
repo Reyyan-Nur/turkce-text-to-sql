@@ -1,10 +1,15 @@
+import sys
 import json
 import argparse
 import sqlite3
 from pathlib import Path
 from collections import defaultdict
+
+sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
+
 from run_sql import run_sql
 from compare import sonuclar_esit_mi, sirali_mi
+from ortak import db_uri, log_oku, son_kayitlar
 
 
 #şimdilik, model seçildiğinde güncellenecek 
@@ -17,17 +22,19 @@ GPU_SAAT_UCRETI = {
 
 
 def soru_dogru_mu(db_yolu, dogru_sql, tahmin_sql):
+    # boş tahmin + boş gold sonucu "[] == []" diye doğru sayılmasın
+    if not tahmin_sql or not tahmin_sql.strip():
+        return False
 
-    conn = sqlite3.connect(f"file:{db_yolu}?mode=ro", uri=True) # salt okunur aç
-    #2 sqli de çalıştırır.
-    dogru = run_sql(conn, dogru_sql)
-    tahmin = run_sql(conn, tahmin_sql)
-    conn.close()
+    conn = sqlite3.connect(db_uri(db_yolu), uri=True)  # salt okunur aç
+    try:  # hata olsa da bağlantı kapansın
+        dogru = run_sql(conn, dogru_sql)   # zaman sınırı run_sql içinde
+        tahmin = run_sql(conn, tahmin_sql)
+    finally:
+        conn.close()
 
-    #2 sqlden biri hata verirse False döndürür
     if not tahmin["ok"] or not dogru["ok"]:
         return False
-    #2side eşitse sonucları karşılaştırır 
     return sonuclar_esit_mi(dogru["rows"], tahmin["rows"], sirali=sirali_mi(dogru_sql))
 
 
@@ -75,6 +82,31 @@ def birlestir(sorular, tahminler):
     return sonuc
 
 
+# DÜZELTME: calistir.py'nin JSONL logunu evaluate'in beklediği kayıt biçimine çevirir
+def logdan_kayitlar(log_yolu, db_kok):
+    kayitlar, hatali = [], 0
+    for k in son_kayitlar(log_oku(log_yolu)):
+        if k["hata"]:  # API/bağlantı hatası modelin suçu değil -> sayma, uyar
+            hatali += 1
+            continue
+        kayitlar.append({
+            "soru_id": k["soru_id"],
+            "model": k["model"],
+            "zorluk": k.get("zorluk") or "bilinmiyor",
+            "db_yolu": str(Path(db_kok) / k["db_id"] / f"{k['db_id']}.sqlite"),
+            "dogru_sql": k["gold_sql"],
+            "tahmin_sql": k["tahmin_sql"],
+            "giris_token": k["girdi_token"],
+            "cikis_token": k["cikti_token"],
+            "sure": k["sure_sn"],
+            "maliyet": k["maliyet_usd"],  # ortak.py zaten hesapladı
+        })
+    if hatali:
+        print(f"UYARI: {hatali} soru hata aldığı için değerlendirilmedi. "
+              f"calistir.py'yi aynı komutla tekrar çalıştırıp tamamla.\n")
+    return kayitlar
+
+
 def sql_normalize(sql):
     """Exact Match için basit normalizasyon: küçük harf, fazla boşluk ve ; temizle."""
     return " ".join(sql.lower().replace(";", " ").split())
@@ -97,7 +129,9 @@ def degerlendir(kayitlar):
     for k in kayitlar:
         k["ex"] = soru_dogru_mu(k["db_yolu"], k["dogru_sql"], k["tahmin_sql"])
         k["em"] = sql_normalize(k["dogru_sql"]) == sql_normalize(k["tahmin_sql"])
-        k["maliyet"] = maliyet_hesapla(k)
+        if "maliyet" not in k:  # DÜZELTME: logdan geldiyse hazır maliyeti ezme
+            k["maliyet"] = maliyet_hesapla(k)
+
 
     #eklenen yerlerin yüzdelerini hesaplama:
     #sum doğru sayısını verir. 
@@ -163,12 +197,22 @@ if __name__ == "__main__":
     ap = argparse.ArgumentParser()
     ap.add_argument("--sorular", default=str(Path(__file__).parent / "sorular.json"))
     ap.add_argument("--tahmin", help="tahmin dosyası (json)")
+    ap.add_argument("--log", help="calistir.py'nin ürettiği JSONL log")          # DÜZELTME
+    ap.add_argument("--db-kok", help="--log ile birlikte: veritabanı klasörü")  # DÜZELTME
     ap.add_argument("--saglama", action="store_true", help="doğru SQL'lerle EX=%%100 testi")
     ap.add_argument("--test", action="store_true", help="eski küçük testler")
     args = ap.parse_args()
 
+
     if args.test:
         kendi_testim()
+    elif args.log:  # DÜZELTME: gerçek koşu sonuçlarını değerlendir
+        if not args.db_kok:
+            ap.error("--log ile birlikte --db-kok vermelisin")
+        kayitlar = logdan_kayitlar(args.log, args.db_kok)
+        if not kayitlar:
+            ap.error("logda değerlendirilecek hatasız kayıt yok")
+        rapor_yazdir(degerlendir(kayitlar))
     else:
         sorular = sorulari_oku(args.sorular)
         if args.saglama:
@@ -177,7 +221,7 @@ if __name__ == "__main__":
             tahminler = sorulari_oku(args.tahmin)
             rapor_yazdir(degerlendir(birlestir(sorular, tahminler)))
         else:
-            ap.error("--saglama veya --tahmin vermelisin")
+            ap.error("--saglama, --tahmin veya --log vermelisin")
 
 #db = r"C:\Users\reyyn\projeler\turkce-text-to-sql\deneme.db"
  #   print(soru_dogru_mu(db, "SELECT 1", "SELECT 1"))  # True
