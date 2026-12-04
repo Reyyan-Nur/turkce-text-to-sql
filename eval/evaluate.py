@@ -1,4 +1,5 @@
 import sys
+import csv 
 import json
 import argparse
 import sqlite3
@@ -155,6 +156,22 @@ def degerlendir(kayitlar):
     }
 
 
+# YENİ: degerlendir() her kayda "ex" ekledikten sonra çağrılır.
+# Her soru için tek satır yazar: hangi soru, zorluğu ne, model doğru mu bildi.
+# oracle.py bu dosyayı okuyup küçük/büyük modeli soru soru karşılaştırır.
+def detay_yaz(kayitlar, yol):
+    with open(yol, "w", newline="", encoding="utf-8") as f:
+        yazici = csv.DictWriter(f, fieldnames=["soru_id", "hardness", "dogru"])
+        yazici.writeheader()
+        for k in kayitlar:
+            yazici.writerow({
+                "soru_id": k["soru_id"],
+                "hardness": k["zorluk"],
+                "dogru": int(k["ex"]),  # True/False -> 1/0
+            })
+    print(f"\nSoru bazında sonuçlar yazıldı: {yol}")
+
+
 def rapor_yazdir(sonuc):
     g = sonuc["genel"]
     print(f"Soru sayısı : {g['soru_sayisi']}")
@@ -185,7 +202,6 @@ def saglama(sorular):
 
 
 def kendi_testim():
-    """Eski deneme bloğun (sorular_eski.json ile)."""
     db = r"C:\Users\reyyn\projeler\turkce-text-to-sql\deneme.db"
     print(soru_dogru_mu(db, "SELECT 1", "SELECT 1"))  # True
     print(soru_dogru_mu(db, "SELECT 1", "SELECT 2"))  # False
@@ -197,8 +213,9 @@ if __name__ == "__main__":
     ap = argparse.ArgumentParser()
     ap.add_argument("--sorular", default=str(Path(__file__).parent / "sorular.json"))
     ap.add_argument("--tahmin", help="tahmin dosyası (json)")
-    ap.add_argument("--log", help="calistir.py'nin ürettiği JSONL log")          # DÜZELTME
-    ap.add_argument("--db-kok", help="--log ile birlikte: veritabanı klasörü")  # DÜZELTME
+    ap.add_argument("--log", help="calistir.py'nin ürettiği JSONL log")         
+    ap.add_argument("--db-kok", help="--log ile birlikte: veritabanı klasörü")  
+    ap.add_argument("--detay", help="--log ile birlikte: soru bazında doğru/yanlış CSV yolu")
     ap.add_argument("--saglama", action="store_true", help="doğru SQL'lerle EX=%%100 testi")
     ap.add_argument("--test", action="store_true", help="eski küçük testler")
     args = ap.parse_args()
@@ -212,7 +229,11 @@ if __name__ == "__main__":
         kayitlar = logdan_kayitlar(args.log, args.db_kok)
         if not kayitlar:
             ap.error("logda değerlendirilecek hatasız kayıt yok")
-        rapor_yazdir(degerlendir(kayitlar))
+        sonuc = degerlendir(kayitlar)
+        rapor_yazdir(sonuc)
+        if args.detay:        
+            detay_yaz(kayitlar, args.detay)
+
     else:
         sorular = sorulari_oku(args.sorular)
         if args.saglama:
@@ -222,18 +243,3 @@ if __name__ == "__main__":
             rapor_yazdir(degerlendir(birlestir(sorular, tahminler)))
         else:
             ap.error("--saglama, --tahmin veya --log vermelisin")
-
-#db = r"C:\Users\reyyn\projeler\turkce-text-to-sql\deneme.db"
- #   print(soru_dogru_mu(db, "SELECT 1", "SELECT 1"))  # True
-  #  print(soru_dogru_mu(db, "SELECT 1", "SELECT 2"))  # False
-   # print(soru_dogru_mu(db, "SELECT 1", "SELEC 1"))   # False
-    #print(soru_dogru_mu(db, "SELEC 1", "SELECT 1"))   # False
-    
-    #klasor = Path(__file__).parent       # bu .py dosyasının klasörü
-   # sorular_yolu = klasor / "sorular.json"   # / işareti yolu birleştirir
-    #sorular = sorulari_oku(sorular_yolu)
-#    print(ex_hesapla(sorular))  # beklenen: 66.66...
-#
- #   print(ortalama(sorular, "giris_token"))   # 200.0
-  #  print(ortalama(sorular, "cikis_token"))   # 20.0
-   # print(ortalama(sorular, "sure"))          # 2.0 
