@@ -59,10 +59,12 @@ sema_onbellek = {}  # aynı veritabanının şemasını her soruda tekrar okuma
 hata_sayisi = 0
 for i, s in enumerate(kalan, 1):
     db = s["db_id"]
-    if db not in sema_onbellek:
-        sema_onbellek[db] = sema_getir(os.path.join(a.db_kok, db, f"{db}.sqlite"))
+    tablo = s.get("tablo") or None          # TURSpider'da bu sütun yok -> None -> tüm şema
+    anahtar = (db, tablo)
+    if anahtar not in sema_onbellek:
+        sema_onbellek[anahtar] = sema_getir(os.path.join(a.db_kok, db, f"{db}.sqlite"), tablo)
 
-    sonuc = model_cagir(a.model, s["question"], sema_onbellek[db])
+    sonuc = model_cagir(a.model, s["question"], sema_onbellek[anahtar])
     log_yaz(cikti, {
         "soru_id": s["soru_id"], "model": a.model, "veri": veri_adi,
         "db_id": db, "zorluk": s.get("hardness", ""), "soru": s["question"],

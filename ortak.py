@@ -42,18 +42,24 @@ def db_uri(db_yolu):
 
 
 # 2) ŞEMA: veritabanındaki CREATE TABLE ifadelerini olduğu gibi al
-def sema_getir(db_yolu):
-    if not os.path.exists(db_yolu):  
+#    tablo verilirse sadece o tablonun şeması (TUR2SQL: her soru tek tabloya ait)
+def sema_getir(db_yolu, tablo=None):
+    if not os.path.exists(db_yolu):
         raise FileNotFoundError(f"Veritabanı bulunamadı: {db_yolu}")
+    sorgu = ("SELECT sql FROM sqlite_master "
+             "WHERE type='table' AND sql IS NOT NULL "
+             "AND name NOT LIKE 'sqlite_%'")
+    parametre = ()
+    if tablo:
+        sorgu += " AND name = ?"
+        parametre = (tablo,)
     con = sqlite3.connect(db_uri(db_yolu), uri=True)
     try:
-        satirlar = con.execute(
-            "SELECT sql FROM sqlite_master "
-            "WHERE type='table' AND sql IS NOT NULL "
-            "AND name NOT LIKE 'sqlite_%'"  
-        ).fetchall()
+        satirlar = con.execute(sorgu, parametre).fetchall()
     finally:
         con.close()
+    if not satirlar:
+        raise ValueError(f"Şema boş (tablo={tablo}): {db_yolu}")
     return "\n\n".join(s[0].strip() + ";" for s in satirlar)
 
 
