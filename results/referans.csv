@@ -1,0 +1,11 @@
+model,veri,zorluk,ex,kaynak
+GPT-3.5 Turbo,turspider_dev,hepsi,55.99,Kanburoğlu & Tek 2024 (IEEE Access)
+GPT-4,turspider_dev,hepsi,57.25,Kanburoğlu & Tek 2024 (IEEE Access)
+TrendyolSQL (fine-tuned),turspider_dev,hepsi,25.04,Kanburoğlu & Tek 2024 (IEEE Access)
+SambaLingoSQL (fine-tuned),turspider_dev,hepsi,30.65,Kanburoğlu & Tek 2024 (IEEE Access)
+TurkcellSQL (fine-tuned),turspider_dev,hepsi,58.22,Kanburoğlu & Tek 2024 (IEEE Access)
+GPT-4 + CoF,turspider_dev,hepsi,59.57,Kanburoğlu & Tek 2024 (IEEE Access)
+TurkcellSQL + CoF,turspider_dev,hepsi,60.05,Kanburoğlu & Tek 2024 (IEEE Access)
+MoAF,turspider_dev,hepsi,60.63,Kanburoğlu & Tek 2025 (SIU)
+SQLNet,tur2sql_test,hepsi,40.19,Kanburoğlu & Tek 2023 (UBMK)
+ChatGPT,tur2sql_test,hepsi,98.38,Kanburoğlu & Tek 2023 (UBMK)

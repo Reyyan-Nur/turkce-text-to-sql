@@ -1,0 +1,9 @@
+veri,model,easy,medium,hard,extra,hepsi
+tur2sql_test,gpt4om,,,,,97.4
+tur2sql_test,oracle,,,,,97.8
+tur2sql_test,qwen,,,,,88.9
+turspider_dev,gpt4om,78.2,63.0,48.9,38.0,60.3
+turspider_dev,llama,50.4,31.2,16.1,18.7,31.2
+turspider_dev,oracle,81.5,66.4,51.7,42.8,63.7
+turspider_dev,qwen,57.7,29.1,20.1,12.0,31.7
+turspider_train,qwen,52.3,28.1,23.8,24.7,32.0
