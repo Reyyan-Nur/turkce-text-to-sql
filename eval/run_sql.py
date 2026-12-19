@@ -4,6 +4,7 @@ import time
 def run_sql(conn,sql, sure_siniri=10): #CONN db baglantısı,dışardan alınır. aynı baglantıyla birkaç sorgu çalıştırabilir.
     baslangic_=time.monotonic() # başlangıç zamanını alır, her sorguda sıfırdan başlar
 
+    #zaman asimi sonsuz donguye giren işlemi durdurur.
     def sure_kontrol():
         gecen_sure=time.monotonic()-baslangic_ # geçen süreyi hesapla
         if gecen_sure>sure_siniri:
