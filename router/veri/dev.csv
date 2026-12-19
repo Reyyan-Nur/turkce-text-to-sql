@@ -1,0 +1,1035 @@
+soru_id,soru,hardness,etiket
+0,Kaç tane şarkıcımız var?,easy,1
+1,Toplam şarkıcı sayısı nedir?,easy,1
+2,"Yaşlıdan gence doğru sıralanmış bir şekilde tüm şarkıcıların isim, ülke ve yaşlarını göster.",medium,1
+3,"Azalan yaş sırasıyla bütün şarkıcıların ismi, ülkesi ve yaşları nelerdir?",medium,1
+4,"Fransa'daki bütün şarkıcıların ortalama, minimum ve maksimum yaşları nelerdir?",medium,0
+5,"Fransız şarkıcıların ortalama, minimım ve maksimum yaşları nelerdir?",medium,1
+6,En genç şarkıcının şarkısının ismi ve çıkış tarihini göster.,medium,1
+7,En genç şarkıcının bütün şarkılarının isimleri ve çıkış yılları nelerdir?,medium,1
+8,20 yaş ve üzeri şarkıcıların olduğu farklı ülkeler hangileridir?,easy,1
+9,Yaşı 20'den fazla olan şarkıcıların olduğu ülkeler hangileridir?,easy,1
+10,Bütün ülkeleri ve her ülkedeki şarkıcı sayısını göster.,medium,1
+11,Her ülkeden kaç şarkıcı var?,medium,1
+12,Şarkıcısının yaşı ortalamanın üstünde olan bütün şarkıları listele.,hard,1
+13,Ortalamadan daha yaşlı olan şarkıcıların bütün şarkı isimleri nelerdir?,hard,1
+14,Kapasitesi 5000 ve 10000 arasında olan bütün stadyumların konumları ve isimlerini göster.,medium,0
+15,Kapasitesi 5000 ve 10000 arasında olan bütün stadyumların ismi ve konumu nedir?,medium,0
+16,Bütün stadyumların maksimum kapasitesi ve ortalaması nelerdir?,medium,1
+17,Stadyumların ortalama ve maksimum kapasiteleri nelerdir?,medium,1
+18,En yüksek ortalama katılıma sahip stadyumun ismi ve kapasitesi nedir?,medium,0
+19,En yüksek ortalama katılıma sahip stadyumun ismi ve kapasitesi nedir?,medium,0
+20,2014 veya 2015 yılında kaç konser vardır?,medium,1
+21,2014 veya 2015 yılında kaç tane konser gerçekleşti?,medium,1
+22,Stadyum ismini ve her stadyumdaki konser sayısını göster.,medium,0
+23,Stadyumlarda kaçar konser yapılıyor?,medium,1
+24,2014 yılı ve sonrasında en çok konser gerçekleşen stadyumun ismini ve kapasitesini göster.,extra,1
+25,2013 sonrası en fazla konser yapılmış stadyumun ismi ve kapasitesi nedir?,extra,0
+26,En çok konser yapılan yıl hangisidir?,hard,1
+27,En çok konserin yapıldığı yıl hangisidir?,hard,1
+28,Konser yapılmamış bütün stadyumları göster.,hard,1
+29,Konser olmayan stadyumların isimleri nelerdir?,hard,0
+30,40 yaş üstü ve 30 yaş altı şarkıcıların olduğu ülkeleri göster.,hard,1
+31,2014'te konser yapılmış stadyumlar dışındaki bütün stadyumların isimlerini göster.,hard,0
+32,2014'te konser yapılmamış olan stadyumların isimleri nelerdir?,hard,0
+33,Bütün konserlerin ismini ve temalarını ve her konserdeki şarkıcı sayısını göster.,medium,1
+34,"Her konserin ismi, teması ve şarkıcı sayısı nelerdir?",medium,0
+35,Her şarkıcı için şarkıcı ismini ve konser sayılarını listele.,medium,1
+36,Her kişi için şarkıcı ismi ve konser sayısı nelerdir?,medium,1
+37,2014 yılındaki konserlerin tüm şarkıcı isimlerini listele.,hard,1
+38,2014'te konser veren şarkıcıların isimleri nelerdir?,hard,1
+39,İsminde '%Hey%' geçen şarkıya sahip şarkıcının ismi ve ülkesi nedir?,medium,1
+40,Şarkılarının başlıklarında 'Hey' kelimesi olan bütün şarkıcıların isimleri ve ülkeleri nelerdir?,medium,0
+41,2014 ve 2015 yıllarında konser gerçekleşen stadyumların isimlerini ve konumlarını bulun.,extra,1
+42,2014 ve 2015 yıllarında konser gerçekleşmiş stadyumların ismileri ve konumları nerelerdir?,extra,1
+43,En yüksek kapasiteye sahip stadyumda yapılmış konser sayısını bul.,hard,0
+44,En yüksek kapasiteli stadyumda gerçekleşen konser sayısı nedir?,hard,0
+45,Ağırlığı 10'dan fazla olan evcil hayvan sayısını bul.,easy,0
+46,Kaç tane evcil hayvanın ağırlığı 10'dan yüksektir?,easy,0
+47,En genç köpeğin ağırlığını bul.,medium,0
+48,En genç köpeğin ağırlığı ne kadardır?,medium,0
+49,Her evcil hayvan türünün maksimum ağırlığını bul. Maksimum ağırlık ile evcil hayvan türünü listele.,medium,1
+50,Her tip evcil hayvan için maksimum ağırlığı ve türü listele.,medium,0
+51,20 yaşından büyük öğrencilerin sahip olduğu evcil hayvan sayısını bul.,medium,0
+52,Evcil hayvanlardan kaç tanesi 20 yaşından daha büyük olan öğrenciler tarafından sahiplenmiştir?,medium,0
+53,Kız öğrenciler tarafından yetiştirilen köpek sayısını bul (cinsiyet K).,hard,1
+54,Kız öğrenciler tarafından kaç tane köpek yetiştiriliyor?,hard,1
+55,Farklı evcil hayvan türlerinin sayısını bul.,easy,0
+56,Kaç farklı evcil hayvan türü var?,easy,0
+57,Kedi veya köpek sahibi olan öğrencilerin ilk ismini bul.,extra,1
+58,Evcil hayvan olarak kediye veya köpeğe sahip öğrencilerin ilk isimleri nelerdir?,extra,1
+59,Köpek ve kedisi olan öğrencilerin ismini bul.,extra,0
+60,Hem kedisi hem de köpeği olan öğrencilerin ilk isimleri nelerdir?,extra,0
+61,Evcil kedisi olmayan öğrencilerin anadalı ve yaşı nelerdir?,extra,1
+62,Evcil kedisi olmayan öğrenciler hangi bölümde okuyorlar ve kaç yaşındalar?,extra,1
+63,Kedisi olmayan öğrencilerin öğrenci numarasını bul.,hard,1
+64,Evcil kedisi olmayan öğrencilerin numaraları nelerdir?,hard,1
+65,Köpeği olan ama kedisi olmayan bütün öğrencilerin ilk ismi nedir?,extra,1
+66,Köpeği olan ama kedisi olmayan bütün öğrencilerin ilk ismi nedir?,extra,1
+67,En genç evcil hayvanın türünü ve ağırlığını bul.,medium,0
+68,En genç evcil hayvanın türü ve ağırlığı nedir?,medium,1
+69,1 yaşından büyük olan bütün evcil hayvanların evcil hayvan numarası ve ağırlığını bul.,medium,0
+70,1 yaşından büyük bütün evcil hayvanların numarasını ve ağırlığı nelerdir?,medium,0
+71,Her evcil hayvan türünün ortalama ve maksimum yaşını bul.,medium,1
+72,Her evcil hayvan türünün ortalama ve maksimum yaşı nedir?,medium,1
+73,Her evcil hayvan türünün ortalama ağırlığını bul.,medium,1
+74,Her tür evcil hayvan için ortalama ağırlık nedir?,medium,1
+75,Evcil hayvana sahip öğrencilerin adları ve yaşlarını bul.,medium,1
+76,Evcil hayvana sahip öğrencilerin farklı ilk isimleri ve yaşları nelerdir?,medium,1
+77,Soyadı 'Smith' olan öğrencinin sahip olduğu evcil hayvanın evcil hayvan numarasını bul.,medium,0
+78,Soyadı 'Smith' olan öğrencinin sahip olduğu evcil hayvanın evcil hayvan numarası nedir?,medium,0
+79,Herhangi bir evcil hayvana sahip öğrencilerin evcil hayvan sayısını ve öğrenci numarasını bul.,medium,0
+80,Evcil hayvanı olan öğrencilerin kaçar evcil hayvanı var? İsim yerine numaralarını listele.,medium,0
+81,Birden fazla evcil hayvana sahip öğrencinin ilk ismini ve cinsiyetini bul.,medium,1
+82,Birden fazla evcil hayvana sahip öğrencilerin ilk isimleri ve cinsiyetleri nelerdir?,medium,1
+83,Kedisi 3 yaşında olan öğrencinin soyadını bul.,hard,1
+84,Kedisi 3 yaşında olan öğrencinin soyadı nedir?,hard,1
+85,Evcil hayvana sahip olmayan öğrencilerin ortalama yaşını bul.,extra,0
+86,Evcil hayvana sahip olmayan öğrencilerin ortalama yaşı kaçtır?,extra,1
+87,Kaç tane kıta var?,easy,0
+88,Kıta sayısı kaçtır?,easy,0
+89,"Her kıta kaç ülkeye sahip? Kıta numarası, kıta ismi ve ülke sayısını listele.",medium,1
+90,"Her kıta için numarasını, ismini ve kaç tane ülkesi olduğunu listele.",medium,1
+91,Kaç tane ülke listelenmiştir?,easy,1
+92,Kaç tane ülke var?,easy,1
+93,"Her araba imalatçısı kaç tane model üretiyor? İmalatçının tam ismini, imalatçı numarasını ve ürettiği model sayısını listele.",medium,1
+94,"Her araba imalatçısının tam ismi, numarası ve ürettiği model sayısı nedir?",medium,0
+95,Hangi model araba en az beygir güzüne sahip?,hard,1
+96,En az beygir gücüne sahip arabanın modeli nedir?,hard,1
+97,Ortalama ağırlığın altında ağırlığa sahip araba modelini bul.,extra,1
+98,Ortalamadan daha küçük ağırlığa sahip olan arabanın modeli nedir?,extra,1
+99,1970 yılında araba üretmiş araba imalatçılarının ismini bul.,extra,1
+100,1970'de araba üretmiş farklı araba imalatçılarının isimleri nelerdir?,extra,1
+101,En erken yılda üretilen arabaların yapım ve üretim zamanlarını bul?,extra,1
+102,En erken yılda araba üreten araba imalatçısının ismi nedir ve hangi yıldaydı?,extra,1
+103,1980 sonrasında üretilen farklı araba modelleri nelerdir?,hard,1
+104,1980 sonrasında üretilen arabaların farklı modelleri nelerdir?,hard,1
+105,Her kıtada kaç araba imalatçısı var? Kıta ismi ve sayıyı listele.,hard,1
+106,Her kıtanın ismi nedir ve her kıtada kaç tane araba imalatçısı vardır?,hard,1
+107,Hangi ülkeler en çok araba imalatçısına sahip? Ülke ismini listele.,extra,1
+108,En çok araba imalatçısının olduğu ülkenin ismi nedir?,extra,1
+109,Her bir imalatçı kaç tane araba modeli üretmektedir? Sadece sayısını ve imalatçının tam ismini listeleyin.,medium,1
+110,Her imalatçı tarafından üretilen araba modeli sayısı ve her bir imalatçının kimliği ve ismi nedir?,medium,1
+111,AMC Hornet Sportabout modelinin ivmesi nedir?,medium,1
+112,AMC Hornet Sportabout'un ne kadar ivmeleniyor?,medium,1
+113,Fransa'da kaç araba imalatçısı vardır?,medium,1
+114,Fransa'daki araba imalatçılarının sayısı nedir?,medium,1
+115,ABD'de kaç tane araba modeli üretilmektedir?,hard,1
+116,ABD'de üretilen araba modellerinin sayısı kaçtır?,hard,1
+117,4 silindirli araçların ortalama galon başı mili nedir?,easy,0
+118,Dört silindirli arabaların ortalama galon başına mili nedir?,easy,0
+119,1974'te üretilmiş ve 8 silindirli en küçük arabanın ağırlığı nedir?,medium,1
+120,1974'te üretilmiş ve 8 silindirli olan arabaların minimum ağırlığı nedir?,medium,0
+121,Bütün imalatçılar ve modeller nelerdir?,medium,1
+122,İmalatçılar ve modeller nelerdir?,medium,1
+123,En az bir araba imalatçısı olan ülkeler hangileridir? İsmini ve ülke numarasını listele.,medium,1
+124,En az bir tane araba imalatçısına sahip ülkelerin isimleri ve numaraları nelerdir?,medium,1
+125,Beygir gücü 150'den fazla olan arabaların sayısı kaçtır?,easy,0
+126,Beygir gücü 150'den büyük olan arabaların sayısı nedir?,easy,0
+127,Her yıl arabaların ortalama ağırlıkları nelerdir?,medium,1
+128,Her yıl için arabaların ortalama ağırlık ve yılı nedir?,medium,1
+129,En az 3 araba imalatçısı olan Avrupa'daki ülkeler nelerdir?,extra,1
+130,En az 3 tane imalatçıya sahip Avrupa ülkelerinin isimleri nelerdir?,extra,1
+131,3 silindirli araba modellerinin maksimum beygir gücü ve modeli nedir?,extra,1
+132,3 silindirli modeller için en büyük beygir gücü miktarı nedir ve hangi modeldir?,extra,1
+133,"Hangi model benzinden en fazla tasarruf eder? Başka bir deyişle, maksimum galon başına mile sahiptir.",hard,1
+134,Hangi araba modeli en yüksek galon başına mile sahiptir?,hard,1
+135,1980 öncesindeki arabaların ortalama beygir gücü nedir?,easy,1
+136,1980 öncesinde üretilmiş bütün arabaların ortalama beygiri nedir?,easy,1
+137,Volvo model arabalar için ortalama motor hacmi nedir?,medium,1
+138,Bütün Volvo'lar için inç küp cinsinden motor hacim ortalaması nedir?,medium,1
+139,Farklı silindir sayıları için maksimum ivmeleri nelerdir?,medium,1
+140,Farklı silindirler için en yüksek ivme nedir?,medium,1
+141,Hangi marka en çok araba versiyonuna(modeline) sahiptir?,hard,1
+142,En çok farklı versiyonlara sahip marka hangisidir?,hard,0
+143,Kaç arabanın 4'ten fazla silindiri var?,easy,0
+144,4'ten fazla silindire sahip arabaların sayısı nedir?,easy,0
+145,1980'de kaç tane araba üretilmiştir?,easy,1
+146,1980'de kaç araba üretilmiştir?,easy,1
+147,Tam ismi American Motor Company olan imalatçı tarafından kaç tane araba modeli üretildi?,medium,1
+148,American Motor Company tarafından üretilen araba modeli sayısı nedir?,medium,1
+149,Hangi imalatçılar 3'ten fazla araba modeli tasarlamıştır? İsim ve numaralarını listele.,medium,1
+150,3'ten fazla modeli olan bütün imalatçıların ismi ve imalatçı numarası nedir?,medium,1
+151,General Motors tarafından üretilen veya ağırlığı 3500'den fazla olan farklı modeller hangileridir?,extra,1
+152,General Motors tarafından üretilen veya ağırlığı 3500'den fazla olan farklı modeller nelerdir?,extra,1
+153,Ağırlığı 3000'den az ve 4000'den fazla olmayan arabalar hangi yıllarda üretildi?,easy,1
+154,Ağırlığı 3000'den fazla ve 4000'den az olan araba üretildiği farklı yıllar nelerdir?,easy,1
+155,En yüksek ivmeye sahip olan arabanın beygir gücü nedir?,medium,1
+156,En yüksek ivmesi olan arabanın beygir gücü nedir?,medium,1
+157,"Volvo modeli için, en az ivmeye sahip arabanın kaç tane silindiri vardır?",extra,1
+158,"Bir volvo modeli için, en az ivmeli modelin kaç silindiri vardır?",extra,1
+159,Beygir gücü en fazla olan arabadan daha fazla ivmeye sahip kaç araba vardır?,hard,1
+160,En fazla beygire sahip arabadan daha fazla ivmeye sahip arabaların sayısı nedir?,hard,1
+161,Kaç ülkenin 2'den fazla araba imalatçısı var?,medium,1
+162,2 taneden fazla araba imalatçısına sahip ülkelerin sayısı nedir?,medium,1
+163,Kaç tane arabanın silindir sayısı 6'dan fazladır?,easy,0
+164,6'dan fazla silindiri olan araba sayısı kaçtır?,easy,0
+165,4 silindirli arabalar arasında hangi markanın beygir gücü en fazladır?,extra,1
+166,Bütün 4 silindirli araçlar arasında en fazla beygire sahip model nedir?,extra,1
+167,En az beygir gücüne sahip olan araçlardan hangilerinin 3'ten fazla silindiri yoktur? Model numaralarını ve isimlerini listele.,extra,1
+168,Minimum beygir gücüne sahip olmayan arabaların arasından 4 silindirden az olanların model numaraları ve isimleri nelerdir?,extra,1
+169,1980'den önce üretilen veya 8 silindire sahip araçların maksimum galon başına mili nedir?,medium,1
+170,1980'den önce üretilen veya 8 silindiri olan arabaların maksimum galon başına mili nedir?,medium,0
+171,3500'den hafif olan ama Ford Motor Company tarafından üretilmemiş modeller hangileridir?,extra,1
+172,Ford Motor Company tarafından üretilmeyip 3500'den hafif olan farklı araba modelleri hangileridir?,extra,1
+173,Hiçbir araba imalatçısı olmayan ülkelerin isimleri nelerdir?,hard,1
+174,Araba imalatçısı olmayan ülkelerin isimleri nelerdir?,hard,1
+175,3 arabadan fazla ve en az 2 model üreten araba imalatçıları hangileridir? Numaralarını ve imalatçıları listeleyin.,extra,1
+176,En az 2 model ve 3'ten fazla araba üreten araba imalatçılarının numaraları ve imalatçıları nedir?,extra,1
+177,3 taneden fazla araba imalatçısı olan veya 'fiat' modeli üreten ülkelerin numaraları ve isimleri nelerdir?,extra,1
+178,Fiat modeli üreten veya 3 tane araba imalatçısı bulunduran bütün ülkelerin numaraları ve isimleri nelerdir?,extra,1
+179,JetBlue Airways hangi ülkeye bağlıdır?,easy,1
+180,Jetblue Airways hangi ülkeye bağlıdır?,easy,1
+181,"""JetBlue Airways"" hava yolunun kısaltması nedir?",easy,0
+182,Hangi kısaltma JetBlue Airways'e tekabül etmektedir?,easy,1
+183,"""ABD"" içindeki bütün hava yolları ve kısaltmalarını listeleyin.",medium,1
+184,ABD'deki hava yollarının isimleri ve kısaltmaları nedir?,medium,0
+185,Anthony şehrindeki havalimanı kodu ve ismini listele.,medium,1
+186,Anthony şehrine karşılık gelen havaalanı kodu ve ismini ver.,medium,1
+187,Kaç tane hava yolları vardır?,easy,0
+188,Toplam havayolu sayısı kaçtır?,easy,0
+189,Kaç tane havaalanımız var?,easy,0
+190,Havaalanı sayısını döndür.,easy,0
+191,Kaç uçuş var?,easy,0
+192,Uçuş sayısını döndür.,easy,0
+193,Hangi hava yolunun kısaltması 'UAL' idir?,easy,1
+194,Kısaltması 'UAL' olan hava yolunu göster.,easy,0
+195,ABD'de kaç tane hava yolu var?,easy,0
+196,ABD'deki hava yolu sayısını göster.,easy,0
+197,Alton havaalanı hangi şehir ve ülkededir?,medium,1
+198,Alton havaalanı için olan şehir ve ülkeyi ver.,medium,0
+199,AKO' kısaltmasına sahip havaalanının ismi nedir?,easy,1
+200,AKO' kodlu havalimanının ismini göster.,easy,0
+201,Aberdeen' şehrindeki havaalanı isimleri nelerdir?,easy,1
+202,Aberdeen'deki havaalanlarının isimleri nelerdir?,easy,1
+203,APG'den kalkan uçuş sayısı kaçtır?,easy,1
+204,APG'den kalkan uçuşların say.,easy,0
+205,Kaç uçuşun varışı ATO'dur?,easy,0
+206,ATO'ya giden uçuşların sayısını göster.,easy,0
+207,Aberdeen şehrinden kalkan kaç tane uçuş var?,medium,0
+208,Aberdeen'den kalkan uçuş sayısını döndür.,medium,0
+209,Kaç uçuş Aberdeen'e varıyor?,medium,1
+210,Aberdeen'e varan uçuş sayısını döndür.,medium,0
+211,Aberdeen'den kalkıp Ashley'e varan kaç tane uçuş vardır?,hard,0
+212,Aberdeen'den Ashley'e giden kaç uçuş vardır?,hard,0
+213,JetBlue Airways' havaalanının kaç tane uçuşu var?,medium,1
+214,JetBlue Airways uçuşlarının sayısını ver.,medium,1
+215,Kaç tane 'United Airlines' uçuşu 'ASY' havalimanına gider?,medium,1
+216,ASY havaalanına varan United Airlines uçuşlarını say.,medium,1
+217,Kaç tane United Airlines uçuşları AHD havaalanından kalkmaktadır?,medium,1
+218,AHD havalimanından kalkan United Airlines uçuş sayısını göster.,medium,1
+219,Kaç tane United Airlines uçuşu 'Aberdeen' şehrine gidiyor?,hard,0
+220,Aberdeen'e varan United Airlines uçuşları sayısını say.,hard,0
+221,Hangi şehir en çok gelen uçuş sayısına sahiptir?,extra,0
+222,Hangi şehir en sık gidilen havaalanına sahiptir?,extra,0
+223,En fazla ayrılan uçuşa sahip şehir hangisidir?,extra,0
+224,Hangi şehir en sık kullanılan kalkış limanıdır?,extra,0
+225,En fazla uçuşa sahip havaalanının kodu nedir?,extra,0
+226,En fazla uçuşa sahip havaalanının kodu nedir?,extra,0
+227,En az uçuşa sahip olan havalimanının kodu nedir?,extra,1
+228,En az uçuş yapılan havaalanının kodunu ver.,extra,1
+229,En fazla uçuşa sahip hava yolu hangisidir?,extra,1
+230,Hangi hava yolu en çok uçuşu yapar?,extra,1
+231,En az uçuşa sahip hava yolunun kısaltmasını ve ülkesini bul?,extra,1
+232,En az uçuşa sahip hava yolunun kısaltması nedir ve hangi ülkededir?,extra,1
+233,AHD' havalimanından kalkan uçuşa sahip olan hava yolları nelerdir?,medium,1
+234,Hangi hava yolları AHD havaalanından kalkan uçuşa sahiptir?,medium,1
+235,AHD havaalanına varan uçuşların hava yolları nelerdir?,medium,1
+236,AHD varış havalimanına sahip hava yolları nelerdir?,medium,1
+237,Hem 'APG' hem de 'CVO' havaalanlarından uçuşa sahip bütün hava yollarını bul.,extra,1
+238,APG ve CVO havaalanlarından kalkan uçuşların hava yolları hangileridir?,extra,1
+239,CVO' havalimanından uçuşu olan fakat 'APG' havalimanından olmayan tüm hava yollarını bul.,extra,1
+240,Hangi hava yollarının CVO'dan kalkışı var ama APG havaalanından yok?,extra,1
+241,En az 10 uçuşa sahip bütün hava yollarını bulun.,medium,1
+242,Hangi hava yolları en az 10 uçuşa sahiptir?,medium,1
+243,200'den az uçuşu olan tüm hava yollarını bul.,medium,1
+244,200'den az uçuşa sahip hava yolları hangileridir?,medium,0
+245,United Airlines' hava yollarının uçuş numaraları nelerdir?,medium,1
+246,Hangi uçuş numaraları United Airlines uçuşlarına karşılık geliyor?,medium,1
+247,APG havalaanından kalkacak uçuşların uçuş numaraları nelerdir?,easy,1
+248,APG'den kalkan uçuş sayısını göster.,easy,1
+249,"""APG"" havaalanına varan uçuşların numaraları nelerdir?",easy,1
+250,APG'ye inecek uçuşların uçuş numaralarını ver.,easy,1
+251,Aberdeen şehrinden kalkan uçuş sayısı nedir?,medium,1
+252,Aberdeen'den kalkan uçuşların uçuş numaralarını ver.,medium,0
+253,Aberdeen'e varan uçuşların uçuş numaraları nelerdir?,medium,1
+254,Aberdeen'e varan uçuş numaralarını göster.,medium,1
+255,Aberdeen veya Abilene'ye inen uçuşların sayısını bul.,hard,0
+256,Aberdeen veya Abilene'ye inen kaç tane uçuş vardır?,hard,0
+257,Giriş ve çıkış uçuşu olmayan havalimanlarının adını bul.,hard,0
+258,Hangi havaalanları kalkış ve varış uçuşları yoktur?,hard,0
+259,Kaç tane çalışan vardır?,easy,0
+260,Çalışan sayısını göster.,easy,0
+261,Eleman isimlerini yaşlarına göre artan sırada sırala.,easy,1
+262,Artan yaş sırasıyla çalışanların isimlerini listele.,easy,0
+263,Her şehir için çalışan sayısı nedir?,medium,1
+264,Her şehir için eleman sayısını say.,medium,1
+265,30 yaşının altında birden fazla çalışana sahip şehirler hangileridir?,medium,0
+266,Yaşı 30'dan küçük birden fazla çalışanı olan şehirleri bul.,medium,0
+267,Her konumdaki mağaza sayısını say.,medium,1
+268,Her konumda kaç tane mağaza vardır?,medium,1
+269,En çok ürün satan mağazanın müdür ismi ve semtini bul.,medium,1
+270,En çok ürün satan mağazanın müdür ismi ve semti nedir?,medium,1
+271,Bütün mağazaların maksimum ve minimum ürün sayılarını bulun.,medium,1
+272,Her mağaza için minimum ve maksimum ürün sayısı nedir?,medium,0
+273,"Azalan sırada ürün sayılarına göre bütün mağazaların isim, konum ve semtini döndür.",medium,0
+274,"Azalan sırada ürün sayılarına göre bütün mağazaları sıralayın ve her mağazanın isimlerini, konumlarını ve semtlerini gösterin.",medium,0
+275,Ürün sayısı ortalama ürün sayısından fazla olan mağaza isimlerini bul.,hard,0
+276,Hangi mağazaların ürün sayısı ortalamanın üstündedir? Bana mağaza isimlerini ver.,hard,1
+277,Değerlendirme en fazla ödüllendirilen çalışanın ismini bulun.,extra,1
+278,Değerlendirmelerde en çok ödül alan çalışan kimdir? Çalışan ismini bul.,extra,0
+279,En fazla tek seferlik bonusu almış elemanın ismini bul.,hard,0
+280,En fazla bonus alan çalışan hangisidir? Bana çalışanın ismini ver.,hard,0
+281,Değerlendirmede hiçbir ödül kazanmamış çalışanların isimlerini bul.,hard,0
+282,Hiç değerlendirme almamış elemanların isimleri nelerdir?,hard,0
+283,En fazla çalışana sahip mağazanın ismi nedir?,extra,0
+284,Hangi mağaza en çok çalışana sahip? Mağaza ismini bul.,extra,0
+285,Eleman almayan mağazaların isimlerini bul.,hard,0
+286,Çalışanı olmayan mağazalar hangileridir? İsimlerini gösterin.,hard,0
+287,"Her mağaza için işe alınan çalışan sayısını bul, mağaza isimlerini de göster.",medium,1
+288,Her mağaza için orada çalışan eleman sayısını ve mağaza ismini döndür.,medium,1
+289,Bütün değerlendirmeden çıkan toplam bonus nedir?,easy,0
+290,Değerlendirmelerde verilen toplam bonus miktarını bul.,easy,0
+291,İşe alımla ilgili bütün bilgileri bana ver.,easy,0
+292,İşe alımdaki bütün bilgiler nelerdir?,easy,0
+293,Hangi semtin hem 3000 üründen az hem de 10000 üründen fazla mağazaları var?,hard,1
+294,Hem 3000'den az hem de 10000'den fazla ürün satan mağazaların semtlerini bul.,hard,1
+295,Kaç tane farklı mağaza konumu vardır?,easy,0
+296,Farklı mağaza konumlarını say.,easy,0
+297,Kaç tane dokümanımız var?,easy,0
+298,Doküman sayısını sayın.,easy,0
+299,"Tüm dokümanların döküman numaralarını, isimlerini ve açıklamalarını listele.",medium,0
+300,"Tüm dokümanlar için doküman numaraları, isimleri ve açıklamaları nelerdir?",medium,0
+301,Açıklamada 'w' harfine sahip dokümanların isimleri ve şablon kimlikleri nelerdir?,medium,0
+302,Açıklamasında 'w' harfi bulunan dokümanların isimlerini ve şablon numaralarını döndür.,medium,0
+303,"""Robbin CV"" isimli doküman için doküman numarası, şablon numarası ve açıklaması nedir?",medium,0
+304,Robbin CV isimli dokümanın doküman ve şablon numaralarını ile tanımını gösterin.,medium,1
+305,Dokümanlar kaç farklı şablon kullanıyor?,easy,0
+306,Dokümanlar için kullanılmış farklı şablon sayısını say.,easy,0
+307,Kaç tane doküman 'PPT' tür koduna sahip şablonu kullanmaktadır?,medium,0
+308,PPT şablon türünü kullanan dokümanları say.,medium,1
+309,Her şablon için şablon numaralarını ve kaç dokümanda kullanıldığını göster.,medium,1
+310,Dokümanlar için kullanılan farklı şablon numaraları nelerdir ve bu şablonlar kaç kere kullanılmıştır?,medium,1
+311,En çok kullanılan şablonun numarası ve tür kodu nedir?,extra,1
+312,En çok dokümanda kullanılmış olan şablonun şablon numarasını ve tür kodunu döndür.,extra,1
+313,Birden fazla doküman tarafından kullanılan bütün şablonların numarasını gösterin.,easy,1
+314,Birden fazla dokümanda kullanılan şablonların şablon numarası nedir?,easy,1
+315,Hiçbir dokümanda kullanılmamış şablonların şablon numarasını göster.,hard,0
+316,Hiçbir dokümanda kullanılmamış şablonların numaraları nelerdir?,hard,0
+317,Kaç tane şablon var?,easy,0
+318,Şablon sayısını say.,easy,0
+319,"Bütün şablonların numaralarını, versiyon sayılarını ve tür kodlarını gösterin.",medium,0
+320,"Şablonların şablon numaraları, versiyon sayıları ve tür kodları nelerdir?",medium,0
+321,Bütün şablonlar için tüm farklı şablon türü kodlarını göster.,easy,0
+322,Farklı şablon türü kodları nelerdir?,easy,0
+323,Şablon kodu PP ya da PPT olan şablonların numaraları nelerdir?,medium,0
+324,Kodu PP veya PPT olan şablonların numaralarını döndür.,medium,0
+325,CV şablon türü koduna sahip kaç tane şablon vardır?,easy,0
+326,CV tipindeki şablon sayısını say.,easy,0
+327,Sürüm numarası 5'ten sonra olan şablonun sürüm numarası ve şablon türü kodu nedir?,medium,0
+328,Sürüm numarası 5'ten büyük şablonların versiyon sayısı ve şablon türü kodunu gösterin.,medium,1
+329,Tüm şablonlar için şablon tür kodunu ve şablon sayısını göster.,medium,0
+330,"Farklı şablon türü kodları nelerdir, ve kaç tane şablona karşılık gelir?",medium,0
+331,Hangi şablon türü kodu en fazla şablona sahiptir?,hard,0
+332,En çok şablona sahip olan şablon türünü döndür.,hard,1
+333,3 taneden az şablonu olan şablon türlerinin kodları nelerdir?,easy,1
+334,3'ten az şablona sahip şablon türleriin kodları nelerdir?,easy,1
+335,En küçük sürüm numarası ve onun şablon tür kodu nedir?,medium,0
+336,İlgili şablon türü koduyla birlikte en düşük sürüm numarasını getir.,medium,1
+337,"""Data base"" isimli dokümanda kullanılan şablonun tür kodu nedir?",medium,0
+338,Data base isimli dokümanda kullanılan şablonun şablon tür kodunu döndür.,medium,1
+339,BK koduna sahip şablonları kullanan dokümanların isimlerini göster.,medium,1
+340,BK koduna sahip şablonları kullanan dokümanların isimleri nelerdir?,medium,1
+341,Tüm şablon tür kodlarını ve her türün kaç dokümanda kullanıldığını göster.,medium,1
+342,"Farklı şablon türü kodları nelerdir, ve her tür kaç dokümanda kullanıldı?",medium,1
+343,Hangi şablon türü kodu dokümanlar tarafından en fazla kullanılmıştır?,extra,0
+344,Dokümanlarda en çok kullanılan şablon tipinin kodunu döndür.,extra,0
+345,Hiçbir dokümanda kullanılmamış şablon türü kodlarını göster.,hard,1
+346,Herhangi bir dokümanda kullanılmamış şablon türlerinin kodları nelerdir?,hard,1
+347,Tüm şablon tür kodlarını ve açıklamalarını göster.,medium,0
+348,Bütün şablon türleri için tür kodları ve açıklamaları nelerdir?,medium,0
+349,AD' şablon türü koduna sahip şablon türü açıklamaları nelerdir?,easy,0
+350,AD kodlu şablon tür açıklamalarını döndür.,easy,0
+351,"Şablon türü açıklaması ""Kitap"" olan şablon türü kodu nedir?",easy,0
+352,Kitap' tanımlı şablon türünün tür kodunu döndür.,easy,0
+353,Herhangi bir dokümanda kullanılmış olan şablonların şablon tür açıklamaları nedir?,medium,1
+354,Dokümanda kullanılmış olan şablonların farklı açıklamalarını döndür.,medium,1
+355,Sunum' tanımlı şablon türünün şablon numaraları nelerdir?,medium,1
+356,Açıklaması 'Sunum' olan şablonlara karşılık gelen kimlikleri döndür.,medium,1
+357,Toplamda kaç tane paragraf var?,easy,0
+358,Paragraf sayısını sayın.,easy,0
+359,Summer Show' isimli dökümanda kaç paragraf bulunuyor?,medium,0
+360,Summer Show' isimli dokümanda kaç tane paragraf vardır?,medium,0
+361,Kore' yazısına sahip paragrafların detaylarını gösterin.,medium,1
+362,Kore' metnine sahip olan paragrafın detayları nelerdir?,medium,1
+363,Welcome to NY' isimli dokümandaki bütün paragraf numaralarını ve yazılarını göster.,medium,1
+364,Welcome to NY' başlıklı dokümanın paragraflarının numaraları ve yazıları nelerdir?,medium,1
+365,"""Customer reviews"" dökümanındaki tüm paragraf metinlerini göster.",medium,0
+366,Customer reviews' isimli doküman için paragraf yazıları nelerdir?,medium,0
+367,Her dokümanın doküman numarasını ve paragraf sayısını gösterin. Doküman numarasına göre sıralayın.,medium,0
+368,Farklı doküman numaralarını paragraf sayılarıyla beraber numaralarına göre sıralanmış bir şekilde döndür.,medium,1
+369,"Her doküman için bütün doküman numaralarını, isimlerini ve paragraf sayılarını göster",medium,1
+370,"Her dokümanın numarası ve isimleri, aynı zamanda paragraf sayıları nelerdir?",medium,1
+371,En az 2 paragrafa sahip olan dokümanların numaralarını listele.,easy,0
+372,2 veya daha fazla paragrafa sahip dokümanların numaraları nelerdir?,easy,0
+373,En fazla paragraf sayısına sahip doküman numarası ve ismi nedir?,extra,1
+374,En çok paragrafa sahip olan dokümanın numarasını ve ismini döndür.,extra,1
+375,En az paragrafa sahip dokümanın numarası nedir?,hard,1
+376,En az paragrafa sahip dokümanın numarasını döndür.,hard,1
+377,1 ile 2 arasında paragrafı olan dokümanın numarası nedir?,easy,1
+378,1 ve 2 arasında paragrafı olan dokümanların numaralarını ver.,easy,1
+379,Brezilya' ve 'İrlanda' paragraf yazısına sahip doküman numarasını gösterin.,hard,1
+380,Brezilya' ve 'İrlanda'  paragraf metinlerini içeren dokümanların numaraları nelerdir?,hard,1
+381,Kaç tane öğretmen var?,easy,0
+382,Öğretmenlerin toplam sayısı nedir?,easy,0
+383,Öğretmenlerin isimlerini artan yaş sırasına göre listele.,easy,0
+384,Artan yaşa göre sıralanmış öğretmenlerin isimleri nelerdir?,easy,0
+385,Öğretmenlerin yaşları ve memleketleri nelerdir?,medium,0
+386,Öğretmenlerin yaş ve memleketleri nelerdir?,medium,0
+387,Memleketi 'Little Lever Urban District' olmayan öğretmenlerin isimlerini listele.,easy,1
+388,Memleketi 'Little Lever Urban District' olmayan öğretmenlerin isimleri nelerdir? ,easy,1
+389,32 ya da 33 yaşında olan öğretmenlerin isimlerini göster.,medium,0
+390,Yaşı 32 ya da 33 olan öğretmenlerin isimleri nelerdir?,medium,0
+391,En genç öğretmenin memleketi nedir?,medium,0
+392,En genç öğretmen nerelidir?,medium,1
+393,Her memleket için farklı öğretmenlerin farklı memleketlerini ve öğretmen sayılarını göster.,medium,1
+394,Her memleket için kaç tane öğretmen vardır?,medium,1
+395,Öğretmenlerin en yaygın memleketini listele.,hard,0
+396,Öğretmenler için en yaygın memleket nedir?,hard,1
+397,En az iki öğretmen tarafından paylaşılan memleketleri göster.,easy,1
+398,En az iki öğretmenin memleketi olan yerler nerelerdir?,easy,0
+399,Öğretmen isimlerini ve hangi dersleri öğreteceklerini göster.,medium,1
+400,Her öğretmenin ismi nedir ve hangi dersi öğretmektedirler?,medium,1
+401,"Öğretmenlerin isimlerini ve kurslarını, öğretmen isimlerinin artan alfabetik sırasına göre göster.",hard,1
+402,Öğretmen isimlerinin alfabetik sırasıyla öğretmenlerin isimleri ve öğretecekleri dersler nelerdir?,hard,1
+403,Matematik dersi için öğretmenlerin isimlerini göster.,hard,1
+404,Matematik dersi öğretenlerin isimleri nelerdir?,hard,1
+405,Öğretmen isimleri ve öğrettikleri ders sayısını göster.,medium,0
+406,Öğretmenlerin isimleri nelerdir ve kaç tane ders öğretmektedirler?,medium,1
+407,En az iki ders veren öğretmenlerin isimlerini göster.,medium,0
+408,En az iki der veren öğretmenlerin isimleri nelerdir?,medium,0
+409,Ders ayarlanmayan öğretmenlerin isimlerini göster.,hard,0
+410,Dersleri ayarlanmamış öğretmenlerin isimleri nelerdir?,hard,0
+411,30 yaşından küçük kaç tane ziyaretçi var?,easy,0
+412,"Üyelik seviyesi 4'ten fazla olan ziyaretçilerin isimlerini bul, ve sonuçları en yüksek seviyeden en düşük seviyeye doğru sırala.",medium,0
+413,Üyelik seviyesi 4'ten fazla olmayan ziyaretçilerin ortalama yaşı kaçtır?,easy,1
+414,Üyelik seviyesi 4'ten fazla olan ziyaretçilerin isimlerini bul ve en yaşlıdan gence doğru sırala.,medium,1
+415,En fazla personele sahip olan müzenin numarasını ve ismini bul.,medium,0
+416,2009'dan önce açılmış olan müzelerde çalışan personellerin ortalama sayısını bul.,easy,0
+417,Plaza Müzesi'nin açılış yılı ve personel sayısı nedir?,medium,1
+418,2010'den sonra açılmış bütün müzelerin minimumdan fazla personele sahip müzelerin isimlerini bul.,hard,1
+419,"Bazı müzeleri birden fazla ziyaret eden ziyaretçilerin numara, isim ve yaşlarını bul.",medium,1
+420,"Tüm müze biletlerine en çok parayı harcamış ziyaretçinin numarası, ismi ve üyelik seviyesi nedir?",extra,1
+421,En fazla ziyaret edilen müzenin numarasını ve ismi ne?,extra,1
+422,Daha hiç ziyaretçisi bulunmayan müzenin ismi nedir?,hard,1
+423,Tek seferde en çok bilet almış ziyaretçinin ismini ve yaşını bul.,hard,1
+424,Bütün ziyaretlerde satın alınan ortalama ve maksimum bilet sayısı ne?,medium,0
+425,Üyelik seviyesi 1 olan ziyaretçilerin toplam bilet harcaması nedir?,medium,1
+426,2009'dan önce ve 2011'den sonra açılmış bir müzeyi ziyaret eden ziyaretçinin ismi nedir?,extra,1
+427,2010'dan sonra açılan hiçbir müzeyi gezmemiş ziyaretçi sayısını bul.,extra,1
+428,2013'ten sonra veya 2008'den önce kaç müze açılmıştır?,medium,1
+429,Toplam oyuncu sayısını bul.,easy,0
+430,Kaç tane oyuncu var?,easy,0
+431,Toplam maç sayısını bul.,easy,0
+432,Maç sayısını say.,easy,0
+433,USA kodlu ülkeden olan oyuncuların ilk isimlerini ve doğum tarihlerini listele.,medium,0
+434,ABD'li oyuncuların isimleri ve doğum tarihleri nelerdir?,medium,1
+435,Bütün maçların kaybeden ve kazananların yaş ortalamasını bul.,medium,0
+436,Maçlar arasında kazanan ve kaybedenlerin ortalama yaşı nelerdir?,medium,0
+437,Bütün maçlardaki kazananların ortalama sıralamasını bul.,easy,1
+438,Bütün maçlardaki kazananların ortalama sıralamasını bul.,easy,1
+439,Bütün maçlardaki kaybedenlerden en büyük sıralamayı bul.,easy,1
+440,Bütün maçlardaki kaybedenler arasından en iyi sıralama nedir?,easy,1
+441,Bütün oyuncuların farklı ülke kodu sayısını bul.,easy,1
+442,Oyuncular kaç farklı ülkeden gelmektedir?,easy,0
+443,Farklı kaybeden isim sayısını bul.,easy,0
+444,Kaç tane farklı kaybeden ismi var?,easy,0
+445,10 maçtan fazla maça sahip turnuvaların isimlerini bul.,easy,1
+446,10'dan fazla maça sahip olan turnuvaların isimleri nelerdir?,easy,1
+447,Hem 2013 hem de 2016'da oynamış bütün kazananların isimlerini listele.,hard,1
+448,2013 ve 2016'da kazanmış oyuncuların isimleri nelerdir?,hard,1
+449,2013 veya 2016'da oynanmış maçların sayısını listele.,medium,0
+450,2013 veya 2016'da oynanmış kaç tane maç var?,medium,0
+451,WTA Şampiyonaları ve Avustralya Açık turnuvalarının ikisini de kazanmış oyuncuların ülke kodu ve ilk ismi nelerdir?,extra,1
+452,WTA Şampiyonaları ve Avustralya Açık turnuvalarının ikisini de kazanmış oyuncuların ilk isimleri ve ülke kodları nelerdir?,extra,1
+453,En yaşlı oyuncunun ilk ismini ve ülke kodunu bul.,medium,1
+454,En yaşlı oyuncunun ilk ismi ve ülke kodu nedir?,medium,1
+455,Tüm oyuncuların isimleri ve soyisimlerini listele.,medium,1
+456,"Bütün oyuncuların tam ismi nelerdir, doğum tarihine göre sıralanmış olarak?",medium,0
+457,"Doğum tarihine göre, solak oyuncuların isim ve soyisimlerini sırala.",medium,1
+458,Solak oyuncuların doğum tarihine göre sıralanmış bir şekilde isimleri nelerdir?,medium,1
+459,En fazla tura sahip oyuncunun ilk ismini ve ülke kodunu bul.,hard,1
+460,En fazla tura sahip oyuncunun ismi ve ülke kodu nedir?,hard,1
+461,En fazla maç olan yılı bul.,hard,1
+462,En fazla maç gerçekleşen yıl hangisidir?,hard,0
+463,En fazla kazanan oyuncunun ismini ve sıra puanını bulun.,hard,1
+464,En çok maç kazanan oyuncunun ismi ve sıra puanı nedir?,hard,1
+465,Australian Open turnuvasına katılmış ve en yüksek puana sahip kazananın adını bul.,hard,1
+466,Avustralya Açık'ta yarışmış en fazla sıra puanına sahip kazananın ismi nedir?,hard,1
+467,En fazla dakika oynayan kaybeden ve kazananın isimlerini bul.,medium,1
+468,En uzun maçı oynamış olan kazanan ve kaybedenin isimleri nelerdir?,medium,1
+469,Her oyuncunun ortalama sıralaması ve ismi nelerdir?,medium,1
+470,Tüm oyuncuların isimleri ve ortalama sıraları nelerdir?,medium,1
+471,Her oyuncunun toplam sıralama puanını ve isimlerini bul.,medium,1
+472,Bütün oyuncuların isimleri ve toplam sıralama puanları nelerdir?,medium,1
+473,Her ülke için oyuncu sayısını bul.,medium,1
+474,Her ülkede kaç tane oyuncu var?,medium,1
+475,En fazla oyuncuya sahip ülkenin kodunu bul.,hard,1
+476,En çok oyuncusu olan ülkenin kodu nedir?,hard,1
+477,50'den fazla oyuncuya sahip ülkelerin kodlarını bul.,easy,1
+478,50'den fazla oyuncuya sahip ülkelerin kodları nelerdir?,easy,1
+479,Her sıralama tarihi için toplam tur sayısını bul.,medium,1
+480,Her sıralama tarihi için toplamda kaç tane tur yapılmış?,medium,1
+481,Her yıl yapılmış maçların sayısını bul.,medium,1
+482,Her yılda kaç maç yapılmıştır?,medium,1
+483,Bütün maçlar arasındaki en genç 3 kazananın ismini ve sıralamasını bul.,medium,1
+484,Bütün maçlar arasındaki en genç üç kazananın isimleri ve sıraları nelerdir?,medium,1
+485,Kaç farklı kazanan hem WTA Şampiyonası'na katılmıştır hem de solaktır?,medium,1
+486,WTA Championships'e katılmış solak kazananların sayısını bul.,medium,0
+487,"Bütün maçlar arasında en fazla sıra puanına sahip kazanın ismini, ülke kodunu ve doğum tarihini bul.",hard,1
+488,"Bütün maçlar arasında en çok sıra puana sahip olan kazananın ismi, ülke kodu ve doğum tarihi nedir?",hard,1
+489,Her el türü için toplam oyuncu sayısını bul.,medium,1
+490,Her el türüne göre kaç tane oyuncu vardır?,medium,1
+491,Kaç gemi 'Zapt edildi'?,easy,1
+492,İsimleri azalan alfabetik sıraya göre sıralanmış olarak isim ve tonajı listele.,medium,1
+493,"Her muharebenin ismini, tarihini ve sonucunu listele.",medium,1
+494,Maksimum ve minimum ölü sayısı nedir?,medium,1
+495,Her sefer meydana gelen yaralanmaların ortalama sayısı nedir?,easy,1
+496,t' tonajına sahip geminin sebep olduğu ölüm ve yaralanma durumları nelerdir?,medium,1
+497,Bulgar komutanın 'Boril' olmadığı muharebelerin isimleri ve sonuçları nelerdir?,medium,0
+498,Brik' türü gemilerin kaybedildiği farklı muharebelerin numaraları ve isimleri nelerdir?,medium,1
+499,10'dan fazla kişi öldürmüş muharebelerin numaraları ve isimleri nelerdir?,hard,1
+500,En fazla yaralanmaya sebebiyet veren geminin numarası nedir?,extra,1
+501,Bulgar komutan 'Kaloyan' ve latin komutan 'I. Baudouin' arasında gerçekleşmiş farklı muhaberenin ismi nedir?,medium,1
+502,Muharebelerde kaç farklı sonuç vardır?,easy,0
+503,Kaç muharebede tonajı '225' olan hiçbir gemi kaybedilmedi?,extra,1
+504,HMS Atalanta' ve 'Lettice' isimli gemilerin kaybedildiği muhaberenin ismini ve tarihini listele.,extra,1
+505,"Manş Denizi' içindeki gemi olmayan muharebelerin isimlerini, sonuçlarını ve Bulgar komutanlarını göster.",extra,1
+506,İçinde 'Doğu' yazısı geçen ölüm olaylarının notları nelerdir?,medium,1
+507,Satır 1 ve satır 2 dahil bütün adresler nelerdir?,medium,0
+508,Bütün adreslerin ilk ve ikinci satırı nelerdir?,medium,0
+509,Toplamda kaç ders listelenmiştir?,easy,0
+510,Kaç tane ders var?,easy,0
+511,Matematik dersi nasıl açıklanmaktadır?,easy,1
+512,Tüm matematik dersleri için açıklamalar nelerdir?,easy,1
+513,Port Chelsea şehrindeki adresin posta kodu nedir?,easy,0
+514,Port Chelsea'nin posta kodu nedir?,easy,1
+515,Hangi departmanlar en fazla lisansa sahip? Departman isimlerini ve numaralarını listele.,extra,0
+516,En çok lisansa sahip departmanın ismi ve numarası nedir?,extra,1
+517,Herhangi bir lisans sağlayan kaç tane departman vardır?,easy,0
+518,Kaç farklı departman lisans programı sağlıyor?,easy,0
+519,Kaç tane farklı lisans ismi sunuluyor?,easy,0
+520,Kaç farklı lisans sunulmaktadır?,easy,1
+521,Mühendislik departmanı kaç lisans programı sağlıyor?,medium,0
+522,Mühendislik departmanının kaç tane lisans programı var?,medium,0
+523,Bütün dalların isimleri ve açıklamaları nelerdir?,medium,0
+524,Bütün dalların isimleri ve açıklamaları nelerdir?,medium,0
+525,En fazla 2 dala sahip derslerin isimleri ve numaraları nelerdir?,medium,1
+526,2'den az dala sahip bütün derslerin isimleri ve numaraları nelerdir?,medium,1
+527,dal_ismi'ni alfabetik sıranın tersine göre sırala.,easy,0
+528,Ters alfabetik sırada dalların isimleri nelerdir?,easy,0
+529,En fazla öğrencinin kaydolduğu sömestr nedir? İsimleri ve numaralarını gösterin.,extra,1
+530,En fazla öğrencinin kaydolduğu sömestirin ismi ve nosu nedir?,extra,1
+531,Bilgisayar substring'ini içeren isme sahip departmanın açıklaması nedir?,medium,1
+532,İçinde bilgisayar kelimesi olan departman isimlerinin açıklamaları nelerdir?,medium,0
+533,"Kim bir sömestirde 2 lisans programına kaydolmuştur? İlk ismi, orta ismi ve soyismini ve numarasını listele.",medium,1
+534,"Bir sömestrda 2 lisans programına kayıt olmuş bütün öğrencilerin ilk, ikinci ve soyismi ile öğrenci numaraları nedir?",medium,1
+535,"Lisans programına kimler kaydolmuştur? İlk isim, orta isim ve soyismi listele.",hard,1
+536,"Lisans programına katılanların ilk, orta ve soyisimleri nelerdir?",hard,1
+537,En çok öğrencinin kayıt olduğu program türünü bul.,extra,1
+538,En fazla öğrencinin kaydolduğu lisansın özet ismi nedir?,extra,1
+539,En fazla öğrencinin kaydolduğu programı bul. Numarasını ve özetini listele.,extra,1
+540,En çok öğrencinin kayıt olduğu lisansın program numarası ve özeti nedir?,extra,1
+541,"Hangi öğrenci herhangi bir programa en fazla kaydolmuştur? Numarasını, ilk ismi, orta ismi, soyismi ve kayıt sayısını ve öğrenci kimliğini listele.",extra,1
+542,"Herhangi bir programa en fazla kaydolan öğrencinin ilk, orta ismi, soyismi, numarası ve kayıt sayısı nedir?",extra,1
+543,Hiçbir öğrencinin kaydolmadığı sömestr hangileridir? Sömestr isimlerini listele.,hard,1
+544,Hiçbir öğrencinin kaydolmadığı sömestrin ismi nedir?,hard,1
+545,Herhangi bir öğrencinin kaydolduğu ders isimleri nelerdir?,easy,1
+546,Bazı öğrencilerin kayıt olduğu Bütün derslerin isimleri nelerdir?,easy,1
+547,En fazla kayda sahip dersin ismi nedir?,extra,1
+548,Öğrencilerin en fazla kaydolduğu dersin ismi nedir?,extra,1
+549,Şu anda North Carolina'da yaşayan fakat hiçbir lisans programına başvurmamış öğrencilerin soyisimlerini bul.,extra,1
+550,North Carolina'da yaşayıp herhangi bir lisansa kaydolmamış öğrencilerin soyisimleri nelerdir?,extra,1
+551,En az 2 ders sonucunun olduğu transkriptin tarihini ve numarasını göster.,medium,1
+552,En az 2 dersin listelendiği transkriptin tarihi ve numarası nedir?,medium,1
+553,İlk ismi Timmothy ve soyismi Ward olan adamın telefon numarası nedir?,medium,1
+554,Timmothy Ward'ın telefon numarası nedir?,medium,1
+555,"İlk kaydolan öğrenci kimdir? İlk ismini, ikinci ismini ve soyismini listele.",medium,1
+556,"İlk kaydolan öğrencinin ilk ismi, orta ismi ve soyismi nelerdir?",medium,1
+557,"Okulun ilk mezunu kimdir? İlk, orta isimlerini ve soyismini listele.",medium,1
+558,"Okuldan ilk mezun olanın ilk, ikinci ve soyismi nedir?",medium,1
+559,Kimlerin kalıcı adresi şimdiki adreslerinden farklıdır? İlk isimlerini listele.,easy,1
+560,Kalıcı adresi şimdiki adresinden farklı olan öğrencinin ilk ismi nedir?,easy,1
+561,Şu anda hangi adres en fazla öğrenciyi bulunduruyor? Adres numarasını ve bütün satırlarını listele.,extra,1
+562,"En fazla öğrenciye sahip adresin numarası, birinci ve ikinci satırları nelerdir?",extra,1
+563,Transkriptlerin ortalama basılma tarihi nedir?,easy,0
+564,Ortalama transkript tarihi nedir?,easy,0
+565,İlk transkript ne zaman yayınlanmıştır? Tarihi ve detayları listele.,medium,1
+566,"En erken transkript yayınlanma tarihi nedir, ve hangi detayları verebilirsin?",medium,1
+567,Kaç tane transkript yayınlandı?,easy,0
+568,Kaç tane transkript listelenmiştir?,easy,0
+569,Son transkriptin yayınlanma tarihi nedir?,medium,1
+570,Son transkript ne zaman yayınlandı?,medium,1
+571,Bir dersin kaydı en fazla kaç kere farklı transkriptlerde gösterilmiştir? Aynı zamanda kayıt numarasını da gösterin.,hard,1
+572,Bir dersin en çok farklı transkripte gösterilme sayısı ve bu dersin kayıt kimliği nedir?,hard,1
+573,"En az sonuç gösteren transkript tarihini göster, ayrıca numaralarını listele.",extra,1
+574,En az sonuca sahip transkriptin tarihi ve numarası nedir?,extra,1
+575,Hem doktora hem de lisans öğrencilerinin kaydolduğu sömestrı bul.,extra,1
+576,Hem doktora hem de lisansa kayıtlı öğrencilerin sömestr numarası nedir?,extra,1
+577,Öğrenciler şu an kaç farklı adreste yaşamaktadır?,easy,1
+578,Öğrencilerin yaşadığı kaç farklı adres vardır?,easy,1
+579,Bütün öğrenci detaylarını ters sözlük sıralaması ile listele.,easy,1
+580,Ters alfabetik sırada öğrencilerle alakalı bana başka ne detay verebilirsin?,easy,1
+581,h dalını açıkla.,easy,1
+582,h isimli dal için açıklama nedir?,easy,0
+583,Temelli olarak Haiti'de yaşayan veya telefon numarası 09700166582 olan öğrencilerin ilk isimlerini bul.,hard,1
+584,Haiti'de kalıcı olarak yaşayan ya da 09700166582 nolu telefon numarasına sahip olan öğrencilerin ilk isimleri nelerdir?,hard,1
+585,Bütün çizgi filmlerin başlıklarını alfabetik sırayla listele.,easy,0
+586,Alfabetik olarak sıralanmış çizgi dizilerin başlıkları nelerdir?,easy,0
+587,"""Ben Jones"" tarafından yönetilmiş bütün çizgi filmleri listele.",easy,1
+588,Ben Jones tarafından yönetilmiş bütün çizgi filmlerin isimleri nelerdir?,easy,1
+589,"Kaç tane çizgi dizi ""Joseph Kuhr"" tarafından yazılmıştır?",easy,0
+590,Joseph Kuhr tarafından yazılan çizgi filmlerin sayısı kaçtır?,easy,0
+591,Bütün çizgi film başlıklarını ve yönetmenlerini yayın tarihine göre listele.,medium,1
+592,Yayın tarihine göre sıralanmış bütün çizgi dizilerin isimleri ve yönetmenleri nelerdir?,medium,1
+593,"""Ben Jones"" veya ""Brendon Vietti"" tarafından yönetilen tüm çizgi filmlerin başlıklarını listele.",medium,1
+594,Ben Jones veya Brandon Vietti tarafından yönetilmiş bütün çizgi filmlerin başlıkları nelerdir?,medium,1
+595,En fazla televizyon kanalına sahip ülke hangisidir? Sahip olduğu program sayısını ve ülkeyi listele.,hard,1
+596,En fazla televizyon kanalına sahip ülke nedir ve kaç kanalı vardır?,hard,0
+597,Televizyon kanalı tablosundaki farklı seri isimlerinin ve içeriklerin sayılarını listele.,medium,1
+598,Televizyon kanalı tablosunda kaç farklı seri ve içerik listelenmiştir?,medium,1
+599,"""Sky Radio"" isimli televizyon kanalının içeriği nedir?",easy,0
+600,Sky Radio dizisinin içeriği nedir?,easy,0
+601,"Dizi ismi ""Sky Radio"" olan televizyon kanalı paket seçeneği nedir?",easy,0
+602,"Dizi ismi ""Sky Radio"" olan televizyon kanallarının paket seçenekleri nelerdir?",easy,0
+603,Kaç tane İngilizce dilini kullanan televizyon kanalı var?,easy,0
+604,Kaç televizyon kanalı İngilizce dilini kullanmaktadır?,easy,0
+605,En az televizon kanalı tarafından kullanılan dili listele. Dili ve televizyon kanalı sayısını listele.,hard,1
+606,Televizyon kanalları tarafından en az kullanılan dil hangisidir ve kaç tane kanal kullanıyor?,hard,0
+607,Bütün dilleri ve kaç tane televizyon kanalının bu dilleri kullandığını listele.,medium,0
+608,"Her dil için, o dili kullanan televizyon kanalı sayısını listele.",medium,1
+609,"""The Rise of the Blue Beetle!"" çizgi filmini gösteren televizyon kanalı nedir? Televizyon kanalının dizi isimlerini listele.",medium,1
+610,"""The Rise of the Blue Beetle"" çizgi dizisini gösteren televizyon kanallarının dizi ismi nedir?",medium,1
+611,"""Sky Radio"" ismiyle televizyon kanalına çıkan tüm çizgi filmlerin başlıklarını listele.",medium,1
+612,"""Sky Radio"" dizi ismine sahip televizyon kanalında gösterilmiş bütün çizgi filmlerin başlıklarını listele.",medium,0
+613,Puana göre sıralanan bütün televizyon serilerinin bölümlerini listele.,easy,0
+614,Puana göre sıralanmış şekilde tüm bölümler nelerdir?,easy,0
+615,En yüksek puana sahip televizyon serilerini listele. Televizyon serisinin bölüm ve puanını listele.,medium,1
+616,Televizyon serileri tablosunda en yüksek puanlı 3 bölüm ve bölümlerin puanları nelerdir?,medium,0
+617,Televizyon serilerinin minimum ve maksimum payı nedir?,medium,1
+618,Televizyon serileri için maksimum ve minimum paylaşma nedir?,medium,0
+619,"""A Love of a Lifetime"" bölümünün bulunduğu televizyon serisinin yayınlanma tarihi nedir?",easy,1
+620,"""A Love of a Lifetime"" ne zaman yayınlandı?",easy,1
+621,"""A Love of a Lifetime"" bölümü yayınlanan televizyon serisinin haftalık sıralaması nedir?",easy,0
+622,"""A Love of a Lifetime"" bölümünün haftalık sırası nedir?",easy,1
+623,"""A Love of a Lifetime"" hangi televizyon kanalının dizisinin bölümüdür? Bu televizyon kanalının dizilerini listele.",medium,1
+624,"""A Love of a Lifetime"" bölümüne sahip dizinin ismi nedir?",medium,1
+625,"Seri ismi ""Sky Radio"" olan televizyon kanallarındaki bütün televizyon serilerinin bölümlerini listele.",medium,0
+626,"""Sky Radio"" isimli dizinin bölümü nedir?",medium,1
+627,Listelenmiş yönetmenler tarafından yönetilmiş bütün çizgi film sayılarını listele.,medium,1
+628,Her yönetmen kaç çizgi dizi yaratmıştır?,medium,1
+629,En son yayınlanan çizgi filmin üretim kodunu ve kanalını bul.,medium,1
+630,En yeni çizgi filmin prodüksiyon kodu ve kanalı nedir?,medium,1
+631,Yüksek çözünürlüklü televizyona sahip televizyon kanallarının paket seçeneğini ve dizi ismini bul.,medium,1
+632,Yüksek çözünürlüklü televizyona sahip olan televizyon kanallarının paket seçeneklerini ve dizi isimlerini bul.,medium,1
+633,Hangi ülkelerin televizyon kanalları Todd Casey tarafından yazılmış bazı çizgi filmleri yayınlamaktadır?,medium,1
+634,Todd Casey tarafından yazılmış çizgi dizilere sahip ülkeler hangileridir?,medium,0
+635,Todd Casey tarafından yazılan çizgi film hangi ülkelerin televizyon kanallarında yayınlanmıyor?,hard,1
+636,Hangi ülkelerin televizyon kanalları Todd Casey tarafından yazılmış bazı çizgi filmleri yayınlamamaktadır?,hard,1
+637,Ben Jones ve Michael Chang tarafından yönetilen bazı çizgi dizileri oynayan televizyon programının dizi ismini ve ülkesini bul.,extra,1
+638,Ben Jones ve Michaek Chang tarafından yönetilen çizgi filmleri yayınlayan televizyon kanallarının dizi isimleri ve ülkeleri nelerdir?,extra,1
+639,İngilizce kullanmayan televizyon kanallarının piksel çerçeve oranlarını ve ülkelerini bul.,medium,0
+640,İngilizce kullanmayan bütün televizyon kanallarının piksel çerçeve oranları ve ülkeleri nelerdir?,medium,0
+641,İkiden fazla TV kanalı olan ülkelerin TV kanallarının numaraları nelerdir?,easy,1
+642,İkiden fazla TV kanalı olan tüm TV kanallarının numaraları nelerdir?,easy,1
+643,Ben Jones tarafından yönetilmemiş çizgi dizileri oynatan televizyon kanallarının numarasını bul.,hard,1
+644,Ben Jones tarafından yönetilmiş hiçbir çizgi filmin yayınlanmadığı TV kanallarının numaraları nelerdir?,hard,1
+645,Ben Jones tarafından yönetilmemiş çizgi filmleri yayınlayan televizyon kanallarının paket seçeneklerini bul.,hard,1
+646,Ben Jones tarafından yönetilmemiş çizgi dizileri oynayan bütün televizyon kanallarının paket seçenekleri nelerdir?,hard,1
+647,Kaç tane poker oyuncusu var?,easy,0
+648,Poker oyuncularının sayısını say.,easy,0
+649,Azalan sırada poker oyuncularının kazançlarını listele.,easy,0
+650,Azalan sıraya göre poker oyuncularının kazançları nedir?,easy,0
+651,Poker oyuncuları tarafından yapılan son masa ve en iyi bitişleri listele.,medium,0
+652,Bütün poker oyuncularının yaptıkları son masaları ve en iyi bitişleri nelerdir?,medium,0
+653,Bütün poker oyuncularının ortalama kazancı nedir?,easy,0
+654,Bütün poker oyuncuları arasında ortalama kazancı döndür.,easy,0
+655,En yüksek kazanca sahip poker oyuncusunun para kademesi nedir?,medium,0
+656,En yüksek kazanca sahip olan poker oyuncusunun para kademesini döndür.,medium,0
+657,200000'den az kazanca sahip poker oyuncuları arasında en yüksek yapılan son masa sayısı nedir?,easy,1
+658,200000'den az kazanca sahip bütün poker oyuncularının maksimum son masasını döndür.,easy,0
+659,Poker oyuncularının isimleri nelerdir?,easy,1
+660,Bütün poker oyunlarının isimlerini döndür.,easy,1
+661,300000'den fazla kazanca sahip poker oyuncularının isimleri nelerdir?,medium,1
+662,300000'den fazla kazancı olan poker oyuncularının isimlerini ver.,medium,1
+663,Yaptıkları son masaya göre artan sırada poker oyuncularının isimlerini listele.,medium,1
+664,"Yaptıkları son masaya göre artan sırada, poker oyuncularının isimleri nelerdir?",medium,1
+665,En az kazanca sahip olan poker oyuncusunun doğum tarihi nedir?,hard,1
+666,En düşük kazanca sahip poker oyuncusunun doğum tarihini döndür.,hard,1
+667,En uzun poker oyuncusunun para kademesi nedir?,hard,1
+668,En uzun poker oyuncusunun para kademesini döndür.,hard,1
+669,Boyu 200'den uzun olan poker oyuncularının ortalama kazancı nedir?,medium,1
+670,200'den uzun poker oyuncularının ortalama kazancını ver.,medium,1
+671,Azalan kazanç sırasına göre poker oyuncularının isimleri nelerdir?,medium,1
+672,Kazançları azalan sırada poker oyuncularının isimlerini döndür.,medium,1
+673,İnsanların farklı milletleri ve her milletteki insan sayısı nedir?,medium,1
+674,Her milletten kaç insan var?,medium,1
+675,Kişilerin en sık milliyeti nedir?,hard,1
+676,İnsanlar arasında en yaygın milleti ver.,hard,0
+677,En az iki kişinin olduğu milliyetler nelerdir?,easy,0
+678,İki veya daha fazla kişinin olduğu milliyetleri döndür.,easy,1
+679,İsme göre alfabetik olarak artan sırada kişilerin isimlerini ve doğum tarihlerini listele.,medium,0
+680,İsme göre alfabetik sırada kişilerin isimleri ve doğum tarihleri nedir?,medium,0
+681,"Uyruğu ""Rusya"" olmayan kişilerin isimlerini göster.",easy,0
+682,Rusya'dan olmayan insanların isimleri nelerdir?,easy,0
+683,Poker oyuncusu olmayan insanların isimlerini listele.,hard,0
+684,Poker oynamayan kişilerin isimleri nelerdir?,hard,0
+685,Kaç farklı uyruk vardır?,easy,0
+686,Farklı uyrukları say.,easy,0
+687,Kaç tane eyalet var?,easy,1
+688,Yarışmacı ismine göre azalan sırada yarışmacı numaralarını ve isimlerini listele.,medium,1
+689,"Oy numaralarını, telefon numaralarını ve oyların eyaletlerini listele.",medium,0
+690,Alan kodlarının maksimum ve minimum değerleri nelerdir?,medium,1
+691,CA' eyaletinde oluşturulmuş en son oyun tarihi nedir?,easy,0
+692,İsmi 'Jessie Alloway' olmayan adayların isimleri nelerdir?,easy,0
+693,Bütün oylar için farklı eyaletler ve oluşturulma zamanı nelerdir?,medium,1
+694,En az iki oya sahip yarışmacıların numaraları ve isimleri nelerdir?,medium,1
+695,En az oy alan adayın aday numarası ve ismi nedir?,extra,1
+696,NY' veya 'CA' eyaletindeki oy sayısı nedir?,medium,0
+697,Kaç yarışmacıya oy verilmemiştir?,extra,1
+698,En fazla oy verilen yerin alan kodu nedir?,extra,1
+699,"Tabatha Gehling' isimli aday için olan oyların oluşturulma tarihleri, eyaletleri ve telefon numaraları nelerdir?",medium,1
+700,Yarışmacı 'Tabatha Gehling' ve 'Kelly Clauss'un ikisine de oy verenlerin alan kodlarını listele.,extra,1
+701,İsmi 'Al' içeren adayların isimlerini döndür.,medium,1
+702,1950'den sonra bağımsız olmuş bütün ülkelerin isimleri nelerdir?,easy,0
+703,1950'den sonra kurulmuş ülkelerin isimlerini ver.,easy,0
+704,Hükûmet biçimi cumhuriyet olan kaç ülke var?,easy,0
+705,Hükümet biçimi cumhuriyet olan kaç ülke var?,easy,0
+706,Karayipler bölgesindeki ülkelerin toplam yüzey alanı nedir?,easy,1
+707,Karayipler bölgesindeki ülkelerin toplam yüzey alanı nedir?,easy,1
+708,Angola hangi kıtada bulunuyor?,easy,1
+709,Anguilla'nın bulunduğu kıtanın ismi nedir?,easy,1
+710,Kabul şehri nerededir?,medium,1
+711,Kabul hangi bölgede bulunmaktadır?,medium,1
+712,Aruba'daki en popüler dil hangisidir?,extra,1
+713,Aruba'da en çok konuşulan dil nedir?,extra,1
+714,Brezilya'da nüfus ve ortalama yaşam süresi nedir?,medium,1
+715,Bana Brezilya'nın nüfusunu ve ortalama yaşam süresini ver.,medium,1
+716,Angola'nın bölgesi ve nüfusu nedir?,medium,1
+717,Angola hangi bölgeye aittir ve nüfusu nedir?,medium,1
+718,Orta Afrika bölgesindeki ülkelerin ortalama yaşam süresi nedir?,easy,1
+719,Orta Afrika bölgesindeki ülkelerin ortalama yaşam süresi nedir?,easy,1
+720,Asya'da ortalama yaşam süresi en az olan ülkenin ismi nedir?,hard,1
+721,Asya'daki en az ortalama yaşam süresine sahip ülkenin ismini ver.,hard,1
+722,Asya kıtasındaki toplam nüfus ve maksimum gayrisafi milli hasıla nedir?,medium,1
+723,"Asya kıtasında kaç kişi yaşıyor, ve aralarındaki en yüksek gayrisafi milli hasıla nedir?",medium,1
+724,Afrika'daki cumhuriyetlerin ortalama yaşam süresi nedir?,medium,1
+725,Afrika'da cumhuriyet olan ülkelerin ortalama yaşam süresini ver.,medium,1
+726,Asya ve Avrupa kıtasının toplam yüzey alanı nedir?,medium,1
+727,Asya veya Avrupa'da olan ülkelerin toplam yüzey alanını ver.,medium,1
+728,Gelderland semtinde kaç kişi yaşıyor?,easy,1
+729,Gelderland semtinin toplam nüfusu nedir?,easy,0
+730,Hükûmeti ABD toprağı olan bütün ülkelerin gayrisafi milli hasılaları ve toplam nüfusu nelerdir?,medium,1
+731,Hükûmeti ABD toprağı olan ülkelerin ortalama gayrisafi milli hasılaları ve toplam nüfuslarını ver.,medium,1
+732,Dünyada kaç tane benzersiz dil konuşuluyor?,easy,1
+733,Dünya'da konuşulan farklı dillerin sayısı nedir?,easy,1
+734,Afrika'da kaç tip hükümet vardır?,easy,1
+735,Afrika'da kaç tane farklı hükümet biçimi vardır?,easy,1
+736,Aruba'da kullanılan toplam dil sayısı nedir?,medium,1
+737,Aruba'da kaç dil konuşuluyor?,medium,1
+738,Afganistan'ın kaç tane resmi dili mevcuttur?,medium,1
+739,Afganistan'da kaç farklı resmi dil konuşulmaktadır?,medium,1
+740,En çok dili kullanan ülkenin ismi nedir?,extra,1
+741,En çok dili kullanan ülkenin ismini ver.,extra,1
+742,Dil çeşitliliği en fazla olan kıta hangisidir?,extra,1
+743,Hangi kıta en fazla dili konuşur?,extra,1
+744,Kaç tane ülke hem İngilizce hem de Felemenkçe konuşuyor?,easy,1
+745,İngilizce ve Felemenkçe kullanan ülkelerin sayısı nedir?,easy,1
+746,Hem İngilizce hem de Fransızca konuşan ülkelerin isimleri nelerdir?,extra,1
+747,Hem İngilizce hem de Fransızca konuşan ülkelerin isimlerini ver.,extra,1
+748,Resmi dilleri İngilizce ve Fransızca olan ülkelerin isimleri nelerdir?,extra,1
+749,Resmi dilleri İngilizce ve Fransızca olan ülkelerin isimlerini ver.,extra,1
+750,Çince konuşulan farklı kıta sayısı nedir?,medium,1
+751,Kaç kıta Çince konuşmaktadır?,medium,1
+752,İngilizce veya Felemenkçe konuşulan bölgeler nelerdir?,hard,1
+753,Hangi bölgelerde Felemenkçe ve İngilizce konuşuluyor?,hard,1
+754,İngilizce veya Felemenkçe'nin resmi dil olduğu ülkeler nelerdir?,extra,1
+755,Hangi ülkelerim resmi dili ya İngilizce ya da Felemenkçe'dir?,extra,1
+756,Asya kıtasında en popüler olan dil hangisidir?,extra,1
+757,Asya ülkeleri tarafından en fazla kullanılan dil nedir?,extra,1
+758,Hangi diller yalnızca cumhuriyet ile yönetilen tek bir ülkede konuşulmaktadır?,hard,1
+759,Hangi diller yalnızca cumhuriyet ile yönetilen tek bir ülke tarafından kullanılmaktadır?,hard,1
+760,İngilizce konuşan en fazla nüfusa sahip şehri bul.,extra,1
+761,İngilizce konuşan en kalabalık şehir nedir?,extra,1
+762,"En büyük yüzey alanına sahip Asya ülkesinin ismini, nüfusunu ve tahmini yaşam süresini bul.",hard,1
+763,"Toprağa göre en büyük Asya ülkesinin ismi, nüfusu ve ortalama yaşam süresi nelerdir?",hard,1
+764,İngilizce'nin resmi dil olmadığı ülkelerdeki tahmini ortalama yaşam süresi nedir?,extra,1
+765,İngilizce'nin resmi dil olmadığı ülkelerdeki tahmini yaşam süresini getir.,extra,1
+766,İngilizce kullanmayan ülkelerde yaşayan insanların toplam sayısı nedir?,extra,1
+767,İngilizce konuşmayan ülkelerde kaç kişi yaşıyor?,extra,1
+768,Devlet başkanı Beatrix olan ülkenin konuşulan resmi dili nedir?,medium,1
+769,Devlet başkanının ismi Beatrix olan ülkenin resmi dili nedir?,medium,1
+770,1930'dan önce kurulmuş ülkelerde konuşulan kaç farklı resmi dil vardır?,medium,1
+771,1930'dan önce kurulmuş ülkelerin toplam farklı resmi dil sayısı nedir?,medium,1
+772,Avrupa'daki herhangi bir ülkeden daha fazla yüzey alanına sahip ülkeler nelerdir?,hard,1
+773,Hangi ülkeler Avrupa'daki herhangi bir ülkeden daha büyük alana sahip?,hard,1
+774,Asya'daki herhangi bir ülkeden daha az nüfusa sahip Afrika ülkeleri nelerdir?,extra,1
+775,Herhangi bir Asya ülkesinden daha az nüfusa sahip Afrika ülkeleri hangileridir?,extra,1
+776,Hangi Asya ülkeleri Afrika'daki herhangi bir ülkeden daha fazla nüfusa sahiptir?,extra,1
+777,Afrika'daki herhangi bir ülkeden daha fazla nüfusa sahip Asya ülkeleri nelerdir?,extra,1
+778,İngilizce konuşmayan ülkelerin ülke kodları nelerdir?,hard,1
+779,İngilizce konuşmayan ülkelerin ülke kodunu döndür.,hard,1
+780,İngilizce dışında diğer dillerin konuşulduğu ülkelerin ülke kodları nelerdir?,easy,1
+781,İnsanları İngilizce konuşmayan ülkelerin ülke kodları nelerdir?,easy,1
+782,İngilizce konuşmayan ve cumhuriyet ile yönetilmeyen ülkelerin kodları nelerdir?,hard,1
+783,İngilizce konuşulmayan ve hükümeti cumhuriyet olmayan ülkelerin kodlarını getir.,hard,1
+784,İngilizce'nin resmi olmadığı Avrupa ülkelerinde bulunan şehirler hangileridir?,extra,1
+785,Avrupa'da İngilizcenin resmi dil olmadığı şehirler nelerdir?,extra,1
+786,Hangi benzersiz şehirler Çincenin resmi dil olduğu Asya ülkelerindedir?,hard,1
+787,Asya'da bulunan ve resmi dili Çince olan farklı şehir isimlerini döndür.,hard,1
+788,"En az nüfusa sahip ülkenin ismi, bağımsızlık yılı ve yüzey alanı nedir?",medium,1
+789,"En az nüfusa sahip ülkenin ismini, bağımsızlık yılını ve yüzey alanını ver.",medium,1
+790,"En fazla yüzey alanına sahip ülkenin nüfusu, ismi ve lideri nelerdir?",medium,1
+791,"En fazla alana sahip ülkenin ismini, nüfusunu ve başkanını ver.",medium,1
+792,En az 3 dil konuşulan her ülke için ülke ismini ve konuşulan dil sayısını döndür.,medium,1
+793,İkiden fazla dili konuşan ülkelelerin isimleri ve konuştukları dil sayıları nelerdir?,medium,1
+794,Her bölgede nüfusu şehirlerin ortalama nüfusundan büyük olan şehir sayısını bul.,extra,1
+795,Her semtteki kaç şehrin nüfusu bütün şehirler arasında ortalamadan yüksektir?,extra,1
+796,Ortalama yaşam süresinin 72'den fazla olduğu her yönetim biçiminin ismini ve toplam nüfusunu bul.,medium,1
+797,Ortalama tahmini yaşam süresi 72'den büyük olan hükümetlerin toplam nüfusu ve tüm yönetim biçimleri nelerdir?,medium,1
+798,Tahmini yaşam süresi 72'den az olan kıtaların tahmini yaşam sürelerini ve toplam nüfusunu bul.,medium,1
+799,Ortalama yaşam süresinin 72'den az olduğu farklı kıtaların toplam nüfusları ve ortalama yaşam süreleri nelerdir?,medium,1
+800,En büyük yüzey alanlı 5 ülkenin isimleri ve alanları nelerdir?,medium,1
+801,Yüzey alanı en büyük 5 ülkenin isimlerini ve yüzey alanlarını döndür.,medium,1
+802,Nüfusu en büyük 3 ülkenin isimleri nelerdir?,medium,1
+803,En kalabalık 3 ülkenin isimlerini döndür.,medium,0
+804,Nüfusu en az olan 3 ülkenin isimleri nelerdir?,medium,0
+805,En az insana sahip 3 ülkenin isimlerini döndür.,medium,1
+806,Asya'da kaç ülke vardır?,easy,1
+807,Asya'daki ülke sayısını say.,easy,1
+808,Avrupa kıtasında olan ve 80000 nüfusa sahip ülkelerin isimleri nelerdir?,medium,0
+809,Avrupa kıtasında olan ve nüfusu 80000 olan ülkelerin isimlerini ver.,medium,0
+810,Yüzey alanı 3000'den büyük olup Kuzey Amerika'da bulunan ülkelerin toplam nüfusu ve ortalama yüzey alanı nedir?,hard,1
+811,Yüzey alanı 3000'den fazla olup Kuzey Amerika'da bulunan ülkelerin toplam nüfusunu ve ortalama yüzey alanını ver.,hard,1
+812,Nüfusu 16000 ile 900000 arasında olan şehirler nelerdir?,easy,1
+813,Nüfusu 160000 ve 900000 arasında olan şehirlerin isimlerini döndür.,easy,0
+814,En çok ülke tarafından konuşulan dil hangisidir?,hard,1
+815,En çok ülkede konuşulan dili göster.,hard,1
+816,Her ülke  için yüzdelik olarak en fazla konuşulan dil nedir?,medium,1
+817,Farklı ülkelerin ülke kodları nelerdir ve her biri için insanlar tarafından en fazla konuşulan diller nelerdir?,medium,1
+818,İspanyolcayı konuşan nüfusun en çok olduğu ülke sayısı nedir?,extra,1
+819,İspanyolcanın ağırlıklı olarak konuşulan dil olduğu ülkelerin sayısını say.,extra,1
+820,İnsanların en büyük yüzdesinin İspanyolca konuştuğu ülkelerin kodları nelerdir?,medium,1
+821,Ağırlıklı olarak İspanyolca konuşulan ülkelerin kodunu döndür.,medium,1
+822,Kaç tane orkestra şefi var?,easy,0
+823,Orkestra şefi sayısını say.,easy,0
+824,Yaşlarına göre sıralanmış şekilde orkestra şeflerinin isimlerini listele.,easy,0
+825,Yaşlarına göre sıralanmış olarak orkestra şeflerinin isimleri nelerdir?,easy,0
+826,ABD' uyruklu olmayan orkestra şeflerinin isimleri nelerdir?,easy,0
+827,ABD' uyruklu olmayan orkestra şeflerinin isimlerini döndür.,easy,0
+828,Kuruldukları yıllara göre azalacak sırada orkestraların kayıt şirketleri nelerdir?,easy,1
+829,Bulundukları yıllara göre azalacak şekilde sıralanmış olarak orkestraların kayıt şirketlerini döndür.,easy,1
+830,Gösterilerin ortalama katılımı nedir?,easy,0
+831,Bütün gösteriler arasındaki ortalama katılımı döndür.,easy,0
+832,Performans türü 'Canlı final' olmayan performansların maksimum ve minimum payları nelerdir?,medium,0
+833,Performans türü 'Canlı final' olmayan performansların maksimum ve minimum paylarını döndür.,medium,0
+834,Orkestra şeflerinin kaç farklı uyruğu vardır?,easy,0
+835,Orkestra şeflerinin farklı uyruklarının sayısını say.,easy,0
+836,Çalışma yıllarına göre orkestra şeflerinin isimlerini listele.,easy,1
+837,Azalacak şekilde çalıştığı yıl sırasına göre sıralanmış olarak orkestra şeflerinin isimleri nelerdir?,easy,1
+838,En çok yıl çalışmış orkestra şefinin ismini listele.,medium,1
+839,En çok yıl çalışmış olan orkestra şefinin ismi nedir?,medium,1
+840,Orkestra şeflerinin isimlerini ve yönettikleri orkestraları göster.,medium,1
+841,Orkestra şeflerinin isimleri ve yönettikleri orkestralar nelerdir?,medium,1
+842,Birden fazla orkestrayı yönetmiş orkestra şeflerinin isimlerini göster.,medium,0
+843,Birden fazla orkestrayıı yönetmiş orkestra şeflerinin isimleri nelerdir?,medium,1
+844,En fazla orkestrayı yönetmiş orkestra şefinin ismini göster.,extra,0
+845,En fazla orkestrayı yönetmiş olan orkestra şefinin ismi nedir?,extra,0
+846,Lütfen 2008'den sonra kurulmuş orkestraları yönetmiş olan orkestra şefinin ismini göster.,medium,0
+847,2008'den sonra orkestra yönetmiş orkestra şeflerinin isimleri nelerdir?,medium,0
+848,Kayıt şirketlerini ve her şirketin orkestra sayılarını göster.,medium,1
+849,Her kayıt şirketi kaç tane orkestrayı yönetiyor?,medium,1
+850,Lütfen orkestra sayısına göre artacak şekilde sıralanmış orkestraların kayıt şeklini göster.,medium,1
+851,Kullanım sıklığına göre sıralanmış bir şekilde orkestraların başlıca kayıt şekilleri nelerdir?,medium,1
+852,En fazla orkestra tarafından paylaşılan kayıt şirketini listele.,hard,1
+853,En fazla orkestra tarafından kullanılmış kayıt şirketi nedir?,hard,1
+854,Hiçbir gösterisi olmayan orkestraların isimlerini listele.,hard,1
+855,Hiçibr performans gerçekleştirmemiş orkestralar nelerdir?,hard,1
+856,2003'den önce ve sonra bulunmuş orkestralar tarafından paylaşılan kayıt şirketlerini göster.,hard,1
+857,2003'den önce ve sonra kurulmuş orkestralar tarafından kullanılan kayıt şirketleri nelerdir?,hard,1
+858,"Kayıt formatı ""CD"" veya ""DVD"" olan orkestraların sayısını bul.",medium,0
+859,Kayıt formatı CD veya DVD olan orkestraların sayısını say.,medium,0
+860,Birden fazla gösteri yapmış orkestraların kurulduğu yılları göster.,medium,1
+861,Birden fazla performansı olan orkestraların kuruluş yılları nelerdir?,medium,1
+862,Kaç tane lise öğrencisi var?,easy,0
+863,Lise öğrencilerini say.,easy,0
+864,Her lise öğrencisinin isimlerini ve notlarını göster.,medium,1
+865,Her lise öğrencisinin isimleri ve sınıfları nelerdir?,medium,0
+866,Lise öğrencilerinin tüm sınıflarını göster.,easy,1
+867,Lise öğrencisinin sınıfı nedir?,easy,1
+868,Kyle hangi sınıftadır?,easy,0
+869,Kyle isimli lise öğrencilerinin sınıfını döndür.,easy,0
+870,10'uncu sınıftaki bütün lise öğrencilerinin isimleri nelerdir?,easy,1
+871,10'uncu sınıftaki bütün lise öğrencilerinin isimleri nelerdir?,easy,0
+872,Kyle isimli lise öğrencisinin numarasını göster.,easy,0
+873,Kyle'ın numarası nedir?,easy,0
+874,9'uncu veya 10'uncu sınıflarda kaç tane lise öğrencisi vardır?,medium,0
+875,9 veya 10. sınıfta olan lise öğrencilerini say.,medium,0
+876,Her sınıf için lise öğrencisi sayısını göster.,medium,1
+877,Her sınıfta kaç tane lise öğrencisi vardır?,medium,1
+878,Hangi sınıf en fazla lise öğrencisine sahiptir?,hard,1
+879,En çok lise öğrencisine sahip sınıfı döndür.,hard,1
+880,En az 4 öğrenciye sahip bütün sınıfları göster.,easy,1
+881,Hangi sınıflar 4 veya daha fazla lise öğrencisine sahiptir?,easy,0
+882,Öğrenci numaraları ve her biriyle ilişkili arkadaş sayılarını göster.,medium,1
+883,Her öğrenci kaç tane arkadaşa sahiptir?,medium,1
+884,Lise öğrencilerinin isimlerini ve arkadaş sayılarını göster.,medium,1
+885,Lise öğrencilerinin isimleri nelerdir ve her birinin kaç tane arkadaşı var?,medium,1
+886,En fazla arkadaşa sahip lise öğrencisinin ismi nedir?,extra,1
+887,En fazla arkadaşa sahip olan lise öğrencisinin ismini döndür.,extra,1
+888,En az 3 arkadaşı olan lise öğrencilerinin isimlerini göster.,medium,1
+889,3 veya daha fazla arkadaşa sahip lise öğrencilerinin isimleri nelerdir?,medium,1
+890,Lise öğrencisi Kyle'ın arkadaşlarının isimlerini göster.,hard,1
+891,Lise öğrencisi Kyle'ın arkadaşlarının isimlerini döndür.,hard,1
+892,Lise öğrencisi Kyle'ın kaç tane arkadaşı vardır?,medium,1
+893,Kyle'ın arkadaş sayısını say.,medium,1
+894,Hiç arkadaşı olmayan bütün öğrencilerin numaralarını göster.,hard,1
+895,Arkadaşı olmayan lise öğrencilerinin numaraları nelerdir?,hard,1
+896,Hiçbir arkadaşı olmayan lise öğrencilerinin isimlerini göster.,hard,0
+897,Arkadaşı olmayan öğrencilerin isimleri nelerdir?,hard,0
+898,Arkadaşa sahip ve biri tarafından beğenilen liselilerin numaralarını göster.,hard,1
+899,Hem arkadaşa sahip hem de beğenilen öğrencilerin numaraları nelerdir?,hard,1
+900,Arkadaşı olan ve bazıları tarafından beğenilen bütün öğrencilerin isimlerini göster.,hard,1
+901,Hem arkadaşları olan hem de beğenilen öğrencilerin isimleri nelerdir?,hard,1
+902,Her öğrenci numarası için beğeni sayısını say.,medium,1
+903,Her öğrenci numarasına kaç tane beğeni karşılık geliyor.,medium,1
+904,Beğenilen öğrencilerin isimlerini ve kaç kere beğenildiklerini göster.,medium,1
+905,Beğenisi olan lise öğrencilerinin isimleri nedir ve kaç beğenileri vardır?,medium,1
+906,En çok beğeniye sahip lise öğrencisinin ismi nedir?,extra,1
+907,En fazla beğeniye sahip öğrencinin ismini ver.,extra,1
+908,En az 2 beğenisi olan öğrencilerin isimlerini göster.,medium,1
+909,2 veya daha fazla beğeniye sahip öğrencilerin isimleri nelerdir?,medium,1
+910,Sınıfı 5'ten yüksek olan ve en az 2 arkadaşı olan öğrencilerin isimlerini göster.,hard,1
+911,Sınıfı en az 5 veya en az 2 arkadaşı olan lise öğrencilerinin isimleri nelerdir?,hard,1
+912,Kyle'ın kaç ne beğenisi var?,medium,0
+913,Kyle adlı liselinin beğeni sayısını döndür.,medium,0
+914,Arkadaşı olan tüm öğrencilerin ortalama sınıfını bul.,hard,1
+915,Arkadaşı olan lise öğrencilerinin ortalama sınıfı nedir?,hard,1
+916,Arkadaşı olmayan öğrencilerin minimum sınıfını bul.,extra,0
+917,Hiçbir arkadaşı olmayan öğrencilerden en düşük sınıfta olanların sınıfı nedir?,extra,1
+918,Hangi şehirlerde sahipler ve profesyoneller yaşamaktadır?,hard,1
+919,Sahiplerin ve profesyonellerin yaşadığı eyaletleri bul.,hard,1
+920,Tedavi görmüş köpeklerin ortalama yaşı nedir?,hard,1
+921,Tedavi görmüş köpeklerin ortalama yaşını bul.,hard,1
+922,"Hangi profesyoneller Indiana eyaletinde yaşıyor veya 2'den fazla tedavi yaptı? Numaralarını, soyadlarını ve telefon numaralarını sırala.",extra,1
+923,"Indiana'da yaşayan veya 2'den fazla tedavi yapmış olan profesyonellerin numarası, soyismi ve telefon numarasını bul.",extra,1
+924,Tedavisi sahibine 1000'den fazla masrafa sebep olmamış köpekler hangileridir? Köpek isimlerini listele.,hard,1
+925,Sahibin tedavisi için 1000'den fazla harcama yapmadığı köpeklerin isimleri neler?,hard,1
+926,Profesyoneller veya sahipler için kullanılan fakat köpek ismi olarak kullanılmayan isimler nelerdir?,hard,1
+927,Profesyoneller veya sahipler için kullanılan fakat köpek ismi olarak kullanılmayan isimleri bul.,hard,1
+928,"Hangi profesyonel köpeklere tedavi yapmamıştır? Profesyonelin numarasını, rolünü ve epostasını listele.",extra,1
+929,"Herhangi bir tedavi yapmamış olan profesyonellerin numarasını, rolünü ve eposta adresini ver.",extra,1
+930,"Hangi sahibin en fazla köpeği var? Sahip numarası, ismi ve soyismini listele.",extra,1
+931,"En fazla köpeğe sahip kişinin numarasını, ismini ve soyismini döndür.",extra,1
+932,"En az 2 tedavi yapan profesyoneller kimlerdir? Numaralarını, rollerini ve isimlerini listele.",medium,1
+933,"İki veya daha fazla tedavi gerçekleştirmiş profesyonellerin numarası, rolü ve ismi nelerdir?",medium,1
+934,En fazla köpeğin bulunduğu cinsin ismi nedir?,extra,1
+935,En fazla köpeğin bulunduğu köpek cinsi nedir? İsmini ver.,extra,0
+936,Kendi köpeğinin tedavisi için en çok ödemiş sahip hangisidir? Sahip numarasını ve soyadını listele.,extra,1
+937,Bana köpeklerinin tedavisinde en fazla harcama yapmış sahiplerin numaralarını ve soyisimlerini söyle.,extra,1
+938,En az maliyete sahip olan tedavi türünün açıklaması nedir?,extra,1
+939,Toplam maliyeti en az olan tedavinin açıklamasını ver.,extra,1
+940,Hangi sahip köpekleri için en çok para ödemiştir? Sahip numarasını ve posta kodunu göster.,extra,1
+941,Köpekleri için en çok para harcayan sahibin sahip numarasını ve posta kodunu bul.,extra,1
+942,Hangi profesyonel en az iki tedavi gerçekleştirmiştir? Profesyonel numarasını ve telefon numarasını listele.,medium,0
+943,İki veya daha fazla tedavi yapmış profesyonellerin numaralarını ve telefon numaralarını göster.,medium,0
+944,Ortalamanın altında maliyetle tedavi yapmış profesyonellerin isimleri ve soyisimleri nelerdir?,extra,1
+945,Hangi profesörler ortalamanın altında bir ücretle tedavi uygulamıştır. Onların isimlerini ve soyisimlerini ver.,extra,1
+946,Her tedavinin tarihini bu tedaviyi yapmış profesyonelin ismiyle birlikte sırala.,medium,1
+947,Tedavilerin tarihi ve tedaviyi yapmış profesyonellerin isimleri nelerdir?,medium,1
+948,Tedavi maliyetlerini ve ilgili tedavi türü açıklamasını listele.,medium,1
+949,Her tedavinin maliyeti ve açıklaması nelerdir?,medium,1
+950,"Her sahibin ismi, soyismi ve köpeğinin boyutunu listele.",medium,1
+951,"Her sahibin ismi, soyismi ve köpeğinin boyutu nedir?",medium,1
+952,Sahiplerin isimlerini ve köpeklerinin isimlerini listele.,medium,0
+953,Sahiplerin ve köpeklerinin ismi nelerdir?,medium,0
+954,En nadir köpek cinsinin isimlerini ve tedavi tarihlerini listele.,extra,1
+955,Hangi köpekler en nadir cinstendir? İsimlerini ve tedavi tarihlerini göster.,extra,1
+956,Hangi köpeklerin sahipleri Virginia'da yaşıyor? Sahibin ve köpeğin ismini listele.,medium,1
+957,Virginia'da yaşayan sahiplerin isimlerini ve sahip oldukları köpeklerin isimlerini bul.,medium,1
+958,Tedavi geçirmiş köpeklerin varış ve ayrılış tarihleri nelerdir?,medium,1
+959,Tedavi yapılmış köpeklerin varış ve ayrılış tarihlerini bul.,medium,1
+960,En genç köpeğin sahibinin soyismini listele.,extra,1
+961,En genç köpeğe kim sahiptir? Bana soyadını ver.,extra,1
+962,Hawaii ya da Winsconsin'de yaşayan profesyonellerin eposta adreslerii listele.,medium,1
+963,Hawaii eyaleti veya Wisconsin eyaletinde yaşayan profesyonellerin epostaları nelerdir?,medium,1
+964,Bütün köpeklerin varış ve ayrılış tarihleri nelerdir?,medium,0
+965,Tüm köpekler için varış ve ayrılış tarihlerini listele.,medium,1
+966,Kaç tane köpek herhangi bir tedavi geçirdi?,easy,1
+967,Tedavi sürecinden geçmiş köpeklerin sayısını say.,easy,1
+968,"Kaç profesyonel, köpek tedavi etmiştir?",easy,1
+969,Şimdiye kadar köpek tedavi etmiş profesyonellerin numaralarını bul.,easy,1
+970,"West' kelimesi içeren bir şehirde yaşayan profesyoneller hangileridir? Rollerini, caddelerini, şehirlerini ve eyaletlerini listele.",medium,1
+971,"West' kelimesini içeren bir şehirde yaşayan profesyonellerin rolünü, sokağını, şehrini ve eyaletini bul.",medium,1
+972,"North' substring'ini içeren eyalette yaşayan sahipler hangileridir? İsmini, soyismini ve epostasını listele.",medium,0
+973,"İçinde 'North' kelimesi geçen eyaletlerde yaşayan sahiplerin isimlerini, soyisimlerini ve epostalarını döndür.",medium,1
+974,Kaç köpeğin yaş ortalamanın altındadır?,hard,1
+975,Yaşı ortalamanın altında olan kaç tane köpek var?,hard,1
+976,En son tedavinin masrafı nedir?,medium,1
+977,En son yapılan tedavinin masrafını göster.,medium,1
+978,Kaç tane köpek hiç tedavi geçirmedi?,extra,1
+979,Bana herhangi bir tedavi geçirmemiş köpeklerin sayısını söyle.,extra,1
+980,Kaç sahibin geçici süreliğine köpeği yok?,extra,1
+981,Şu anda köpeği olmayan sahip sayısını bul.,extra,1
+982,Kaç profesyonel herhangi bir köpeğe tedavi yapmamıştır?,extra,1
+983,Hiçbir köpeğe tedavi yapmamış profesyonel sayısını bul.,extra,1
+984,"Terk edilmiş köpeklerin isimlerini, yaşlarını ve ağırlıklarını listele. 1 evet, 0 ise hayır anlamına geliyor.",medium,0
+985,"Terk edilen köpeklerin isimleri, yaşları ve ağırlıkları nelerdir? Tabloda 1 evet, 0 da hayır anlamına gelmektedir.",medium,0
+986,Köpeklerin ortalama yaşı kaçtır?,easy,0
+987,Bütün köpeklerin ortalam yaşını heaspla.,easy,0
+988,En yaşlı köpeğin yaşı nedir?,easy,0
+989,En yaşlı köğeğin yaşını söyle.,easy,0
+990,Her masraf ne kadar tutuyor? Masraf türünü ve miktarını listele.,medium,1
+991,Her masraf türünü ve miktarını sırala.,medium,0
+992,En pahalı masraf türü ne kadar tutuyor?,easy,0
+993,En pahalı masraf türü ne kadar tutuyor?,easy,0
+994,"Bütün profesyonellerin epostalarını, cep telefon numaralarını ve ev telefon numaralarını sırala.",medium,0
+995,"Her profesyonelin eposta adresi, telefon numarası ve ev telefonu numarası nedir?",medium,1
+996,Köpekler için mümkün olan bütün cins türü ve boyut türü kombinasyonları nelerdir?,medium,1
+997,Köpeklerin farklı cins ve boyut türü kombinasyonlarını bul.,medium,1
+998,Yaptıkları tedavinin açıklamasıyla birlikte tüm profesyonellerin adlarını listele.,medium,1
+999,Her profesyonelin ismi ve gerçekleştirdikleri tedavinin açıklaması nelerdir?,medium,1
+1000,Kaç tane şarkıcı var?,easy,0
+1001,Kaç tane şarkıcı var?,easy,0
+1002,Öz varlıkları artan sırada şarkıcıların isimlerini listele.,easy,1
+1003,Artan öz varlıklarına göre şarkıcıların isimleri nelerdir?,easy,1
+1004,Şarkıcıların doğum yılları ve vatandaşlıkları nelerdir?,medium,0
+1005,Şarkıcıların doğum yılları ve vatandaşlıkları nelerdir?,medium,0
+1006,Fransa' vatandaşı olmayan şarkıcıların isimlerini sırala.,easy,1
+1007,Fransa vatandaşı olmayan şarkıcıların isimlerini nelerdir?,easy,1
+1008,1948 veya 1948'da doğmuş olan şarkıcıların isimlerini göster.,medium,1
+1009,Doğum yılı 1948 veya 1949'da olan şarkıcıların isimleri nelerdir?,medium,0
+1010,En büyük net servete sahip şarkıcının adı nedir?,medium,0
+1011,En değerli şarkıcının ismi nedir?,medium,1
+1012,Şarkıcıların farklı vatandaşlıklarını ve her vatandaşlık için şarkıcı sayısını göster.,medium,0
+1013,Her vatandaşlık için o ülkeden kaç şarkıcı var?,medium,1
+1014,Lütfen şarkıcıların en sık vatandaşlığını göster.,hard,1
+1015,En yaygın şarkıcı vatandışlığı nedir?,hard,1
+1016,Farklı vatandaşlıkları ve her vatandaşlıktan şarkıcıların maksimum net değerini göster.,medium,1
+1017,Her vatandaşlık için maksimum öz varlık nedir?,medium,1
+1018,Şarkıcıların şarkı başlıklarını ve isimlerini göster.,medium,1
+1019,Şarkı ve şarkıcı isimleri nelerdir?,medium,1
+1020,Şarkıları 300000'den fazla satmış şarkıcıların farklı isimlerini göster.,medium,1
+1021,300000'den fazla satış yapan şarkıcıların farklı isimleri nelerdir?,medium,1
+1022,Birden fazla şarkısı olan şarkıcıların isimlerini göster.,medium,1
+1023,Birden fazla şarkısı olan şarkıcıların isimleri nelerdir?,medium,1
+1024,Şarkıcıların isimlerini ve şarkılarının toplam satışını göster.,medium,1
+1025,Her şarkıcı ismi için şarkılarının toplam satışı kaçtır?,medium,1
+1026,Hiçibr şarkısı olmayan şarkıcıların isimlerini listele.,hard,1
+1027,Herhangi bir şarkısı olmayan şarkıcıların isimleri nelerdir?,hard,1
+1028,Doğum yılı 1945'ten önce ve 1955'ten sonra olan şarkıcıların vatandaşlıklarını göster.,hard,1
+1029,1945'den önce ve 1955'den sonra doğmuş olan şarkıcılar tarafından paylaşılan vatandaşlıklar hangileridir?,hard,1
+1030,Toplamda kaç farklı mevcut özellik vardır?,easy,0
+1031,Aircon'un özellik türü ismi nedir?,medium,1
+1032,O koda ait olan mülklerin mülk türü açıklamalarını göster.,medium,1
+1033,1'den fazla odaya sahip evlerin veya apartmanların mülklerinin isimleri nelerdir?,hard,1

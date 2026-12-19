@@ -1,0 +1,867 @@
+soru_id,soru,hardness,etiket
+5630,Her yüzücünün tüm ayrıntılarını bulun.,easy,0
+6210,Farklı durumları ve her durum için hız treni sayısını göster.,medium,0
+1380,En yüksek maaşa sahip eğitmen kimdir?,medium,0
+6164,Ciltleri olan farklı sanatçıların sayısını say.,easy,0
+8174,Dallas'taki işletmeler hakkında bahşiş yazan tüm kullanıcıları bul.,hard,1
+6769,Kaç tane öğretim üyesi bir aktiviteye katılmaktadır?,easy,1
+3582,Mp4 olarak mevcut veya 720'den yüksek çözünürlüğü olan bütün şarkıların numarası nelerdir?,hard,0
+6945,Kaç tane mimar kadındır?,easy,1
+6331,Bütün şehirlerin ve eyaletlerin isimleri nelerdir?,hard,1
+6110,Toplamda en fazla ürünü sipariş eden müşterinin ismini döndür.,extra,1
+3551,En popüler dosya formatı nedir?,hard,1
+6341,Parti servislerinii en çok kullanan partinin e-postasını döndür.,extra,1
+2598,Bu hanın modern odalarında kalabilecek toplam kişi sayısı nedir?,easy,1
+219,Fiyatı 5000000'den fazla olan yayınların farklı yayınevleri nelerdir?,easy,0
+3335,Soyadı S harfi ile başlayan ve ACCT-211 dersini alan öğrencinin ismi nedir?,extra,1
+2152,Herhangi bir etkinliğe katılmış katılımcıların farklı kimlikleri nelerdir?,easy,1
+4941,Ortalama şehir alanından daha büyük alana sahip bütün ilçelerin toplam nüfusu nedir?,hard,1
+7571,Yazar Peter Mertens ve Dina Barbian'ın makaleleri,extra,1
+6131,Toplam sipariş miktarı en büyük olan ürünün ismini ve numarasını bul.,extra,1
+6584,Brander şaraphanesinde şarap üretilmeden önce üretilen şarapların isimleri nelerdir?,hard,1
+8469,Nükleer silahlar ile alakalı bütün filmler bul.,hard,0
+2844,Toplam müşteri sayısını bul.,easy,1
+1578,İşlem sayısını say.,easy,0
+5195,En çok albüme sahip etiket nedir?,hard,0
+4213,Ebba adlı çalışanın oynadığı rolün ismini ve açıklamasını göster.,medium,0
+1365,İstatistik bölümünde verilen fakat Psikoloji bölümünde verilmeyen derslerin başlığını bul.,hard,1
+4236,Her çalışanın numarasını ve yetkilendirdiği doküman imhası sayısını göster.,medium,1
+7207,Alabama'nın en düşük yükseltisinden daha düşük yükseltiye sahip eyalet sayısını bul.,hard,1
+679,En fazla hesaba sahip müşterinin müşteri numarasını ve hesap sayısını göster.,hard,1
+2138,Evlilik' tür koduna sahip hizmetlerin etkinlik detayları nelerdir?,medium,1
+2005,Genel merkezleri ve her genel merkezdeki şirket sayılarını sırala.,medium,0
+7788,TAIL'de NIPS'te yayınlanan makaleleri listele.,extra,1
+4993,Her eyaletteki en az kayıt olan okulun ismi nedir?,medium,1
+6516,En az saat gereken projenin ismi ve ona atanan bilim insanlarının isimleri nedir?,extra,1
+5715,Ortalamadan daha genç olan bütün öğrencilerin adı ve soyadı nedir?,extra,0
+5109,Ortalamadan daha fazla tutan ürünlerin farklı isimleri nelerdir?,hard,1
+5973,Bütün video oyunları türlerini göster.,easy,0
+3976,John Wen adlı hekimin eğitim aldığı prosedürlerin ortalama maliyeti nedir?,hard,1
+8217,2010'da Michelle kaç tane işletmeyi değerlendirdi?,hard,0
+2939,"Kira oranı 0,99, envanteri 3'ün altında olan filmin ismi ve numarası nedir?",extra,1
+3264,En erken doğum tarihi olan çalışanın adları ve soyadları nelerdir?,medium,1
+3263,En yaşlı çalışanın ismi ve soyismi nedir?,medium,1
+5947,Çoğu turistik yerin ait olduğu atraksiyon türünün açıklaması ve kodu nelerdir?,extra,1
+4182,Bütün konum kodlarını ve isimlerini listele.,medium,0
+2499,En düşük ortalama puana sahip bütün filmlerin isimleri ve ortalma puanları nelerdir?,extra,1
+5408,En az iki mağazanın açıldığı tüm açılış yıllarını listeleyin.,easy,1
+527,Herhangi bir besin türüne alerjisi olmayan öğrencilerin ad ve soyadlarını yazınız.,extra,1
+3483,Pazarlama departmanıyla alakalı bütün bilgileri görüntüle.,easy,0
+2511,3 ile 5 arasında yıldızı olan bütün filmlerin isimleri nelerdir?,medium,1
+977,Tüm okulları ve takma adlarını kuruluş yıllarına göre listeleyin.,medium,1
+1146,En çok dağa sahip olan sırayı göster.,hard,1
+5609,Hangi ülkenin en fazla 3 stadyumu listelenmiştir?,easy,1
+3836,En çok derse kayıt olmuş öğrencinin öğrenci numarasını ve giriş ismini bul.,extra,1
+1083,"Farklı oyuncular kimlerdir, hangi sezonda oynamışlardır, ve bulundukları takımın ismi nedir?",medium,1
+7363,Hangi eyaletin nüfus yoğunluğu en yüksektir?,hard,0
+7417,En kalabalık nüfuslu eyalete komşu olan eyaletler hangileridir?,hard,0
+643,Filmler çalma listesinde olup müzik çalma listesinde olmayan parçaların isimleri nelerdir?,extra,0
+3433,Bir yönetici altında çalışanların maaşlarını ve yönetici numaralarını bul.,medium,1
+2410,200'den uzun veya 190'dan kısa kişilerin isimlerini bul.,medium,0
+8078,1995 yılında academic radiology hangi makaleler yayınlandı?,medium,1
+8038,Takashi Matsumoto hangi bilimsel dergilerde yayın yapmaktadır?,extra,1
+8484,2013'teki House of Cards televizyon serisinin yönetmeni kimdir?,hard,1
+2022,Banka sanayisinde olmayan şirketlerin genel merkezleri nelerdir?,hard,1
+4151,"İsmi ""Universal"" kelimesini içeren stüdyonun yapımcılığını üstlendiği filmlerin isimleri ve stüdyoları nelerdir?",medium,1
+2992,100 dakikadan uzun veya PG olan ama değiştirme bedeli 200'den fazla olan filmler dışındaki bütün filmleri bul. Başlıklarını sırala.,extra,1
+6810,Rusya merkezli havayollarının sayısı nedir?,easy,1
+7928,en çok alıntısı olan parsing makaleleri,extra,0
+2656,Kira borçlarından kaç meclis vergisi toplanmaktadır?,easy,1
+3233,Bilgisayar Bilgi Sistemleri departmanında kaç ders verilmektedir?,medium,1
+3475,Ortalamadan yüksek maaş alan bütün çalışanların numaralarını bul.,hard,1
+2165,En küçük tur zamanına sahip sürücünün ismi ve soyismi nedir?,hard,1
+107,İstatistik derslerine katılan öğrencilerin numaralarını katılım tarihlerine göre listele.,hard,1
+7714,"ACL'de 2012 yılında ""Parsing"" ile ilgili hangi makaleler yayınlanmıştır?",extra,1
+8487,1980'den sonra New York City'de doğmuş bütün kadın oyuncuları bul.,medium,0
+8360,2000'den önce PVLDB'de yayınlanan makalelerin sayısını bana bildir.,medium,0
+6619,"""Ananthapuri Express"" ve ""Guruvayur Express"" trenlerine hizmet eden istasyonların isimleri nelerdir?",extra,1
+5217,"""Hello"" soyisimli müzisyen tarafından kullanılan bütün enstrümanlar nelerdir?",medium,1
+2215,Fransa veya Belçika'daki pistlerin kimliklerini ve konumlarını bul.,extra,1
+7250,kentucky sınırındaki eyalet sayısı nedir?,easy,0
+5533,"""Tohumlar"" kategorisindeki ürün sayısını hesapla.",easy,1
+4918,En yüksek nüfusa sahip ilçedeki bütün mağazaları bul.,extra,1
+486,En genç öğrencinin soyadını belirt.,hard,0
+4759,2016'da atanan personellerin isimlerini ve cinsiyetlerini döndür.,hard,1
+8267,"""H.V. Jagadish""in içinde bulunduğu organizasyonu bana döndür.",medium,0
+2854,En çok kullanılan ödeme yöntemini bul.,hard,1
+4854,Hangi kuruluşlar başkalarının ebeveyn kuruluşu değildir? Kuruluş numaralarını listele.,hard,1
+8167,Los Angeles'ta deniz ürünü servis eden bütün restoranları bul.,hard,1
+3457,İki kişi tarafından veya 300 günden uzun sürede yapılan işlerin numaralarını göster.,medium,1
+1153,Vücut geliştiricileri için ortalama koparma puanı nedir?,easy,0
+5652,50'den büyük veya 46'dan küçük yaşı olan yöneticileri olan ülkeleri göster.,medium,1
+2238,Her teknisyen için takımı ve başlangıç yılı nedir?,medium,1
+4703,Ya 3 kredisi olan ya da 1 kredisi fakat 4 saati olan derslerin isimlerini bul.,hard,1
+2625,"Kaç tane oda 120'den daha fazla tutuyor, her dekor türü için?",medium,1
+3363,Pozisyonu 20'den fazla puan almış oyuncular tarafından alınmış ortalama puan sayısı ile oyuncu pozisyonlarını listele.,easy,1
+8354,"""University of Michigan""da 2000'den sonra PVLDB'deki makalelerin sayısını bana döndür.",extra,1
+1636,Kayıtlarda kaç kadın 30 yaşından daha yaşlıdır?,medium,1
+2194,2000'den sonra İspanya'da yapılmış yarışların isimleri nelerdir?,medium,1
+4364,İlk Başvuru' kelimesiyle başlayan doküman türü hangisidir?,medium,1
+7395,Çoğu eyaletten hangi nehir geçiyor,hard,1
+2573,Taban fiyatı 160 doların altında ve iki yatağı olan bütün modern odaların isimleri nedir?,medium,1
+3765,Her kanal sahibi için toplam kanal yüzdelik payı nedir?,medium,1
+4015,İkiden fazla gemiye sahip milletlerin ismi nedir?,easy,1
+7833,semantic parsing için kullanılan büyük ölçekli veri setleri,extra,0
+348,1000'den fazla uzaklığı kat edebilen bütün uçakların numaraları nelerdir?,easy,1
+8134,3.5 dereceli bütün işletmeleri sırala.,easy,0
+1632,En az iki kilisenin kurulduğu açılış yıllarını göster.,easy,0
+4381,"Proje detayı ""sint"" olan sonuçların açıklaması nedir?",hard,1
+4001,Artan tonaja göre gemilerin isimlerini nelerdir?,easy,0
+2585,23 Ekim 2010 tarihinde CONRAD SELBIG tarafından rezerve edilen ve giriş yapılan odadaki yetişkin sayısını bulun.,medium,1
+8403,"Bana ""H.V. Jagadish""in en çok makalesinin bulunduğu dergiyi döndür.",extra,0
+4733,Sipariş durumu Beklemede olan müşterilerin isimlerini müşteri numarası sırasına göre döndürün.,hard,1
+1860,En çok gün tutan güreşçinin elenme zamanını listele.,hard,1
+8572,Alameda'daki iyi restoranlar nelerdir?,extra,0
+1452,Biyoloji bölümünden ders almayan öğrencilerin ismini bul.,hard,1
+485,En genç öğrencinin soyadı nedir?,hard,0
+4532,Giriş yapan kullanıcı sayısını say.,easy,1
+2116,Kaç tane doküman USPS tarafından nakledilmiştir?,medium,1
+1356,Lamberton binasında kapasitesi 50'den az olan kaç tane oda vardır?,medium,0
+2227,"En az iki yarışa katılmış bütün sürücülerin kimliklerini, isimlerini ve yarış sayılarını bul.",hard,1
+1806,Her hesap ismi için toplam birikim bakiyesini bul.,medium,1
+3282,Ofisi DRE 102'de olan profesörün soyadı nedir ve ne zaman işe alınmışlardır?,medium,1
+8281,Bana H. V. Jagadish'in 2000'den sonra PVLDB'de yayınladığı makaleleri döndür.,extra,1
+4637,2'den fazla kredisi olan kaç ders var?,easy,0
+6894,"""Paketleniyor"" durumu olan siparişler hangi müşterinindir? Bana müşteri isimlerini ver.",medium,1
+7455,Kaliforniya sınırındaki eyaletler arasındaki en büyük şehri nedir?,extra,0
+3888,Toplamda kaç tane anlaşma var?,easy,0
+7013,New Mexico'nun alanı nedir?,easy,1
+6807,Kaç tane havayolu var?,easy,0
+2055,Üye isimlerini ve partilerinin isimlerini listele.,medium,1
+3051,"En yüksek kredi notu olan müşteri ile ilişkili isim, hesap türü ve hesap bakiyesi nedir?",medium,1
+4747,Bütün ürünlerin ortalama fiyatından pahalı olan ürün türlerini bul.,hard,1
+1570,"Bütün müşterilerin tam isimleri, kimlikleri ve hesap sayıları nelerdir?",medium,1
+2702,Maksimum hızı 1000'in üstünde olan fırtınaların milyon cinsinden ortalama ve maksimum hasarını göster.,medium,1
+1178,Temsilcilerin isimleri ve partileri nelerdir?,medium,0
+1955,Toplamda en fazla gösteri süresine sahip yönetmeni göster.,extra,0
+6944,"Hangi müşteriler ""yiyecek"" ürününün (eşya durumu ""İpta edildil"") satın alımını iptal etti?",extra,1
+3011,New York City'deki bankaların bütün müşteri sayısı nedir?,easy,0
+7727,Question Answering alanında yayınlanan makaleleri,hard,0
+7531,En büyük nüfuslu eyaletin komşularına komşu olan eyaletler hangileridir?,extra,0
+3446,"Sıfır komisyonlu, maaşı 7000 ile 12000 arasında olan ve 50. departmanda çalışan çalışanların e-postaları neler?",medium,1
+6884,Çin'den başlayan en çok rotanın varış noktası olan havalimanının ismi nedir?,extra,1
+5066,Mağazanın ismini en açılış tarihiyle birlikte listeleyin.,medium,1
+7249,Kentucky kaç tane eyaletle komşudur?,easy,1
+2616,Bütün geleneksel odaların yatak türünü ve ismini listele.,medium,1
+6746,En az üyeye sahip fakülte sıralamasını bul.,hard,1
+3148,Hangi yetenek en çok arızayı düzeltmekte kullanılmıştır. Yeteneğin numarasını ve açıklamasını sırala.,extra,1
+7338,Nüfus yoğunluğunun en az olduğu eyaletin en yüksek noktası neresidir?,hard,1
+6177,Lütfen azalan yaş sırasına göre sanatçıların yaşlarını ve ünlü başlıklarını listele.,medium,1
+1327,Ortalama bütçeden yüksek bütçeye sahip bölümlerin isimlerini ve binalarını ver.,extra,1
+3604,"Her türdeki en kötü derecelenen ve en kısa olan şarkı, türe göre sıralanacak şekilde, nedir?",hard,1
+4581,İkiden fazla şirket tarafından paylaşılan genel merkezleri göster.,easy,1
+4645,268 numaralı odadaki departmanların telefonları nelerdir?,easy,1
+5171,Hem fotoğraf hem de film ürünü sunan servis türlerinin açıklamalarıını ver.,extra,1
+5591,Tüm ürünlerde en yaygın olan renk açıklamasını döndürün.,extra,1
+4366,"Dokümanlar hem ""Normal"" açıklamalı hem de ""İlk Başvuru"" açıklamalı hibelerin başlangıç tarihlerini sırala.",extra,1
+2847,En pahalı ürünün ismini bul.,medium,1
+5769,Müşterilerin sayısını say.,easy,0
+6568,2000'den önce veya 2010'dan sonra yapılmış şarapların farklı isimlerini ver.,medium,1
+6405,Bk doküman tür kodu olan bütün dokümanların isimlerini ve numaralarını bul.,medium,1
+2398,En büyük 3 destek oranları nelerdir?,medium,1
+5235,Farklı vokal türleri nelerdir?,easy,0
+382,Uçuş sayısı nedir?,easy,0
+4296,"""Hopkins Öğrenci Girişimleri"" kulübünün ""Baş teknoloji yöneticisi"" kimdir? İsmini ve soyismini göster.",hard,1
+1166,Azalan boy sırasına göre insanların boy ve kilosunu listele.,medium,1
+51,Hem nüfusu 1500'den fazla hem de nüfusu 500'den az olan şehirlere karşılık gelen durumlar hangileridir?,hard,0
+990,En düşük konferans ortalama skoru olan okulun birincil konferansını döndür.,hard,1
+1500,Münazaraların farklı yerlerini göster.,easy,0
+5805,Farklı şikayet tür kodu sayısını say.,easy,0
+5407,100'den fazla üyenin olduğu farklı şehirler nelerdir?,easy,1
+6287,Şubat ayında en yüksek sıcaklık hangi şehirde görülüyor?,hard,1
+5849,İşlemlerin toplam payı nedir?,easy,0
+526,Gıdaya ve hayvana alerjik olan öğrenciler ortalama kaç yaşındadır?,hard,1
+4458,Alice'in kadın arkadaşlarını bul.,medium,1
+2382,2001 yılında en az sayıda lisans veren üniversitenin kaç tane fakülte üyesi vardır?,extra,1
+2604,Odaların taban fiyatından daha çok ödeme yapan insanların isimlerini ve soyisimlerini bul.,medium,1
+1369,2009 veya 2010'da ders almış öğrencilerin isimleri nelerdir?,hard,1
+1624,Her sipariş numarasına denk kaç farklı ürün vardır?,medium,1
+7391,en küçük alana sahip eyalet hangisidir_,hard,1
+7533,En büyük eyalet alanı ne?,easy,0
+7037,Texas'ta hangi şehirler,easy,0
+5176,2012'deki bütün albümleri bul.,easy,0
+7683,Luke Zettlemoyer hangi konular hakkında yazmıştır?,extra,1
+2412,Her cinsiyetin ortalama ve minimum ağırlıklarını bul.,medium,1
+294,Bütün tweetlerin yazılarını oluşma tarihine göre listele.,easy,1
+1282,En çok sakatlığın olduğu stadyumun kimliği ve ismi nedir?,extra,1
+8205,Teksas'daki restoran sayısı nedir?,medium,1
+4634,FedEx gönderim yöntemiyle siparişi olan müşterilerin isimlerini ve Ödendi olan sipariş durumu kodlarını gösterin.,medium,1
+363,Maaşlara göre sıralanmış olarak bütün çalışanların isimlerini ve maaşlarını göster.,medium,0
+7625,Sharon Goldwater ne yayınladı?,medium,0
+2337,San Jose State University'nin 1996'daki kampüs ücreti nedir?,medium,1
+1443,Ders vermeyen eğitmenlerin numaraları nelerdir?,hard,1
+3021,Hesap bakiyesi sırasına göre bütün müşterilerin isimleri nelerdir?,easy,0
+6732,NEb binasında ofisi olan profesörlerin sayısını say.,medium,1
+1467,Bilgisayar Bilimi bölümünde 80000'den fazla maaş alan eğitmenlerin isimleri nelerdir?,medium,0
+2884,Google tarafından yayınlanan bütün raporları bul.,hard,1
+3579,Çözünürlükleri sırasına göre bütün şarkıların isimleri nelerdir?,easy,1
+580,Kaç müşteri California'dandır?,easy,1
+2905,"Hangi raporların başlıklarında ""ML"" geçmektedir? Başlıkları döndür.",medium,1
+7019,California'da kaç kişi yaşıyor,easy,1
+8519,""" Jim Jarmusch "" filmlerinde oynayan İranlı aktörlerin sayısını bulun",extra,0
+5384,Dameon Frami veya Jolie Weber isimli personelin raporladığı problemlerin numarası nedir?,extra,1
+3575,Mart ayında şarkı çıkarmış bütün sanatçıların isimlerini ve cinsiyetlerini listele,hard,1
+6532,90'dan yüksek skor almış şarapların isimleri nelerdir?,easy,0
+6543,Beyaz renkli üzümlerden yapılmış şarapların isimleri ve skorları nelerdir?,medium,1
+3650,En az oyuncunun geldiği üç ülke nedir?,hard,1
+8295,"Bana ""Relational Database"" anahtar kelimesini içeren yayınların yazarlarını döndür.",extra,1
+2728,En az iki fırtınanın etkilediği bölgelerin isimlerini göster.,medium,1
+1439,Toplam kredisi en yüksek olan öğrenciye danışmanlık yapan eğitmenin adı nedir?,extra,1
+3889,Toplam yapılan anlaşma sayısını hesapla.,easy,0
+7278,Kansas'ın büyük şehirleri nelerdir?,medium,0
+7244,ABD'nin kaç eyaleti var?,easy,0
+5834,Teslim sonucunu en yüksek puanla gösterin.,hard,1
+2222,2008 Monako Grand Prix'sinde en yüksek tur hızı nedir?,medium,1
+2542,Şehirlerin isimlerini alfabetik sırada döndür.,easy,0
+7297,En çok insana sahip şehir hangisidir?,hard,0
+2344,1950'den sonra açılıp Los Angeles County'de bulunan üniversiteler hangileridir?,medium,1
+6647,Rylan Goodwin isimli müşterinin aldığı toplam ders süresi ne kadardır?,medium,0
+1963,En çok harcamaya sebep olmuş rezervasyonun kimliği ve iade miktarı nedir?,extra,1
+6286,Şubatta en yüksek sıcaklığa sahip şehir hangisidir?,hard,1
+3628,Bangladeş'ten olup hiçbir zaman 7'den yüksek derece almayan farklı sanatçıların isimleri nelerdir?,hard,0
+3339,Artan alfabetik sırada kulüplerin farklı bölgelerini listele.,easy,1
+3868,En yeni talep belirlenme tarihindeki talepte kaç tane anlaşma yapılmıştır? Sayıyı ve talebin numarasını sırala.,extra,1
+2756,Seçimle alakalı bütün bilgileri göster.,easy,0
+68,En son kayıt olan öğrenciler hakkında hang detaylara sahibiz?,hard,1
+7959,Richard Ladner chi dergisinde hangi makaleyi yayınladı?,extra,0
+4250,Kaç kulüp var?,easy,0
+5444,Toplam öğrenci sayısını bulunuz.,easy,0
+7811,acl 2016'da kimin makalesi vardı?,hard,1
+4789,Satış Elemanı olarak atanan ama Sekreterlik pozisyonuna hiç atanmayan personellerin isimlerini ve cinsiyetlerini bul.,extra,1
+7022,California'nın nüfusu nedir?,easy,0
+2030,Piyasa değeri 100'ün üstünde olan şirketlerin sahip olduğu benzin istasyonlarının konumları nelerdir?,hard,0
+5563,"""Sınıf"" özellik tür kodu olan 'sesame' ürünlerinin özellik isimleri nelerdir?",hard,1
+2910,"Başlığında ""Monadic"" kelimesini içeren raporu yazan bütün yazarların soyisimlerini bul.",extra,1
+3994,Kaç tane randevu var?,easy,0
+668,Hesap sayısını sayın.,easy,0
+599,Şirketin en genç çalışanı kim? Çalışanın adını ve soyadını listeleyin.,medium,1
+5406,En az 100 üyenin bulunduğu şubeleri olan farklı şehirleri göster.,easy,1
+5061,İsmi alfabetik sırada sıralı olarak mağazaların isimlerini ve konumlarını döndür.,medium,0
+4298,"""Bootup Baltimore"" kulübünde kaç farklı pozisyon var?",medium,0
+3107,"Gözaltı türü kodu ""AFTER"" olan en çok gözaltına alınan öğretmeninnumarası ve soyismini bulunuz?",extra,1
+7236,Alaska'daki en büyük şehir ne kadar büyüktür?,extra,1
+3316,"Bütün eğitmenlerin isimleri, ofis konumları, departmanları ve öğrettik derslerin açıklamaları nelerdir?",extra,1
+1893,"""Glenn"" isimli okula kaç tane bağışçı bağış yapmıştır?",medium,1
+5161,Tüm rezervasyonlardaki durum kodlarından hangisi en yaygındır?,hard,0
+6512,Projede en fazla saat çalışmayan bilim insanlarının isimleri nelerdir?,hard,1
+4279,En çok kadın üyeye sahip kulüp hangisidir? Bana bu kulübün ismini ver.,extra,1
+4209,Üç veya daha fazlaa çalışanı olan roller nelerdir?,easy,1
+4306,HOU şehir koduna sahip şehirden gelen en az bir üyeye sahip kulüplerin isimlerini bul.,hard,1
+1712,Ortalama güven skoru en yüksek olan kaynak kullanıcının ismini bulun.,extra,1
+2140,"Her katılımcı kaç etkinliğe katıldı? Katılımcı kimliğini, türünü ve numarasını sırala.",medium,1
+3073,Kredi almış müşterilerin farklı isimleri ve kredi notları nelerdir?,medium,1
+6399,Doküman sayısını göster.,easy,0
+4625,Toplu posta müşterisi olmayan müşterinin ismini ve telefonunu gösterin.,extra,1
+2995,İlk kiralamayı yapmış müşterinin tam ismini döndür.,hard,1
+8452,"""Yapay Oyun"" filminde kim Alan Turing'i oynamaktadır?",hard,1
+4981,"Kart gören oyuncuların isimlerini, azalan çalışma saatlerine göre sırala.",medium,1
+1,"Yaşa göre sıralanacak şekilde bakanların isimlerini, doğdukları eyaletleri ve yaşlarını sırala.",medium,0
+6641,Kaç personel var?,easy,0
+5664,"Her müşteri adres tarihi için müşteri ismini, müşteri adres şehrini, başlangıç ve bitiş tarihini göster.",medium,1
+5295,Hem Creative Labs hem de Sony üretilen ürünlerin isimleri nelerdir?,extra,1
+2769,Semt 1'den olan delegelerle bağlantılı olan partileri bul. Partinin valileri olarak kim görev yaptı?,medium,1
+276,Kaç tane kullanıcı var?,easy,0
+5448,Farklı başkan oyu sayısını bul.,easy,0
+6255,Hem Panama hem de Malta bayrakları olan gemilere sahip gemi türleri nelerdir?,hard,1
+5198,En çok arka pozisyonda kalan müzisyenin soyismi nedir?,extra,1
+909,En çok politika listelenmiş müşterinin ismi nedir?,extra,1
+4083,Her sınıf için sınıf numarasını ve o sınıfı kullanan farklı sınıf düzeyi sayısını göster.,medium,0
+4086,Her sınıf için öğrenci sayısını bildir.,medium,1
+1086,"""Columbus Crew"" isimli takımdan olan oyuncularla ilişkili kaç farklı üniversite var?",medium,1
+2653,Cmi cross referansları için kaç farklı kaynak sistem kodları vardır?,easy,0
+4832,Hiçbir müsabaka kazamnanış tüm hava taşıtlarının isimleri nelerdir?,hard,1
+8177,"Teksas'ta ""Cafe Zinho"" verilen tüm bahşişleri bul.",medium,1
+4635,Toplamda kaç tane ders var?,easy,0
+5063,Farklı işletim sistemlerinin sayısını sayın.,easy,0
+5130,En sık kullanılan servis türünün açıklaması ve kodu nedir?,extra,1
+1391,Birden fazla eğitmene sahip öğrenci isimlerini nedir?,medium,1
+6967,Farklı yayınevleri nelerdir?,easy,0
+1263,Hangi apartman türü kodu birden fazla banyosu olan apartmanlar arasında en yaygınıdır?,extra,1
+7181,ABD'nin en büyük eyaleti hangisidir?,hard,1
+1709,Her kullanıcı için ismini ve verdiği ortalama inceleme sıralamasını döndürün.,medium,1
+5879,İlk 3'te işlem yapan yatırımcıların numaralarını ve detaylarını gösterin.,extra,1
+1665,Bilet üçreti 15'in altında olan bütün sergilerin temasını ve yılını göster.,medium,1
+7929,en çok alıntı yapılan parsing makaleleri,extra,0
+6452,Hüküment' bütçe açıklamasına sahip dokümanların numaralarını ver.,medium,1
+4481,Austin'de yaşayan hiç arkadaşı olmayan kişilerin toplam sayısı nedir?,extra,1
+970,Heme' ürünlü enzimle etkileşime geçemeyen ilaçların isimleri ve ticari adları nelerdir?,extra,1
+6556,Her sene üretilen şarapların ortalama fiyatları nelerdir?,medium,1
+1461,İstatistik dersi alan öğrencilerin isimleri nelerdir?,hard,1
+6055,Bütün müşterilerin isimlerini bul.,easy,0
+8196,"Pittsburgh'da kaç tane kullanıcı ""Sushi Too"" değerlendirmiştir?",hard,1
+994,Clemson adlı üniversitenin bütün maçlarının skoru ve konumu nelerdir?,medium,1
+8007,Pldi 2015'te yayınlanan makaleler nelerdi?,medium,1
+3520,İsimlerinde Z harfi olan çalışanların tam isimleri ve şehirleri nelerdir?,extra,1
+7197,En düşük nüfus yoğunluğuna sahip eyalet hangisidir?,hard,1
+6699,Kaç tane ders iptal edilmiştir?,easy,1
+6991,1999 veya 2000'de filmi olan yönetmenler hangileridir?,medium,1
+1160,Toplam skoru 315'ten küçük olan vücut geliştiricilerin boyları kaçtır?,medium,1
+3368,En yaygın müsabaka türü nedir?,hard,1
+1652,"Katıldıkları yıla göre sıralanmış olarak artistlerin isimleri, yaşları ve ülkeleri nelerdir?",medium,1
+4952,15000'den fazla öğrencisi olan kaç üniversite var?,easy,1
+3099,"Eposta adresinde ""man"" kelimesini içeren öğretmenlerin ilk ismini bul.",medium,1
+2883,"""Indiana University"" enstitüsünden olan yazarların raporlarının başlıklarını listele.",hard,1
+1670,En çok sergi açan artistin ismini ve ülkesini döndürün.,extra,1
+5569,"Renk açıklaması ""kırmızı"" ve özellik ismi ""hızlı"" olan ürünlerin isimleri nelerdir?",extra,1
+2481,"Eleştirmenin yönetmenle aynı isme sahip olduğu bütün eleştiriler için farklı eleştirmen isimleri, film isimleri ve yıldızlar nelerdir?",hard,1
+8533,Gabriele Ferzetti'nin oynadığı en son filmi bul.,extra,1
+5228,Kaç şarkıda lead vokal var?,medium,0
+2286,Talep ettikleri sıra azalacak şekilde girişimcilerin ağırlıklarını döndür.,medium,1
+1590,Her hesap için isimlerini ve numaralarını ayrıca işlem sayısını döndür.,medium,1
+510,Süt veya yumurtaya alerjisi olan kadın kaç tane öğrenci var?,hard,1
+7932,en çok alıntı yapılan parsing için makaleleri,extra,0
+2559,Beyaz oranı 90'dan fazla olan şehirleri içeren idari bölgelerin suç oranları nelerdir?,medium,0
+4849,Her müşterinin taşınma tarihi ile ilgili müşteri numarası ve ayrıntıları nelerdir?,medium,1
+1721,Oyuncuların cinsiyetleri ve meslekleri nelerdir?,medium,0
+2777,Her partinin ismini ve delege sayısını göster.,medium,1
+3990,Procrastin-X ilacını kullanmayan hastaların isimlerini bul.,hard,1
+7591,"""syntactic parsing"" makalelelerini en çok kim yazmıştır?",extra,1
+2735,Toplam ilçe sayısını say.,easy,0
+3879,En sık kullanılan ödeme metodu nedir?,hard,0
+7897,"""deep learning"" ile alakalı en son çıkan yayınlar nelerdir?",extra,1
+5226,"""Demon Kitty Rag"" şarkısında kullanılan vokal türlerinin sayısını bul.",medium,1
+3070,Biraz kredi sağlamış banka şubelerinin ismini bul.,easy,0
+2244,En yaşlı teknisyenin başlangıç yılı nedir?,medium,1
+2541,Memur sayısı artan sırada idari bölgelerin suç oranları nelerdir?,easy,1
+7601,Noah A Smith'in kaç alıntısı vardır?,extra,0
+7621,Hangi makaleler Sharon Goldwater tarafından yazılmıştır? Bana makale numaralarını ver.,medium,1
+1886,Alfabetik sırada tüm okul isimlerini göster.,easy,0
+5847,Maksimum işlem miktarını göster.,easy,0
+4510,En az erişilmiş dokümanın yapı açıklamasını döndür.,extra,1
+2491,Bir film yapmış bütün yönetmenlerin isimleri nelerdir?,easy,1
+182,Her posta kodu için ortalama görüş mesafesi 10'un altında olanların tümünü seç.,easy,1
+4548,"Genel merkezi ""ABD""de bulunmayan şirketlerin isimlerini bul.",easy,1
+2129,Hangi çalışan en fazla dolaşım tarih dükumnaında görünmüş? Çalışanın adını ve taslakların ve kopyaların sayısını listele.,extra,1
+532,Süte veya kediye alerjisi olan öğrencilerin farklı isimleri ve şehirleri nelerdir?,hard,1
+3218,Her departmanda kaç öğrenci var?,medium,1
+4452,Bob'un arkadaşları kimlerdir?,medium,1
+2312,Boyu 1.84'ün üzerinde olan suçluların toplam öldürme sayısı nedir?,medium,1
+371,Tüm çalışanların ortalama ve maksimum maaşı nedir?,medium,1
+4143,En çok film çekmiş stüdyonun ismi nedir?,hard,1
+4179,"""How to read a book"" isimli dokümanın doküman türü ismini bul.",medium,1
+6497,300 saatten fazla süren projelere katılan bilim insanlarının sayısını bul.,hard,1
+5470,Farklı başkan ve başkan yardımcısı oylarını bildir.,medium,1
+2180,"""Australian Grand Prix"" ve ""Chinese Grand Prix"" yarışlarına katılmuş sürücülerin kimlikleri ve isimleri nelerdir?",extra,1
+6794,En fazla öğrenci katılımcısının bulunduğu aktivitenin ismini bul.,extra,1
+5709,En büyük kapasiteye sahip yurdun isimleri nelerdir?,medium,1
+2440,Avatar filminin yönetmeni kimdir?,easy,0
+7083,Idaho kaç tane nehre sahiptir?,easy,1
+2717,En çok bölgeyi etkileyen fırtınanın ismini ve maksimum hızını döndür.,extra,0
+396,Ücreti 300'den fazla olan bütün uçuşarın başlangıç noktası ve varış noktası nedir?,medium,1
+5268,"""Universal Music Group"" etiketi altındaki albümlerin bütün şarkıları nelerdir?",hard,1
+7955,ACL 2015'te yayınlanan makale sayısı,medium,0
+898,En yaygın politika türünü kullanan müşterilerin telefon numaralarını bulun.,hard,1
+8482,Kate Winslet'i içeren bütün filmlerin yönetmenlerini bul.,extra,1
+760,Pistler için farklı konumlar ver.,easy,0
+3308,Tarih departmanında görev yapan ve Ph.D. derecesine sahip profesörlerin adları ve görevleri nelerdir?,hard,1
+5250,Paylaşımlı vokali olan kaç farklı şarkı vardır?,medium,0
+2798,"Hem ""Tahsisatlar"" komitesi hem de ""Ekonomik Meseleler"" komitesinde delegeleri olan partilerin isimleri nelerdir?",extra,1
+5252,Arka vokali olmayan tüm şarkıları bulun.,hard,0
+5661,Her ürün için ürün ismini ve toplam sipariş miktarını göster.,medium,1
+6334,3'ten fazla parti tarafından kullanılan ödeme metot kodlarını bul.,easy,1
+198,En az 94103 zip kodlu geziler kadar sürmüş gezilerin numaralarını bul.,hard,1
+7974,NIPS 2015'te popüler konular,extra,1
+6602,Londra dışındaki tüm tren istasyonlarının isimlerini ve toplam yolcu sayısını göster.,medium,1
+6427,Film doküman türünün açıklaması nedir?,easy,1
+7838,Peter Mertens nerede yayın yapıyor?,extra,1
+2149,"Detayı ""Kenyatta Kuhn"" olan katılımcının olmadığı etkinliklerin kimlikleri hangileridir?",hard,1
+1807,Hesaba sahip müşterilerin isimleri ve her hesabın birikim bakiyeleri nelerdir?,medium,1
+1535,Personellerin ve müşterilerin isimleri bul.,hard,1
+421,Sertifikası olmayan bütün çalışanların kimliklerini göster.,hard,1
+3452,Yöneticilerin 3'ten fazla çalışanı yönettiği departmanların departman numarları nelerdir?,medium,1
+6975,Her kategoriye kaç tane kitap düşmektedir?,medium,1
+5413,Her şehirde 2010'dan önce açılmış kaç şube vardır?,medium,1
+2060,En çok üyeye sahip olan partinin ismini döndür.,extra,1
+5913,Fiyatı 10000'den fazla olan otellerin yıldız değerlendirme açıklamaları nelerdir?,medium,0
+5385,Dameon Frami veya Jolie Weber isimli personel tarafından bildirilen problemler hangileridir? Bana problemlerin numaralarını ver.,extra,1
+5119,Bütün faturalarda en çok kullanılan ödeme metodunu bul. Bana kodunu ver.,hard,1
+1541,"""Açık"" talep durumunun tanımını nedir?",easy,1
+1941,Her konumu ve oradaki sinema sayısımı göster.,medium,1
+566,En çok fatura alan eyaletler hangileri?,extra,1
+2770,1 ve 2. semtlerdeki delegelerle bağlantılı partilerin saymanları kimlerdir?,hard,0
+3967,"Bana prosedürlerin en yüksek, en düşük ve ortalama maliyetlerini söyle.",medium,1
+4597,Hiçbir organizasyonda olmayan ürünlerin isimlerini sırala.,hard,1
+1762,Jimnastikçilerin en yaygın memleketi nedir?,extra,1
+1906,Toplam bütçesi 100'den fazla ve toplam bağışı 10'dan fazla olan okulların isimlerini göster.,extra,1
+3176,ACCT-211 kodlu dersi kaç profesör öğretmektedir?,easy,1
+3856,"Tüm talepler arasında, en çok talep miktarına sahip talebin anlaşılan miktarı nedir? Belirlenen ve alınan miktarları sırala.",medium,1
+6442,Her bütçe türünün kodu ve açıklaması nedir?,medium,0
+5466,08/30/2015'te farklı başkan oyları nelerdir?,easy,1
+5237,2010'da çıkan albümlerde ne gibi bilgiler var?,easy,0
+6475,Farklı proje sayısını bul.,easy,1
+2279,En fazla ağırlığa sahip girişimcinin adı nedir?,hard,1
+4586,"""Yemek"" veya ""İş Poliçesi"" isimli ürünlerin fiyatlarını göster.",medium,1
+1195,Toplam apartman rezervasyonu sayısını say.,easy,0
+1042,Her akreditasyon tipi için telefon sayısını bul.,medium,1
+7153,Hangi eyaletler Colorado'nun en yüksek noktasından daha yüksek yükseltilere sahiptir?,hard,1
+7926,En çok alıntılanan parsing ile ilgili makale nedir?,extra,1
+3674,Boston Red Stockings takımı kaç kez sezon sonrası maçlarına katıldı?,easy,1
+4862,Okulların konumlarını artan kayıt sırasına göre listeleyin.,easy,0
+7413,Mississippi'nin aktığı eyaletlere komşu eyaletler hangileridir?,hard,0
+2799,"Hem ""Tahsisatlar"" komitesi hem de ""Ekonomik Meseleler"" komitesinde delegeleri olan partiler hangileridir?",extra,1
+5314,Farklı ana merkez şehirlerindeki şirketlerin ürettiği farklı ürün sayısını bul.,medium,1
+7392,ABD'deki tüm nehirlerin toplam uzunluğu nedir?,easy,0
+3802,"""gelişmiş veritabanı"" dersini öğreten ders yazarının giriş ismini bul.",medium,1
+6479,En uzun süre devam eden projenin ismini bul.,medium,0
+3942,Markası X olan bazu ilaçları yazan hekimin ismini ve pozisyonunu bul.,hard,1
+3897,Btün talepler araında toplam alınan miktar nedir?,easy,0
+6988,1990 ve 2000 yıllarında filmleri olan bütün yönetmenlerin isimlerini göster.,hard,1
+1200,"""Emma"" tarafından yönetilen binaların kısa isimlerini göster.",easy,0
+918,Toplam mevcut hizmetlerin sayısını say.,easy,0
+5287,Tokyo veya Pekin'de ana merkeze sahip kaç tane üretici vardır?,medium,1
+400,En kısa uçuşların numaraları nelerdir?,medium,1
+6722,"Öğretim üyelerinin unvanı, adı ve soyadı nedir?",medium,0
+2786,İki veya daha fazla delegesi olan ilçelerin isimlerini göster.,medium,1
+8431,2015'te çıkarılan bütün filmleri bul.,easy,0
+5081,Tüm cihazlar arasında en yaygın olan işletim sistemi nedir?,hard,1
+6228,"Bütün kaptanların isimlerini, sınıflarını ve rütbelerini bul.",medium,0
+670,"Bütün hesapların hesap numaraları, müşteri numaraları ve hesap isimleri nelerdir?",medium,0
+6024,Anadal numarası 600'de burslu öğrencilerin numaraları nelerdir?,hard,1
+8615,Yosemite ve Mono gölü bölgesinde Fransız yemekleri için iyi yerler hangileri?,hard,0
+2168,En uzun tur süresine sahip sürücünün kimliği ve soyismi nedir?,hard,1
+8082,Trophic Cascade konferansları,hard,0
+2697,Danimarka dışındaki bütün bölgelerin isimlerini döndür.,easy,0
+4264,Kalem ve Kağıt Gaming kulübünün üye sayısını bul.,hard,0
+416,Uçakların adı nedir ve her biri kaç uçuş tamamlıyor?,medium,1
+8033,Dan Klein'ın kaç makalesinde Michael i Jordan'dan bahsediliyor?,extra,1
+1911,"Kat sayısı sırasına göre bütün binaların ismini, cadde adresini ve kat sayısını göster.",medium,0
+6069,Bütün ödeme metotları nelerdir?,easy,1
+5269,"""Universal Music Group"" etiketindeki albümün bütün şarkılarının isimleri nelerdir?",hard,1
+5681,Kaç farklı yurt tesisi var?,easy,0
+3040,İpotekler kredisine sahip olmayan müşterilerin isimlerini bul.,hard,1
+2851,Kayıtlarında hiçbir çalışan olmayan eyaletleri bul.,hard,1
+6473,Herhangi bir projede kaç farklı bilim insanı görev alıyor?,easy,0
+1640,2014 yılından sonraki düğünlerde kadın ve erkek isimlerinin gösterin.,hard,1
+1644,2016 yılında düğünü olmuş Kanada'daki bütün kadınların isimlerini göster.,medium,1
+3311,Bazı dersleri veren tüm eğitmenlerin isimlerini ve ders açıklamasını bul.,medium,1
+7903,Jamie Callan her sene kaç tane makale yayınlamıştır?,extra,1
+5251,Kaç farklı şarkıda paylaşımlı vokal vardır?,medium,0
+6582,En fazla üç şarabı olan unvanların ülkeleri nelerdir?,medium,1
+3043,Hem ipotekler hem de araç kredileri almış müşterilerin isimleri nelerdir?,extra,1
+4845,"Her oturan kaç tane servis talep etmiştir? Oturan numarasını, ayrıntılarını, sayısını azalan sayı sırasına göre listele.",hard,1
+1283,En fazla sakatlığın meydana geldiği stadyumun numarasını ve ismini bulun.,extra,1
+3193,QM-261 dersinin açıklamasını ve kredisini bul.,medium,1
+1729,Birinci sıradaki koçun yetiştirdiği oyuncuların isimlerini göster.,hard,1
+1784,Ortalama birikim bakiyesinden fazla birikim bakiyesi olan kaç hesap var?,hard,0
+7500,Ohio'dan kaç tane büyük nehir geçiyor?,medium,1
+1232,"Tüm apartman rezervasyonlarının misafirlerinin isimlerini, başlangıç tarihlerini ve bitiş tarihlerini gösterin.",medium,0
+884,Edmonton şehrinde yaşayan çalışanların doğum tarihlerini bulun.,easy,1
+7123,Hangi eyaletlerin Springfield adlı şehri vardır?,easy,1
+6863,Her ülke için tüm havalimanlarının ortalama yüksekliğini bul.,medium,1
+7171,En büyük şehir hangi eyalettedir?,hard,0
+4474,"Alice ile en uzun zamandır arkadaş olan kişilerin isimlerini, yaşlarını ve işlerini bul.",extra,1
+3638,Her yıl onur listenine giren oyuncu sayısını say.,medium,1
+7085,idaho'dan kaç nehir geçiyor?,easy,1
+5052,Artan alfabetik sırada telefon operatörlerini listele.,easy,0
+850,İsmi Leonie olan müşterilere yardım eden elemanların tam isimlerini bul.,medium,1
+3770,"""veritabanı"" isimli derslerin açıklamaları nelerdir?",easy,1
+544,En yakın zamanda bir şey satın almış 5 müşterinin isimleri ve soyisimleri nelerdir?,hard,1
+5826,"Farklı üniversiteleri, her üniversitenin yazar teslim sayısı ile birlikte göster.",medium,1
+7954,ACL 2015'te kaç tane makale vardır?,medium,0
+2352,KEÜ kampüsünün 1996 yılındaki ortalama ücreti nedir?,easy,1
+1024,En az RAM'a sahip model hangisidir? RAM miktarını ve model ismini sırala.,medium,1
+6593,2008 yılından sonra şarap üreten ancak Central Coast bölgesinde olmayan şarap isimlerini bul.,hard,1
+5313,Her üreticinin ürünlerinin ortalama ücretleri nelerdir?,medium,1
+6791,En çok aktiviteye katılan öğrencinin adı ve soyadı nedir?,extra,1
+5289,İlk harfı s olan şirketlerin kurucuları kimlerdir?,medium,1
+7822,Michael Stonebraker ilk VLDB makalesini ne zaman yayınlamıştır?,extra,0
+4806,Bütün London havalimanının toplam yurtiçi yolcu sayısı nedir?,medium,1
+8374,Bana H. V. Jagadish ve Divesh Srivastava ile işbirliği yapmış yazarları döndür.,extra,0
+1551,"Bütün hesapların kimliklerini, açılma tarihlerini, isimlerini ve diğer detaylarını göster.",medium,1
+853,Elemanlar kaç farklı şehirde yaşamaktadır?,easy,0
+6349,"Bütün sürücülerin isimlerini, memleketlerini ve yaşlarını göster.",medium,0
+6369,Şirketlerin maksimum grup hisse ortaklığı nedir?,easy,0
+5361,Numarası 1 olan probleme atanan personeller hangisidir? Bana isimlerini ve soyisimlerini ver.,medium,1
+690,Hesabı olan müşterilerin sayısınnı say.,easy,1
+6008,Oynanan toplam oyun sayısı nedir?,easy,1
+6939,En fazla iki siparişte bulunmuş müşterilerin ismini bul.,medium,1
+3158,Erkenden geçe doğru zamanlarına göre sipariş edilen tüm tren numaralarını ve isimlerini göster.,medium,1
+4528,En çok bölüme sahip dokümanın ismini döndür.,extra,1
+2956,Hangi mağaza en fazla eşyaya sahiptir?,hard,1
+5409,En az iki mağazanın açıldığı açılış yılları nelerdir?,easy,1
+2695,Alfabetik sırada bölgelerin isimleri nelerdir?,easy,1
+7332,Başkenti Des Moines olan eyaletin en yüksek noktası neresidir?,hard,1
+3413,Pazarlama departmanıyla ilgili tüm bilgileri görüntüle.,easy,0
+3451,Herhangi bir yöneticinin 4 veya daha fazla çalışanı yönettiği departmanların numaralarını bul.,medium,1
+7709,Parsing konusundaki 2012 ACL makaleleri,extra,0
+7320,Bütün 50 eyaletin toplam alanı nedir?,easy,0
+3013,Utah eyaletindeki bankaların ortalama müşteri sayısı nedir?,easy,0
+5346,En ucuz ürünün ismi ve ücretini seç.,medium,0
+463,Kaç farklı danışman sıralanmıştır?,easy,0
+3319,Bir ders alıp A veya C alan bütün öğrencilerin isimlerini bul.,hard,1
+4275,"""Bootup Baltimore"" kulübünün hangi üyelerinin anadalı ""600""dür? Bana isimlerini ve soyisimlerini ver.",hard,1
+4133,1995 yılında piyasa tahmini yapılan filmlerin farklı yönetmenleri kimlerdir?,medium,0
+5040,Kayıtlı sayısı FL eyaletindeki bazı (en az 1) üniversiteden fazla olan üniversitelerin isimlerini bul.,hard,1
+5193,Albümler için farklı etiketler nelerdir?,easy,1
+7154,Colorado'daki en yüksek noktadan daha yüksek yükseltilere sahip eyaletler hangileridir?,hard,1
+5665,Kredi Kartı ödeme metodunu kullanıp 2'den fazla siparişi bulunan müşterilerin isimlerini göster.,hard,1
+5489,"Hangi öğrenciler ""NYC"" kodlu şehirde yaşayıp ve bahar seçim döneminde sınıf vekilinin oyunu aldı? Sayılarını sayın.",medium,0
+4193,"""MG"" kodlu rolün ismini ve açıklamasını bulun.",medium,0
+7109,illinois'tan hangi nehir akar?,easy,1
+2872,Katsuhiro Ueno hangi enstitüye mensuptur?,hard,1
+786,Tam olarak 1 yarışı olmuş pistlerin isimleri ve konumları nelerdir?,medium,0
+8208,"Dallas Texas'daki ""Texas de Brazil"" restoranını kaç kişi değerlendirdi?",extra,1
+2327,Chico'da hangi kampüsler bulunmaktadır?,easy,1
+6588,Beyaz üzümlerden yapılan en çok şarabı üreten 3 şaraphaneler hangileridir?,extra,1
+2363,"Hangi kampüs 1956 yılında kurulmuştur, 200'den fazla tam zamanlı öğrencisi vardır ve 400'den fazla kayıtlı öğrencisi vardır?",medium,1
+6468,En yüksek değeri olan hesabın ayrıntılarını ve ayrıca 5 karakterini içerenleri döndür.,hard,1
+4281,"""Tenis Kulübü"" olarak çağrılan kulübün açıklamasını bul.",easy,0
+4899,Birden fazla okulu olan mezhepler nelerdir?,easy,1
+8050,"""Parsing"" ile ilgili hangi ACL 2014 makaleleri ""Jeopardy! Questions"" veri setini kullanmıştır?",extra,1
+3525,Departman ismini ve her departman için oradaki çalışan sayısını görüntüle.,medium,1
+2108,Tüm doküman kimliklerini ve dokümanların teslim alınma tarihlerini listele,medium,0
+1768,Herhangi bir jimnastikçiyle bağdaşmayan farklı memleketleri sırala.,hard,1
+5459,Kız öğrencilerin yaş ortalamasını bulunuz.,easy,0
+8541,San Francisco'nun en iyi Fransız restoranı nedir?,extra,0
+1080,Defans pozisyonunda oynayan oyuncuların ülkeleri arasında kaç tane farklı resmi dil vardır?,medium,1
+3766,En yaygın yayın yapan programın ismini bul.,extra,1
+2126,Hangi dokümanların 1'den fazla taslak kopyası var? Doküman kimliğini ve taslak kopya sayısını listele.,medium,1
+8086,En iyi NLP konferansları hangileridir?,extra,0
+7682,Luke Zettlemoyer'in kullandığı anahtar kelimeleri ver.,extra,1
+2926,Aktörler arasındaki en popüler isim nedir?,hard,1
+4556,Farklı şirket sektörlerinin sayısını say.,easy,1
+879,Rock parçalarının ortalama birim fiyatı nedir?,medium,1
+3345,"Müsabaka türü ""Turnuva"" olmayan farklı yıllar nelerdir?",easy,1
+5263,"""Der Kapitan"" şarkısında sahne arkasında olan şarkıcının ismi ve soyismi nelerdir?",hard,1
+8222,"2010 yılında ""Vintner Grill"" restoranını kaç kişi değerlendirdi?",extra,1
+6664,"Soyadı Kohler veya ilk ismi Marina olan müşterinin durum kodları, cep telefonu numaraları ve eposta adresleri nelerdir?",extra,1
+7668,Christopher D. Manning herhangi bir makale yayınladı mı?,medium,0
+7269,Hangi başkentler Texas'e komşu eyaletlerdedir?,medium,1
+2427,"Bütün adaylar arasında maksimum destek oranını, minimum kısmı destek oranını ve minimum karşıt oranını döndür.",medium,0
+1989,50'den fazla marrkette olan telefonların isimlerini göster.,hard,1
+3908,En yeni başlangıç ​​tarihine sahip randevunun numarasını bul.,medium,0
+284,1000'den fazla takipçisi olan kullanıcıların adını ve e-posta adresini bulun.,medium,0
+8416,"Bana ""Relational Database"" anahtar kelimesine sahip 60'dan fazla makalesi olan konferansları döndür.",extra,0
+7653,Hangi EMNLP 2010 makalesinin en çok alıntısı var?,extra,0
+1199,Farklı bina açıklamalarını ver.,easy,1
+2156,En son gerçekleşen yarışın adı ve tarihi nedir?,medium,0
+2781,Azalan alfabetik sıraya göre bütün ilçelerin isimlerini sırala.,easy,1
+8215,Adrienne kaç tane değerlendirme yazmıştır?,medium,0
+8251,Bana bütün anahtar kelimeleri döndür.,easy,0
+774,Sınıfı 'GT' olan yarışı olmayan pistlerin isimlerini ver.,hard,0
+6883,Çin'de en çok rotası olan en işlek hedef havalimanını bul.,extra,1
+3259,"İş kodu PROF olan bütün çalışanların isimlerini, doğum günlerine göre sırala.",medium,1
+4887,Her mezhep için mezhebi ve o mezhepteki okulların sayısını döndür.,medium,0
+3289,Muhasebe veya Biyoloji departmanlarından kaç tane profesör vardır?,hard,0
+3054,En çok müşterisi olan eyaleti bul.,hard,0
+1576,Cinsiyet başına kaç müşteri var?,medium,1
+3256,Alfabetik sırada bütün departmanların isimleri nelerdir?,easy,0
+1480,2009'un güzünde yapılmış ama 2010'un baharında yapılmamış dersler bul.,extra,1
+1979,Telefon isimlerini artan ücret sırasına göre listeleyin.,easy,1
+5605,Kaç tane stadyum var?,easy,0
+932,"Adının bir kısmında ""Diana"" bulunan müşterinin kullandığı politikaların açılış ve kapanış tarihleri nelerdir?",hard,1
+6580,En az dört şarap üreten şaraphaneler hangileridir?,easy,1
+4605,Festivallerin ortalama seyirci sayısı nedir?,easy,0
+7255,Illinois'in büyük nehirlerini bul. (uzunluk > 750),medium,1
+1647,Her ülke için bütün ülkeleri ve insan sayısını göster.,medium,1
+3676,1885 sezon sonrasındaki berabere kalınan maç sayısını bul.,medium,1
+8346,"Bana ""Kuzey Amerika""da bulunan organizasyonların sayısını döndür.",easy,0
+4002,Gemilerin türleri ve milliyetleri nelerdir?,medium,0
+2944,Ödeme miktarının 10'un üstünde ve ödemeyi halleden personelin isminin Elsa olduğu ödemelerin ödeme tarihlerini bul.,hard,1
+3278,Tüm tarih profesörlerinin soyismi ve ofisi nedir?,hard,1
+2647,En az bir meclis vergisiyle alakalı cmi cross referans numarası nedir? Cross referans numarası ve kaynak sistem kodunu listeleyin.,medium,1
+1411,Her bölümde kaç tane öğrenci vardır?,medium,1
+3569,İngilizce şarkılardan daha yüksek çözünürlüğe sahip bütün şarkıların farklı isimlerini bul.,hard,1
+8444,"""Kayıp Nemo"" filminin bütçesi ne kadardı?",easy,0
+7162,ABD'nin en uzun nehri hangisidir?,hard,1
+936,Azalan sırada enzimlerin isimleri nelerdir?,easy,1
+2406,Doğum tarihlerine göre sıralanmış şekilde bütün insanların isimlerini listele.,easy,0
+1679,"2004 yılındaki serginin teması, tarihi ve katılımı nedir?",medium,1
+2694,Alfabetik sırada bütün bölgelerin isimlerini listele.,easy,1
+7785,2015 Liwen Xiong makaleleri,hard,0
+8250,Bana VLDB konferansının ana sayfasını döndür.,easy,0
+5469,Farklı kayıt tarihleri ve seçim turları nelerdir?,medium,1
+559,"Chicago, IL'den olan toplam fatura sayısını sırala.",medium,1
+2239,"Takımları ""NYY"" olmayan teknisyenlerin isimlerini sırala.",easy,0
+7054,Ohio nehrinin geçtiği eyaletler nelerdir?,easy,1
+1450,En yüksek kapasiteye sahip sınıfta öğretilen dersin başlığı ve kredisi nedir?,extra,1
+6057,Kaç tane müşteri var?,easy,0
+8472,Asghar Farhadi'nin yönettiği ve Taraneh Alidoosti'nın başrolde olduğu bütün filmleri bul.,extra,1
+2540,İdari bölgelerdeki suç oranlarını polis memuru sayısına göre artan sırada gösterin.,easy,1
+7723,"""Question Answering"" anahtar cümlesi bulunan makaleleri sırala.",hard,0
+2649,"Faydalar ve fazla ödemelerle alakalı vergi kaynak sistem kodu nedir? Kodunu, fayda numarasını fayda numarasına göre listele.",medium,1
+625,Balls to the Wall'daki bütün parçalarını isimlerini sırala.,medium,1
+6090,Posta kodu 255 hangi şehirde bulunmaktadır?,easy,0
+5607,Ortalama kapasiteden daha küçük kapasitesi olan stadyumların isimlerini bul.,hard,0
+3142,Alınan ilk varlık ne zaman alınmıştır?,medium,0
+594,En çok müşterisi olan çalışanın tam adı nedir?,extra,1
+1177,Seçimlerin minimum ve maksimum oy yüzdeleri nelerdir?,medium,0
+6993,"2000 yılından önce yapılmış filmlerin ortalama, maksimum ve minimum bütçelerini döndür.",medium,0
+7087,Idaho'da kaç nehir vardır?,easy,1
+3680,2000'de Boston Red Stockings takımının kaç tane oyuncusu vardı?,medium,1
+5165,Rezervasyonu olmayan müşterilerin isimleri nelerdir?,hard,0
+1580,Her hesap kimliğine karşılık gelen finansal işlem sayısını say.,medium,1
+4802,Bir havalimanının ortalama uluslararası yolcu sayısı nedir?,easy,0
+4360,"En çok araştırma çalışanını işe alan organizasyon hangisidir? Organizasyon numarasını, tipini ve detaylarını sırala.",extra,1
+6716,Toplam öğretim üyesi sayısı kaçtır?,easy,0
+3634,1998'deki All-Star maçında oynamış oyuncuların isimlerini ve soyadlarını sırala.,medium,1
+3172,Birden fazla trenin kalktığı kalkış noktalarını bul.,easy,1
+6672,Bütün müşteri durum kodlarını ve her kodun sahip olduğu müşteri sayısını listele.,medium,0
+4983,Alfabetik sırada denemelere katılan üniversitelerin farklı isimleri nelerdir?,easy,0
+1147,Hangi sıradağ en fazla dağa sahiptir?,hard,1
+7766,Brian Curless'ın convolution Makaleleri,extra,1
+2989,En erken yapılan ödemenin tarihi nedir?,medium,1
+6138,Latte ürününü hiç sipariş etmemiş müşterilerin isimleri nelerdir?,hard,1
+3361,Oyuncuların pozisyonlarını ve her pozisyondaki oyuncularını ortalama puanlarını sırala.,medium,1
+8,En fazla bakanlığın oluştuğu yıl hangisidir?,hard,1
+3401,Her üreticinin ürettiği mobilya türlerinin sayısını ve şirket isimlerini bulun.,medium,1
+6083,Hiçbir müşterinin yaşamadığı şehirlerin listesini bul.,hard,1
+624,Ball to the Wall parçasına sahip albümün ismi nedir?,medium,1
+6245,Gemilerin sayısını say.,easy,0
+1366,Güz 2009'da dersi olup Bahar 2010'da olmayan eğitmenlerin kimliklerini bul.,extra,1
+6567,2000 yılından önce veya 2010 yılından sonra üretilmiş şarapların farklı isimlerini bul.,medium,0
+6987,2000 veya öncesinde yılında çıkmış dünya genelinde brüt kazancı en fazla olan filmin başlığını ve yönetmenini döndür.,hard,0
+2753,Demokrat Parti'nin vali yardımcısı ve saymanı kimlerdir?,medium,1
+435,En fazla uçak sertifikasına sahip olan çalışanın maaşı ve ismi nedir?,extra,1
+7440,En yüksek noktayı bulunduran eyalet nedir?,hard,1
+7757,Brian Curless tarafından convolution,extra,1
+1359,Bütçesi ortalamadan fazla olan bölümlerin isimleri ve bütçeleri nelerdir?,extra,0
+4500,Alfabetik sırada bütün dokümanların isimlerini ve ayrıca her biri için erişim sayıları nelerdir?,medium,0
+7069,ABD'deki en yüksek nüfuslu eyalet hangisidir?,hard,1
+3201,Her departmanın verdiği toplam kredi sayısı nedir?,medium,1
+1592,En çok işlem yapılan hesabın kimliği nedir?,hard,0
+2200,"Alfabetik sırada, farklı bütün sürücülerin isimleri nelerdir?",easy,0
+2006,Her genel merkez için genel merkez neresidir ve orada kaç şirket merkezlidir?,medium,0
+505,En az iki alerjiye sahip bütün öğrencilerin kimliklerini göster.,easy,1
+2044,Farklı partileri say.,easy,0
+5888,Bana tüm otellerin fiyat aralıklarını söyle.,easy,0
+1964,3 kez rezerve edilen ürünün numarası nedir?,easy,0
+7318,En çok kişinin yaşadığı eyaletin başkenti nedir?,hard,1
+8341,"Bana ""Keyword search"" anahtar kelimesi bulunduran PVLDB'deki makale sayısını döndür.",extra,1
+3372,Hiçbir oyuncusu olmayan bütün kulüplerin isimleri nelerdir?,hard,0
+8515,Quentin Tarantino 2010'dan sonra kaç tane filmi yönetmiştir?,hard,1
+286,Birden fazla takipçisi olan kullanıcıların isimlerini ve eposta adreslerini bul.,medium,1
+3288,Ph.D. veya Masters ünvanına sahip kaç tane profesör vardır?,medium,1
+3693,2000'den 2010'a kadar Boston Red Stockings takımının toplam ev maçı seyirci sayısı nedir?,medium,1
+1191,Burada listelenmiş seçimlere katılmamış temsilcilerin isimlerini listele.,hard,0
+1397,Birden fazla bölümde verilen derslerin başlıkları nelerdir?,easy,1
+8064,Ali Farhadi'nin 2016 yılında ECCV'de bir makalesi var mı?,extra,1
+6878,Kaynak ve varış havalimanları Amerika Birleşik Devletleri'nde olan rotaların numaraları nedir?,extra,1
+3842,Hiçbir kursa kaydolmamış öğrencilerin isimlerini bul.,hard,1
+8023,2011 senesinin dergilerini sırala.,medium,1
+4693,Departman numarası 520 olan departmandaki öğretim üyelerinin tam isimlerini bul.,medium,1
+4428,Her cinsiyet için,medium,1
+2548,En yüksek 5 beyaz oranına sahip şehirlerin isimlerini sırala.,medium,0
+7753,"ACL 2014'te kaç tane ""parsing"" ile alakalı makaleler vardır?",extra,0
+8272,"Bana ""Making database systems usable"" yayınının yayınlandığı konferansı döndür.",medium,1
+8518,1980'den sonra kaç tane kadın oyuncu New York City'de doğmuştur?,medium,1
+6527,Bütün unvanların alanlarını ve ilçelerini sırala?,medium,0
+1554,"Birinci ismi ""Meaghan"" olan müşterinin hesaplarının numaraları, isimleri, açılma tarihleri ve diğer hesap ayrıntıları nelerdir?",medium,1
+7199,Teksas'ın en yüksek noktası neresidir?,easy,1
+2874,"""University of Oxford"" enstitüsüne kimler aittir? İsimlerini ve soyisimlerini göster.",hard,1
+5949,Turistik yerlere ulaşabilmenin farklı yollarını ve ilgili yolla ulaşılabilecek turistik yerlerin sayısını göster.,medium,1
+8582,Arap yemekleri için San Francisco'daki Buchanan'da iyi yer neresidir?,extra,0
+8209,2015'te kaç kişi Bistro Di Napoli'yi değerlendirmiştir?,hard,1
+667,Kaç tane hesabımız var?,easy,0
+8557,Alameda'daki bir restoranı nerede bulabiliriz?,medium,0
+4631,Bütün müşteri adreslerinin bina türlerini ve adres türü kodlarını göster.,medium,1
+8273,"""H.V. Jagadish""in makalelerini bana döndür.",hard,0
+3089,Kaç farklı olay türü kodu var?,easy,1
+2780,Azalan alfabetik sıraya göre bütün ilçelerin isimlerini döndür.,easy,1
+6435,En az iki dokümanı olan projenin numarası ve detayı nedir?,medium,0
+2595,"""Recluse and defiance"" isimli odanın dekorunu döndür.",easy,0
+1608,Her sipariş numarasına ait kaç tane fatura var?,medium,1
+3691,2000 senesinde Atlanta şehrinde kaç tane maç oynanmıştır?,medium,1
+6631,Janessa Sawayn adlı personelin doğum tarihi nedir?,medium,1
+2447,Daniel Lewis adlı eleştirmenin kimliği nedir?,easy,0
+5957,Yürüyerek ulaşılabilen veya 660 Shea Crescent adresinde bulunan turistik yerlerin isimleri nelerdir?,hard,1
+221,Yayınların yayın tarihlerini en düşük 3 fiyata göre listeleyin.,medium,1
+303,3'den fazla nitelik tanımına sahip nitelik veri türlerinin listesini bul.,easy,1
+1783,Çek hesaplarındaki ortalama bakiye nedir?,easy,0
+496,Erkek ve kadın öğrenciler için ortalama yaşlar nelerdir?,medium,1
+5873,"0'dan büyükse, farklı yatırımcılar için işlem tipi kodu ""SALE"" olan işlem sayısını gösterin.",medium,1
+907,"Kaç politika ""Dayana Robel"" adlı müşteri için sıralanmıştır?",medium,1
+1828,"Bütün tarayıcıların kimliklerini, isimlerini ve piyasa paylarını listele.",medium,1
+6034,Kaç farklı öğrenci oyun oynamaktadır?,easy,0
+1154,En yüksek toplam skora sahip vücut geliştirmecinin silkme skoru nedir?,medium,0
+8292,"Bana ""User Study"" anahtar kelimesini içeren ""H. V.Jagadish""in yayınlarını döndür.",extra,1
+4980,Azalan antrenman saatine göre kartı evet olan oyuncuların isimlerini bul.,medium,1
+5150,Feliciaberg şehrinde adresi bulunan drama atölyesi gruplarının isimleri nelerdir?,medium,1
+692,Müşteri sayısını sayın.,easy,0
+7875,Noah A Smith'in bütün ortak yazarları kimlerdir?,extra,1
+7415,mississippi'nin geçtiği sınır eyaletleri nelerdir?,hard,0
+6972,En çok kitabı olan yayınevi nedir?,hard,0
+4037,Her sınıf için düzeyi göster. Sadece sınıf numarasını ve düzeyi nedir?,medium,1
+5779,En az şikayet eden müşterinin şikayet ettiği ürün sayısını döndür.,extra,1
+8106,2012 yılında Neutralizing Antibody alanında öne çıkan araştırmacılar kimlerdir?,extra,1
+1392,Her bina için 50'den fazla kapasitesi olan oda sayısını bul.,medium,1
+6785,En çok öğretim üyesinin katıldığı aktivitenin ismi nedir?,extra,1
+6330,Bütün şehirlerin ve eyaletlerin isimlerini bul.,hard,1
+2751,Farklı valilerin sayısını say.,easy,0
+5196,En çok sayıda şarkı oluşturmuş müzisyenin soyismi nedir?,extra,0
+8402,"""H. V. Jagadish"" tarafından yazılan 10'dan fazla makalenin bulunduğu dergileri bana döndür.",extra,1
+4911,Alanı en küçük olan ilçenin ismi nedir?,medium,0
+6413,En az sayıda doküman içeren projenin numarası nedir?,hard,1
+8579,bana san francisco'daki buchana'da güzel bir Arap mutfağı söyler misin?,extra,0
+5776,En çok şikayet edilen ürüne şikayet göndermiş müşterilerin eposta adreslerini bul.,extra,1
+2713,Her bölgede kaç tane fırtına oluşmuştur?,medium,1
+5660,"Tüm müşterilerin ismini, telefonunu ve ödeme metot kodunu müşteri numarasına göre azalan sırada gösterin.",medium,1
+4295,Bootup Baltimore kulübünün başkanı kimdir? Bana adını ve soyadını ver.,hard,1
+5761,Televizyon Salonu olmayan yurtların isimleri nelerdir?,hard,1
+4253,Her kulübün ismini ver.,easy,0
+81,Her dersin kaç tane kayıtlı öğrencisi var? Ders ismini ve kayıtlı öğrenci sayısını listele.,hard,0
+1923,En az 2 enstitüsü 1880'den sonra kurulmuş binaların isimlerini ve uzunluklarını göster.,hard,0
+2340,Kampüs ücreti ortalama kampüs ücretinden fazla olan üniversitelerin sayısını bul.,hard,0
+2316,En çok suçlusu olan ülke nedir?,hard,1
+4818,Lütfen 10000000'den daha fazla yolcuya sahip havalimanı ile ilişkili hava taşıtlarının isimlerini ve açıklamalarını göster.,hard,1
+5972,Farklı oyun türlerinin sayısı nedir?,easy,0
+6749,Linda Smith'in danışmanının adı ve soyadı nedir?,extra,1
+5056,Açılış yılına göre artan şekilde mağazaların isimleri nelerdir?,easy,0
+7598,Noah a smith'in kaç alıntısı var?,extra,0
+8547,San Francisco'da en iyi Fransız restoranı neresidir?,extra,0
+2678,Her parti için temasını ve ev sahibinin ismini göster.,medium,1
+7737,Question Answering hakkında makaleler nelerdir?,hard,0
+3420,"Artan departman numarası sırasında isminde M harfi olmayan çalışanların tam ismi, işe alım tarihi, maaşı ve departman numarası nelerdir?",hard,1
+7902,Jamie Callan'ın yıllara göre makale sayısı,extra,1
+6605,Her konumdaki tüm tren istasyonları için tüm konumları ve toplam platform ve yolcu sayısını göster.,medium,1
+1084,"""Ryley Goldner"" isimli takımdaki oyuncuların pozisyonlarını göster.",medium,1
+2715,Her fırtına için kaç tane bölge etkilenmiştir?,medium,1
+2476,Rüzgar Gibi Geçti filmini eleştirmiş bütün eleştirmenlerin isimlerini bul.,hard,1
+4321,1986-08-26 20:49:27'den önce gönderilen dokümanların ve 1989-03-16 18:27:16'dan sonra biten hibelerin farklı hibe miktarları nelerdir?,extra,1
+1895,Bağışı olmayan okulları listele.,hard,1
+6461,İsminde 's' harfi bulunan ve gider bütçelerinin yer aldığı belgelerin numaraları nelerdir?,hard,1
+6201,23 yaşında veya daha genç olan sanatçılarla alakalı ciltlerin çıkış tarihleri nelerdir?,medium,0
+5201,"Adında ""The"" geçen şarkıların isimleri nelerdir?",medium,0
+2028,ExxonMobil şirketinin işlettiği benzin istasyonlarının yöneticilerinin isimleri nelerdir?,hard,0
+389,Los Angeles'tan Honolulu'ya tüm uçuşların kalkış ve varış tarihlerini göster.,medium,1
+3863,Ortalamadan düşük belirlenen miktara sahip olan anlaşmaların talep edilme tarihini döndür.,hard,1
+2663,Parti temalarını host sayısı artacak şekilde parti temaları nelerdir?,easy,1
+8392,"Bana ""Relational Database"" anahtar kelimesine sahip en çok makaleyi yayınlamış dergiyi göster.",extra,1
+5415,Kaç tane farklı üyelik seviyesi var?,easy,0
+7023,California'nın nüfusu nedir?,easy,0
+418,En az 2 uçuş yapmış bütün uçakların isimleri nelerdir?,medium,1
+1448,En yüksek bütçeye sahip bölümdeki tüm eğitmenlerin sayısını ortalama bütçesinibul.,hard,1
+7581,Peter Mertens ve Dina Barbian ortak yazdığı makaleler,extra,0
+792,30 yaşından küçük veya siyah üyeliik kartı olan üyelerin numaralarını ve isimlerini bul.,extra,1
+5771,Tüm müşterilerin e-posta adresi ve telefon numarasına göre sıralanmış e-postaları ve telefon numaraları nelerdir?,medium,1
+3489,Ortalama maaşı 8000'den fazla olan mesleklerin meslek numarasını bul.,easy,1
+1409,En çok kayıt alan bölümün adı nedir?,hard,1
+5021,En büyük üniversiteden olan tüm deneme katılımcılarının isimleri nelerdir?,extra,1
+8596,San Francisco'nun Buchanan caddesinde Arap yemeği servis eden restoranlar nelerdir?,extra,0
+2838,Öğrenci Linda Smith kaç kez Subway'a gitmiştir?,hard,1
+7772,Liwen Xiong'un 2015'teki makaleleri,hard,1
+1395,Her bina için odalar arasındaki en büyük ve ortalama kapasitesi nedir?,medium,1
+4647,"En az bir ""B"" notuna sahip öğrencilerin sayısını bul.",easy,1
+650,Editörlerin adlarını artan yaş sırasına göre listeleyin.,easy,0
+6189,Cilti olmayan sanatçıların ünlü başlıklarını bul.,hard,0
+25,Toplam 5000'den fazla atı olan çiftliklerdeki çalışan atların ortalama sayısını ver.,easy,1
+6167,"Müzik festivallerinde ""aday"" olan şarkıları göster.",medium,1
+2790,En çok delegesi olan partinin ismini göster.,extra,1
+2064,Hiç üyesi olmayan partilerin isimleri nelerdir?,hard,0
+6705,Janessa Sawayn tarafından öğretilen bütün derslerin toplam süresi nedir?,medium,1
+2176,İsmi Lewis olan sürücünün katıldığı yarışların isimleri ve yılları nelerdir?,hard,1
+4454,Bob'la arkadaş olan kişilerin ismini bulun.,medium,1
+4724,"En çok sipariş veren müşterinin ismini, telefon numarasını ve e-posta adresini verin.",extra,1
+4519,Hiçbir bölümü olmayan dokümanların bütün isimlerini bul.,hard,1
+7698,Ed Desmond kaç tane Semantic Parsing makalesi yazmıştır?,extra,1
+3601,Dillere göre sıralanan ve gruplanan şarkıların maksimum süreleri ve çözünürlükleri nelerdir?,hard,1
+1883,Punk ve Orton tarafından elenenlerinin elenme süresi nedir?,medium,1
+8574,Bana Alameda'daki iyi bir restoranı ver.,extra,0
+4202,"""HR"" rolüne sahip tüm çalışanların isimlerini gösterin.",easy,0
+647,Her türdeki parça sayısını bulun.,medium,1
+4592,Hem fiyatı 4500'den yüksek hem de fiyatı 3000'den düşük olan ürünlerin ürün tür kodlarını gösterin.,hard,1
+5851,Tip kodu SALE olan işlemlerin bütün tarihlerini göster.,easy,1
+8032,Dan Klein'in kaç tane makalesi Michael I. Jordan tarafından alıntı amacıyla kullanılmıştır?,extra,0
+8110,"NIPS makalelerinden alıntı yapan ""Euclidean Distance"" ile alakalı makaleler hangileridir?",extra,0
+6139,Hiç sipariş vermemiş müşterilerin isimlerini bul.,hard,1
+7874,Noah A Smith'in ortak yazarları kimlerdir?,extra,1
+6198,Ciltleri olan sanatçıların sayısını say.,easy,1
+4847,"Her şeyin numarasını, türünü ve bunların sahibi olan kuruluşun ayrıntılarını listele.",medium,1
+509,Kaç kız öğrencide süt veya yumurta alerjisi var?,hard,1
+3783,Öğrencilerin kayıt olduğu farklı ders sayısını bul.,easy,1
+4477,Hiçbir arkadaşı olmayan bütün kişilerin isimleri nelerdir?,hard,1
+1031,"Donanım model ismi ""LG-P760"" olan telefonun ekranına ait karakter hücrelerini, piksellerini ve donanım renklerini bul.",medium,0
+5996,"Farklı anadalların her biri için ortalama, minimum ve maksimum yaşlar nelerdir?",medium,1
+1175,Azalan sırada seçim oylarını listele.,easy,1
+8576,San Francisco'daki Buchanan'da iyi Arap mutfakları nerede?,extra,0
+5679,Veritabanında kaç tane yurt var?,easy,0
+5864,Hisse sayısı 50'nin altında olan işlemlere ait hisselerin hisse detayları nelerdir?,hard,1
+4495,Üyelerin isimlerini ve sahip oldukları dekorasyon temalarını göster.,medium,1
+7057,Ohio nehri hangi eyaletlerden geçmektedir?,easy,1
+3435,2002-06-21 öncesinde işe alınmış çalışanların çalışanlar tablosundaki bütün ayrıntılarını görüntüle.,easy,1
+964,En az 3 enzimle etkileşime geçebilen ilaçların kimlikleri ve ticarı adları nelerdir?,medium,0
+5079,"Azalan sıklık sırasında, cihazlar için farklı işletim sistemleri nelerdir?",medium,1
+6965,"1989'dan sonra yazılan kitapların başlıkları, yazarları veya editörleri nelerdir?",medium,1
+6140,Hiç sipariş vermeyen müşterilerin isimleri nelerdir?,hard,1
+4230,En az üç dokümana sahip konumların kodlarını göster.,easy,1
+3808,En az iki ders öğreten ders yazarlarının adreslerini ve yazar numaralarını bul.,medium,0
+7008,Wyoming'deki nüfusu en büyük olan şehir nedir?,extra,0
+3734,Kaç program var?,easy,0
+5261,"İsmi ""Marianne"" olan grup arkadaşının en çok kullandığı vokal türü hangisi?",extra,1
+7133,Boulder'ın nüfusu nedir?,easy,0
+1633,1830 ve 1840 arasında açılmış kiliselerin organizatörlerini ve isimlerini göster.,medium,1
+3133,"Bütün mühendislerin isimlerini, soyisimlerini, ayrıntılarını ve yetenek açıklamalarını sırala.",medium,1
+4312,Danışmanı 1121 olan en az bir üyeye sahip kulüpleri sırala.,hard,1
+8398,Bana Veritabanları alanındaki makalelerinde en çok toplam alıntıya sahip Michigan Üniversitesi'ndeki yazarı döndür.,extra,1
+7579,Hangi makaleler Peter Mertens ve Dina Barbian tarafından yazılmıştır?,extra,0
+7802,mohammad rastegari'nin dergi makaleleri,hard,1
+5636,Tüm yöneticilerin ortalama yaşı kaçtır?,easy,0
+5855,İşlem miktarının 10.000'den küçük olduğu işlemlerin maksimum paylaşım miktarını göster,easy,0
+5891,Tüm çalışanların isimlerini ve ayrıntılarını gösterin.,medium,0
+7667,Christopher D. Manning kaç makale yazdı?,medium,0
+1345,"Birden fazla önşarta sahip derslerin başlıkları, kredileri ve bölüm isimleri nelerdir?",medium,1
+5173,Müzik grubu sayısını bul.,easy,0
+5601,Hiçbir ürün tarafından kullanılmamış renklerin sayısını say.,extra,0
+4621,Farklı bina türleri nelerdir?,easy,0
+6941,"Daha önce ""yiyecek"" ürününü satın alan müşterilerin isimlerini listele.",extra,0
+5582,"""Bitkiler"" kategorisinin ürün kategorisi açıklaması ve ölçü birimi nedir?",medium,0
+7463,ABD'deki en kısa nehir nedir?,hard,1
+5365,"""voluptatem"" isimli ürünün kaç problemi kayıtta vardır?",medium,1
+5271,Stüdyo albümlerinde kaç tane şarkı yer alıyor?,hard,0
+5084,2012'den sonra açık olan mağazalar ve 2008'den önce açık olan mağazaların konumlarını gösterin.,hard,1
+7535,bana amerika'daki şehirleri ver.,easy,1
+6586,2006 yılında üretilen herhangi bir şaraptan daha pahalı olan şarapların isimlerini ver.,hard,1
+660,Temanın artan alfabetik sırasına göre editörlerin isimlerini ve yaşlarını ve komitelerde hizmet ettikleri dergilerin temalarını göster.,hard,0
+7179,ABD'deki en geniş eyalet nedir?,hard,1
+3241,ACCT-211 dersine kaç öğrenci kayıtlıdır?,medium,0
+7428,Hangi nehirler Tennessee'den geçmiyor?,hard,1
+2744,"""Howard"" isimli ilçenin bulunduğu posta kodunu göster.",easy,0
+5095,Her rezervasyonun planlanan ve gerçek teslim tarihleri nelerdir?,medium,1
+2454,5 yıldızlı eleştirisi olan film yönetmiş yönetmenlerin isimleri nelerdir? Ayrıca filmlerin isimlerini döndür.,medium,1
+1646,30 yaşın üzerindeki herkesin düğünlerinin yapıldığı kiliselerin isimlerini gösterin.,extra,1
+2703,Maksimum hızı 1000'in üstünde olan fırtınaların milyon cinsinden ortalama ve maksimum hasarı nedir?,medium,1
+3810,"Adı ""Julio"" olan öğretmenin öğrettiği derslerin isimlerini bul.",medium,0
+5688,Cinsiyeti X olan öğrenciler için olan yurtların ortalama ve toplam kapasitesini bul.,medium,1
+7308,Nüfus açısından en büyük şehir nedir?,hard,1
+2658,Hiçbir park cezası ile ilgili olmayan cmi cross referans numarası hangisidir?,hard,1
+6635,Personel üyesi Janessa Sawayn ne zaman şirketten ayrıldı?,medium,1
+3292,CIS-220 ve QM-261 derslerini öğreten profesörün ismi nedir?,extra,1
+1003,Kaç üniversite basketbol maçlarına katılmamıştır?,extra,1
+1811,En yüksek çek bakiyesine sahip hesabın birikim bakiyesi nedir?,extra,1
+1385,Kredi sayısına göre artan şekilde sıralanmış öğrencilerin ve bölümlerinin isimleri nelerdir?,medium,1
+3492,Departman 80'deki çalışanların çalışan numarası ve meslek ünvanları nelerdir?,medium,1
+2383,2001 yılında en az lisans veren üniversitenin kaç tane fakülte üyesi vardır?,extra,1
+6217,Ülkelerin isimlerini ve her ülkedeki hız trenlerinin ortalama hızını göster.,medium,1
+7830,semantic parsing veri setleri,extra,0
+5926,"Bana ""ABD müzesi"" isimli turistik yerden sorumlu personellerin isimlerini söyle.",medium,1
+3819,"""İspanyolca"" dersinin kayıt tarihini bul.",medium,1
+5178,"İsmi ""Solveig"" olan müzisyenlerin bütün sahne pozisyonlarını bul.",medium,1
+3532,En uzun süren şarkının numarasını bul.,medium,1
+8604,Körfez Bölgesi'nde Amerikan yemeği için en iyi restoran nedir?,extra,0
+8394,Bana VLDB konferansında en çok yayının içerdiiği anahtar kelimeyi döndür.,extra,1
+3887,Çoğu müşterinin seçtiği poliçe türü nedir?,hard,0
+272,"""Bob Fosse"" veya ""Cleavant Derricks"" ödülüne aday olan müzikal adaylarını gösterin.",medium,0
+878,Albüm yayınlamayan sanatçıların isimleri nelerdir?,hard,1
+2162,Tur süresi 93000 milisaniyenin altında olan tüm farklı sürücülerin isimleri ve soyisimleri nelerdir?,medium,1
+9,Geçici vekil değeri 'Evet' olan bakanlar tarafından yönetilen bakanlıkların isimlerini ve çalışan sayılarını göster.,medium,1
+5175,Listelenen farklı albüm etiketler nelerdir?,easy,0
+6557,Fiyatları John Anthony şaraphanesindeki bazı şaraplardan daha yüksek olan tüm şarapların farklı isimlerini bul.,hard,1
+8301,"Bana ""University of Michigan"" bulunan VLDB konferansındaki bütün yayınları döndür.",extra,1
+8331,"Bana 2000 sonrası VLDB konferansındaki "" H. V. Jagadish ""in yayın sayısını döndür.",extra,1
+5132,Servislerin yapıldığı atölye gruplarının telefonları ve e-postaları nelerdir?,medium,1
+315,En çok girişe sahip niteliği olan kataloğun giriş isimleri nelerdir?,extra,1
+5825,Bir teslimde en yüksek skoru alan yazarı bulun.,medium,1
+3828,"""Başarılı"" sonucu alınan bütün sınavların kayıt tarihlerin nelerdir?",medium,0
+265,Bütün müzikaller arasında en yaygın sonucu döndür.,hard,1
+3297,En yüksek GNO'ya sahip ilk 5 öğrencinin adları ve GNO'su ve telefon numarası nedir?,medium,1
+554,Tüm albümlerin alfabetik olarak artan isimleri nelerdir?,easy,1
+6753,Michael Goodrich'in danışmanlık verdiği bütün öğrencilerin adı ve soyadını göster.,extra,1
+3337,Kaç tane kulüp var?,easy,0
+2915,"Hangi yazarların soyadı ""Ueno""? İsimlerini listeleyin.",easy,1
+3178,Bütün biyoloji profesörlerinin adları ve soyadları nelerdir?,hard,1
+4758,Adreslerinde TN olan müşterilerin isimlerini ve numaralarını döndür.,medium,1
+7026,California'da kaç tane kişi var?,easy,1
+3589,Erkek olup Birleşik Krallık'tan gelen sanatçıların isimleri nelerdir?,medium,1
+3321,Muhasebe departmanından bazı dersleri veren bütün profesörlerin adlarını ve sınıf odasını bul.,extra,1
+4070,TARRING LEIA tarafından eğitim verilen öğrenci sayısını bulun.,medium,0
+201,Maksimum sıcaklık ve minimum sıcaklık arasındaki farkın en az olduğu günü bul. Ayrıca farkını bildir.,medium,1
