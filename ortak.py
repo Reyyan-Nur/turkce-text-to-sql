@@ -73,6 +73,14 @@ def prompt_olustur(soru, sema):
         "Write a single SQLite query that answers the question. Return only the SQL."
     )
 
+def duzeltme_prompt(soru, sema, sql, hata):
+    """hatalı sql'i ve hata mesajını ekleyerek düzeltme ister"""
+    return (
+        prompt_olustur(soru, sema)
+        + f"\n\nA previous attempt was:\n{sql}\n\n"
+        f"It failed with this error: {hata}\n\n"
+        "Fix the query. Return only the corrected SQL."
+    )
 
 # 4) SQL AYIKLAMA: modelin cevabından sadece sorguyu çek
 def sql_ayikla(metin):
@@ -91,7 +99,7 @@ def sql_ayikla(metin):
 
 
 # 5) MODEL ÇAĞIRMA: tek soru -> tahmin + token + süre + maliyet
-def model_cagir(model_kisa, soru, sema):
+def model_cagir(model_kisa, soru, sema, istem=None):
     m = MODELLER[model_kisa]
     baslangic = time.perf_counter()
     try:
@@ -99,7 +107,7 @@ def model_cagir(model_kisa, soru, sema):
             model=m["ad"],
             messages=[
                 {"role": "system", "content": SISTEM},
-                {"role": "user", "content": prompt_olustur(soru, sema)},
+                {"role": "user", "content": istem or prompt_olustur(soru, sema)},
             ],
             temperature=0,   # aynı soruya hep aynı cevap -> tekrarlanabilir deney
             max_tokens=300,  # SQL için yeterli, model saçmalarsa da sınırlı
