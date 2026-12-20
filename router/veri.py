@@ -27,7 +27,7 @@ def sql_bilgisi(kayitlar):
     return bilgi
 
 
-def veri_yukle(log_yolu, detay_yolu):
+def veri_yukle(log_yolu, detay_yolu, gpt_detay_yolu):
     """detay csv'sine soru, qwen'in sql'i ve sql sonucunu ekler, etiketleri üretir"""
     kayitlar = {}
     for k in log_oku(log_yolu):
@@ -44,14 +44,18 @@ def veri_yukle(log_yolu, detay_yolu):
     detay["satir_sayisi"] = sid.map(lambda i: bilgi[i][1])
     detay["etiket"] = 1 - detay["dogru"]  # 1 = qwen yanlış
     detay["etiket2"] = ((detay["etiket"] == 1) & (detay["calisti"] == 1)).astype(int)  # 1 = qwen yanlış ama sql çalıştı
+    gpt = pd.read_csv(gpt_detay_yolu).set_index("soru_id")["dogru"]
+    detay["gpt_dogru"] = sid.map(gpt)
+    detay["etiket3"] = ((detay["gpt_dogru"] == 1) & (detay["etiket"] == 1)).astype(int)  # 1 = gpt'ye göndermek kazandırır
     return detay[["soru_id", "db_id", "soru", "tahmin_sql", "calisti", "satir_sayisi",
-                  "hardness", "etiket", "etiket2"]]
+                  "hardness", "gpt_dogru", "etiket", "etiket2", "etiket3"]]
 
 
 if __name__ == "__main__":
-    train = veri_yukle("results/qwen_train_tam.jsonl", "results/qwen_train_detay.csv")
-    dev = veri_yukle("results/qwen_dev_tam.jsonl", "results/qwen_dev_detay.csv")
-
+    train = veri_yukle("results/qwen_train_tam.jsonl", "results/qwen_train_detay.csv",
+                       "results/gpt4om_train_detay.csv")
+    dev = veri_yukle("results/qwen_dev_tam.jsonl", "results/qwen_dev_detay.csv",
+                     "results/gpt4om_dev_detay.csv")
     # aynı veritabanı hem egitimde hem ayarda olmasın etiket oranı da korunsun
     bolucu = StratifiedGroupKFold(n_splits=10, shuffle=True, random_state=42)
     egitim_idx, ayar_idx = next(bolucu.split(train, train["etiket"], groups=train["db_id"]))
@@ -63,5 +67,5 @@ if __name__ == "__main__":
     for ad, tablo in [("egitim", egitim), ("ayar", ayar), ("dev", dev)]:
         tablo.to_csv(f"router/veri/{ad}.csv", index=False)
         print(f"{ad:7s} {len(tablo):5d} satır | etiket=1 %{100*tablo['etiket'].mean():.1f} "
-              f"| etiket2=1 %{100*tablo['etiket2'].mean():.1f} "
+              f"| etiket3=1 %{100*tablo['etiket3'].mean():.1f} "
               f"| sql çalıştı %{100*tablo['calisti'].mean():.1f}")

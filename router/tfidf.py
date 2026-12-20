@@ -11,6 +11,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 from degerlendir import hazirla, rapor
 from kural import kucuk_harf
 
+ETIKET = "etiket3"  # hangi etiketle eğitileceği
 
 def model_kur():
     """tf-idf (harf parçaları) + logistic regression"""
@@ -39,10 +40,10 @@ if __name__ == "__main__":
     dev = pd.read_csv("router/veri/dev.csv")
 
     model = model_kur()
-    model.fit(girdi(train), train["etiket"])
+    model.fit(girdi(train), train[ETIKET])
 
     p_dev = model.predict_proba(girdi(dev))[:, 1]
     calisan = (dev["calisti"] == 1).values
-    auc = roc_auc_score(dev.loc[calisan, "etiket"], p_dev[calisan])
+    auc = roc_auc_score(dev.loc[calisan, ETIKET], p_dev[calisan])
     print(f"ROC-AUC (dev, sql'i çalışanlar): {auc:.3f}")
-    rapor("tfidf_kaskad", p_dev, hazirla(), etiket=None)
+    rapor(f"tfidf_kaskad_{ETIKET}", p_dev, hazirla(), etiket=None)
