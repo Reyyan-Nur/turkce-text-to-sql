@@ -3,6 +3,7 @@ from pathlib import Path
 
 import numpy as np
 import pandas as pd
+from sklearn.metrics import roc_auc_score
 
 KOK = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(KOK))
@@ -16,6 +17,7 @@ def hazirla():
     return {
         "soru_id": dev["soru_id"].tolist(),
         "etiket": dev["etiket"].values,
+        "etiket2": dev["etiket2"].values,
         "qwen": pd.read_csv("results/qwen_dev_detay.csv").set_index("soru_id")["dogru"],
         "gpt": pd.read_csv("results/gpt4om_dev_detay.csv").set_index("soru_id")["dogru"],
         "hatali": hatali_idler("results/qwen_dev_tam.jsonl", DB_KOK),
@@ -45,6 +47,14 @@ def esik_egrisi(olasiliklar, v, adim=0.05):
     esikler = np.arange(0, 1 + adim / 2, adim)
     return pd.DataFrame([sistem_degerlendir(olasiliklar, e, v) for e in esikler])
 
+def rapor(ad, olasiliklar, v, etiket="etiket"):
+    """bir router'ın dev sonuçlarını yazdırır ve eşik eğrisini results/ altına kaydeder"""
+    print(f"\n=== {ad} ===")
+    print(f"ROC-AUC (dev, {etiket}): {roc_auc_score(v[etiket], olasiliklar):.3f}")
+    egri = esik_egrisi(olasiliklar, v)
+    egri.to_csv(f"results/router_{ad}_egri.csv", index=False)
+    print(egri.round(3).to_string(index=False))
+    return egri
 
 if __name__ == "__main__":
     v = hazirla()
@@ -55,5 +65,4 @@ if __name__ == "__main__":
     print("Oracle + fallback:  ", sistem_degerlendir(v["etiket"], 0.5, v))
 
     rng = np.random.default_rng(42)
-    print("\nRastgele router eğrisi:")
-    print(esik_egrisi(rng.random(n), v).round(3).to_string(index=False))
+    rapor("rastgele", rng.random(n), v)
