@@ -50,7 +50,8 @@ def esik_egrisi(olasiliklar, v, adim=0.05):
 def rapor(ad, olasiliklar, v, etiket="etiket"):
     """bir router'ın dev sonuçlarını yazdırır ve eşik eğrisini results/ altına kaydeder"""
     print(f"\n=== {ad} ===")
-    print(f"ROC-AUC (dev, {etiket}): {roc_auc_score(v[etiket], olasiliklar):.3f}")
+    if etiket is not None:  # etiket=None ise auc'yi çağıran dosya kendisi hesaplar
+        print(f"ROC-AUC (dev, {etiket}): {roc_auc_score(v[etiket], olasiliklar):.3f}")
     egri = esik_egrisi(olasiliklar, v)
     egri.to_csv(f"results/router_{ad}_egri.csv", index=False)
     print(egri.round(3).to_string(index=False))

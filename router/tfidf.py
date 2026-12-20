@@ -13,31 +13,36 @@ from kural import kucuk_harf
 
 
 def model_kur():
-    """TF-IDF (harf parçaları) + Logistic Regression"""
+    """tf-idf (harf parçaları) + logistic regression"""
     return make_pipeline(
         TfidfVectorizer(
-            analyzer="char_wb", # kelime içindeki harf parçaları
-            ngram_range=(2, 5), # 2-5 harflik parçalar
-            min_df=2, # sadece 1 soruda geçen parçaları at
-            sublinear_tf=True, # çok tekrar eden parçanın etkisini yumuşat
-            preprocessor=kucuk_harf, # Türkçeye uygun küçük harf
+            analyzer="char_wb",  # kelime içindeki harf parçaları
+            ngram_range=(2, 5),  # 2-5 harflik parçalar
+            min_df=2,  # sadece 1 soruda geçen parçaları at
+            sublinear_tf=True,  # çok tekrar eden parçanın etkisini yumuşat
+            preprocessor=kucuk_harf,  # türkçeye uygun küçük harf
         ),
         LogisticRegression(class_weight="balanced", max_iter=1000),
     )
 
 
+def girdi(tablo):
+    """router girdisi: soru + qwen'in sql'i"""
+    return tablo["soru"] + " [sql] " + tablo["tahmin_sql"].fillna("")
+
+
 if __name__ == "__main__":
-    egitim = pd.read_csv("router/veri/egitim.csv")
-    ayar = pd.read_csv("router/veri/ayar.csv")
+    # kaskad: router sadece qwen'in sql'i çalışan sorularda karar verir
+    train = pd.concat([pd.read_csv("router/veri/egitim.csv"),
+                       pd.read_csv("router/veri/ayar.csv")])
+    train = train.query("calisti == 1")
     dev = pd.read_csv("router/veri/dev.csv")
-    v = hazirla() if "--dev" in sys.argv else None
 
-    for etiket in ["etiket", "etiket2"]:
-        model = model_kur()
-        model.fit(egitim["soru"], egitim[etiket])
-        p_ayar = model.predict_proba(ayar["soru"])[:, 1]
-        print(f"[{etiket}] ROC-AUC (ayar): {roc_auc_score(ayar[etiket], p_ayar):.3f}")
+    model = model_kur()
+    model.fit(girdi(train), train["etiket"])
 
-        if v is not None:
-            p_dev = model.predict_proba(dev["soru"])[:, 1]
-            rapor(f"tfidf_{etiket}", p_dev, v, etiket)
+    p_dev = model.predict_proba(girdi(dev))[:, 1]
+    calisan = (dev["calisti"] == 1).values
+    auc = roc_auc_score(dev.loc[calisan, "etiket"], p_dev[calisan])
+    print(f"ROC-AUC (dev, sql'i çalışanlar): {auc:.3f}")
+    rapor("tfidf_kaskad", p_dev, hazirla(), etiket=None)
