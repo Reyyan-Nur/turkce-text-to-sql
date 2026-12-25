@@ -62,6 +62,19 @@ def sema_getir(db_yolu, tablo=None):
         raise ValueError(f"Şema boş (tablo={tablo}): {db_yolu}")
     return "\n\n".join(s[0].strip() + ";" for s in satirlar)
 
+def ad_listesi(db_yolu):
+    """her tablonun adı ve sütunları, tek satırda: tablo(sütun1, sütun2, ...)"""
+    con = sqlite3.connect(db_uri(db_yolu), uri=True)
+    try:
+        tablolar = [r[0] for r in con.execute(
+            "SELECT name FROM sqlite_master WHERE type='table' AND name NOT LIKE 'sqlite_%'")]
+        satirlar = []
+        for t in tablolar:
+            sutunlar = [r[1] for r in con.execute(f'PRAGMA table_info("{t}")')]  # r[1] = sütun adı
+            satirlar.append(f"{t}({', '.join(sutunlar)})")
+    finally:
+        con.close()
+    return "\n".join(satirlar)
 
 # 3) PROMPT: zero-shot, tüm modellere aynı metin
 SISTEM = "You are an expert SQLite assistant. Return only one SQL query, no explanation."
@@ -73,12 +86,15 @@ def prompt_olustur(soru, sema):
         "Write a single SQLite query that answers the question. Return only the SQL."
     )
 
-def duzeltme_prompt(soru, sema, sql, hata):
-    """hatalı sql'i ve hata mesajını ekleyerek düzeltme ister"""
+def duzeltme_prompt(soru, sema, sql, hata, adlar):
+    """hatalı sql'i, hata mesajını ve geçerli adları vererek düzeltme ister"""
     return (
         prompt_olustur(soru, sema)
         + f"\n\nA previous attempt was:\n{sql}\n\n"
         f"It failed with this error: {hata}\n\n"
+        "IMPORTANT: Table and column names are in English. Use them exactly as written "
+        "in the schema. Never translate them into Turkish.\n"
+        f"Valid tables and columns:\n{adlar}\n\n"
         "Fix the query. Return only the corrected SQL."
     )
 

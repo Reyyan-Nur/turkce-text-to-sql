@@ -10,7 +10,7 @@ from dogrulama import dogrula
 from ortak import db_uri, log_oku
 
 DB_KOK = "data/TURSpider/database"
-kayitlar = log_oku("results/qwen_dev_duzeltme.jsonl")
+kayitlar = log_oku(sys.argv[1] if len(sys.argv) > 1 else "results/qwen_dev_duzeltme.jsonl")
 
 # 1) düzeltilmiş sql'ler doğrulamadan geçiyor mu
 sayac = Counter()
