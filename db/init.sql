@@ -1,0 +1,20 @@
+CREATE TABLE IF NOT EXISTS query_log (
+    id              SERIAL PRIMARY KEY,
+    zaman           TIMESTAMP NOT NULL DEFAULT now(),
+    soru            TEXT NOT NULL,
+    db_id           TEXT NOT NULL,
+    secim           TEXT NOT NULL,
+    neden           TEXT NOT NULL,
+    router_olasilik REAL,
+    model           TEXT NOT NULL,
+    onarildi        BOOLEAN NOT NULL,
+    gecerli         BOOLEAN NOT NULL,
+    ok              BOOLEAN NOT NULL,
+    kucuk_sql       TEXT,
+    sql             TEXT,
+    girdi_token     INTEGER,
+    cikti_token     INTEGER,
+    maliyet_usd     DOUBLE PRECISION,
+    sure_ms         INTEGER,
+    hata            TEXT
+);

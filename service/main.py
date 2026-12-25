@@ -9,17 +9,20 @@ from datetime import datetime
 from pathlib import Path
 
 import joblib
+from dotenv import load_dotenv
 from fastapi import FastAPI, HTTPException
 from pydantic import BaseModel
 
 KOK = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(KOK / "eval"))  # dogrulama, ad_onarim, run_sql
 sys.path.insert(0, str(KOK / "router"))  # router modelinin ihtiyaç duyduğu kural.kucuk_harf
+load_dotenv(KOK / ".env")  # DATABASE_URL ve OPENAI_API_KEY buradan okunur
 
 from ad_onarim import adlari_onar
 from dogrulama import dogrula
 from ortak import db_uri, log_yaz, model_cagir, sema_getir
 from run_sql import run_sql
+from service.db_log import log_kaydet
 
 DB_KOK = KOK / "data/TURSpider/database"
 LOG_DOSYASI = KOK / "results/servis_log.jsonl"  # deney loglarından ayrı
@@ -96,6 +99,7 @@ def query(istek: SorguIstegi):
     kucuk = model_cagir("qwen", istek.soru, sema)
     model_sure = kucuk["sure_sn"]
     maliyet = kucuk["maliyet_usd"]
+    girdi, cikti = kucuk["girdi_token"], kucuk["cikti_token"]
     if kucuk["hata"]:  # ollama kapalı vb.
         sql, gecti, onarildi = "", False, False
     else:
@@ -119,6 +123,8 @@ def query(istek: SorguIstegi):
         buyuk = model_cagir(model, istek.soru, sema)
         model_sure += buyuk["sure_sn"]
         maliyet += buyuk["maliyet_usd"]
+        girdi += buyuk["girdi_token"]
+        cikti += buyuk["cikti_token"]
         if buyuk["hata"]:
             sql, gecti = "", False
         else:
@@ -131,15 +137,18 @@ def query(istek: SorguIstegi):
         sonuc = {"ok": False, "rows": None, "error": "SQL doğrulamadan geçmedi"}
 
     toplam = round(time.perf_counter() - t0, 3)
-    log_yaz(LOG_DOSYASI, {
-        "zaman": datetime.now().isoformat(timespec="seconds"),
-        "soru": istek.soru, "db_id": istek.db_id,
-        "secim": secim, "neden": neden, "model": model, "tahmin_sql": sql, "kucuk_sql": kucuk_sql,
-        "onarildi": onarildi, "router_olasilik": olasilik,
-        "gecerli": gecti, "ok": sonuc["ok"], "hata": sonuc["error"],
-        "model_sure_sn": round(model_sure, 3), "toplam_sure_sn": toplam,
-        "maliyet_usd": maliyet,
-    })
+    kayit = {
+        "soru": istek.soru, "db_id": istek.db_id, "secim": secim, "neden": neden,
+        "router_olasilik": olasilik, "model": model, "onarildi": onarildi,
+        "gecerli": gecti, "ok": sonuc["ok"], "kucuk_sql": kucuk_sql, "sql": sql,
+        "girdi_token": girdi, "cikti_token": cikti, "maliyet_usd": maliyet,
+        "sure_ms": int(toplam * 1000), "hata": sonuc["error"],
+    }
+    try:
+        log_kaydet(kayit)
+    except Exception as e:  # veritabanı kapalıysa cevap yine dönsün, kayıt dosyaya düşsün
+        log_yaz(LOG_DOSYASI, {**kayit, "zaman": datetime.now().isoformat(timespec="seconds"),
+                              "db_hatasi": str(e)})
 
     return SorguCevabi(
         secim=secim, neden=neden, model=model, kucuk_sql=kucuk_sql, sql=sql, onarildi=onarildi,
