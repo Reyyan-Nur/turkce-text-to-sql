@@ -1,6 +1,6 @@
 import sys
 from pathlib import Path
-
+import joblib
 import pandas as pd
 from sklearn.feature_extraction.text import TfidfVectorizer
 from sklearn.linear_model import LogisticRegression
@@ -11,7 +11,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 from degerlendir import hazirla, rapor
 from kural import kucuk_harf
 
-ETIKET = "etiket3"  # hangi etiketle eğitileceği
+ETIKET = "etiket"  # hangi etiketle eğitileceği
 
 def model_kur():
     """tf-idf (harf parçaları) + logistic regression"""
@@ -41,6 +41,8 @@ if __name__ == "__main__":
 
     model = model_kur()
     model.fit(girdi(train), train[ETIKET])
+
+    joblib.dump(model, "router/model_tfidf.joblib")  # servis bu dosyayı yükler
 
     p_dev = model.predict_proba(girdi(dev))[:, 1]
     calisan = (dev["calisti"] == 1).values
