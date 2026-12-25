@@ -3,49 +3,83 @@ uvicorn service.main:app --reload
 http://127.0.0.1:8000/docs
 """
 import sqlite3
+import sys
 import time
 from datetime import datetime
 from pathlib import Path
+
+import joblib
 from fastapi import FastAPI, HTTPException
 from pydantic import BaseModel
-from ortak import model_cagir, sema_getir, log_yaz, db_uri
-from eval.run_sql import run_sql
 
-DB_KOK = Path("data/TURSpider/database")
-MODEL_ADI = {"kucuk": "qwen", "buyuk": "gpt4om"}
-LOG_DOSYASI = Path("results/servis_log.jsonl")   # deney loglarından ayrı
+KOK = Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(KOK / "eval"))  # dogrulama, ad_onarim, run_sql
+sys.path.insert(0, str(KOK / "router"))  # router modelinin ihtiyaç duyduğu kural.kucuk_harf
 
+from ad_onarim import adlari_onar
+from dogrulama import dogrula
+from ortak import db_uri, log_yaz, model_cagir, sema_getir
+from run_sql import run_sql
+
+DB_KOK = KOK / "data/TURSpider/database"
+LOG_DOSYASI = KOK / "results/servis_log.jsonl"  # deney loglarından ayrı
+ESIK = 0.5  # geçici, aşama 9'da train üzerinden seçilecek
+ROUTER = joblib.load(KOK / "router/model_tfidf.joblib")  # servis açılırken bir kez yüklenir
+model_cagir("qwen", "test", "CREATE TABLE t (x INT);")  # ısınma: qwen'i gpu'ya şimdi yükle
 app = FastAPI(title="Maliyet Duyarlı Türkçe Text-to-SQL")
 
-
-class SorguCevabi(BaseModel):
-    secim: str            # router kararı: kucuk / buyuk
-    model: str            # gerçekten çağrılan model
-    sql: str
-    gecerli: bool         # validate() sonucu
-    ok: bool              # SQL hatasız çalıştı mı
-    rows: list | None = None
-    hata: str | None = None
-    model_sure_sn: float  # sadece model çağrısı
-    toplam_sure_sn: float # isteğin baştan sona süresi
-    maliyet_usd: float
 
 class SorguIstegi(BaseModel):
     soru: str
     db_id: str
 
     model_config = {"json_schema_extra": {"examples": [
-        {"soru": "Kaç tane eyalet var?", "db_id": "seçmen_1"}
+        {"soru": "1930'dan önce kurulmuş ülkelerin toplam farklı resmi dil sayısı nedir?",
+         "db_id": "dünya_1"}
     ]}}
 
-def route(soru: str) -> str:
-    """buraya router gelecek"""
-    return "kucuk"
+
+class SorguCevabi(BaseModel):
+    secim: str  # kucuk / buyuk
+    neden: str  # kararın sebebi
+    model: str  # cevabı veren model
+    kucuk_sql: str  # qwen'in sql'i (gerekirse onarılmış)
+    sql: str
+    onarildi: bool  # ad onarımı uygulandı mı
+    router_olasilik: float | None  # router'ın "qwen yanlış" olasılığı
+    gecerli: bool
+    ok: bool
+    rows: list | None = None
+    hata: str | None = None
+    model_sure_sn: float
+    toplam_sure_sn: float
+    maliyet_usd: float
 
 
-def validate(sql: str) -> bool:
-    """SQL kontrolü buraya gelecek"""
-    return True
+def kontrol_et(db_yolu, sql):
+    """doğrula, geçmezse adları onar: (sql, geçti mi, onarıldı mı)"""
+    conn = sqlite3.connect(db_uri(db_yolu), uri=True)
+    try:
+        gecti, _, _ = dogrula(conn, sql)
+        if gecti:
+            return sql, True, False
+        yeni_sql, gecti = adlari_onar(conn, sql)
+        return yeni_sql, gecti, yeni_sql != sql
+    finally:
+        conn.close()
+
+
+def route(soru, sql):
+    """router: qwen'in cevabının yanlış olma olasılığı"""
+    return float(ROUTER.predict_proba([f"{soru} [sql] {sql}"])[0, 1])  # eğitimdeki girdi biçimiyle aynı
+
+
+def calistir(db_yolu, sql):
+    conn = sqlite3.connect(db_uri(db_yolu), uri=True)
+    try:
+        return run_sql(conn, sql)
+    finally:
+        conn.close()
 
 
 @app.post("/query", response_model=SorguCevabi)
@@ -53,51 +87,63 @@ def query(istek: SorguIstegi):
     t0 = time.perf_counter()
     db_yolu = DB_KOK / istek.db_id / f"{istek.db_id}.sqlite"
 
-    # db_id yanlışsa 404, sunucu çökmesin)
     try:
         sema = sema_getir(db_yolu)
     except FileNotFoundError:
         raise HTTPException(status_code=404, detail=f"db_id bulunamadı: {istek.db_id}")
 
-    # model seçimi
-    secim = route(istek.soru)
-    model = MODEL_ADI[secim]
-
-    # SQL üret
-    cevap = model_cagir(model, istek.soru, sema)
-    sql = cevap["tahmin_sql"]
-
-    # kontrol geçerse salt okunur bağlantıyla çalıştır
-    if cevap["hata"]:  # model çağrısı başarısız?
-        gecerli = False
-        sonuc = {"ok": False, "rows": None, "error": cevap["hata"]}
+    # 1) küçük model: üret, doğrula, gerekirse onar
+    kucuk = model_cagir("qwen", istek.soru, sema)
+    model_sure = kucuk["sure_sn"]
+    maliyet = kucuk["maliyet_usd"]
+    if kucuk["hata"]:  # ollama kapalı vb.
+        sql, gecti, onarildi = "", False, False
     else:
-        gecerli = validate(sql)
-        if gecerli:
-            conn = sqlite3.connect(db_uri(db_yolu), uri=True)
-            try:
-                sonuc = run_sql(conn, sql)
-            finally:
-                conn.close()
+        sql, gecti, onarildi = kontrol_et(db_yolu, kucuk["tahmin_sql"])
+    kucuk_sql = sql
+
+    # 2) karar: geçtiyse router sorulur, geçmediyse doğrudan büyük model
+    olasilik = None
+    if gecti:
+        olasilik = route(istek.soru, sql)
+        secim = "buyuk" if olasilik >= ESIK else "kucuk"
+        neden = "router güvenmedi" if secim == "buyuk" else "router güvendi"
+    else:
+        secim = "buyuk"
+        neden = "küçük model hata verdi" if kucuk["hata"] else "doğrulamadan geçmedi"
+
+    # 3) gerekirse büyük model
+    model = "qwen"
+    if secim == "buyuk":
+        model = "gpt4om"
+        buyuk = model_cagir(model, istek.soru, sema)
+        model_sure += buyuk["sure_sn"]
+        maliyet += buyuk["maliyet_usd"]
+        if buyuk["hata"]:
+            sql, gecti = "", False
         else:
-            sonuc = {"ok": False, "rows": None, "error": "validate: SQL reddedildi"}
+            sql, gecti, _ = kontrol_et(db_yolu, buyuk["tahmin_sql"])
+
+    # 4) geçerli sql'i çalıştır
+    if gecti:
+        sonuc = calistir(db_yolu, sql)
+    else:
+        sonuc = {"ok": False, "rows": None, "error": "SQL doğrulamadan geçmedi"}
 
     toplam = round(time.perf_counter() - t0, 3)
-
-
     log_yaz(LOG_DOSYASI, {
         "zaman": datetime.now().isoformat(timespec="seconds"),
         "soru": istek.soru, "db_id": istek.db_id,
-        "secim": secim, "model": model, "tahmin_sql": sql,
-        "gecerli": gecerli, "ok": sonuc["ok"], "hata": sonuc["error"],
-        "girdi_token": cevap["girdi_token"], "cikti_token": cevap["cikti_token"],
-        "model_sure_sn": cevap["sure_sn"], "toplam_sure_sn": toplam,
-        "maliyet_usd": cevap["maliyet_usd"],
+        "secim": secim, "neden": neden, "model": model, "tahmin_sql": sql, "kucuk_sql": kucuk_sql,
+        "onarildi": onarildi, "router_olasilik": olasilik,
+        "gecerli": gecti, "ok": sonuc["ok"], "hata": sonuc["error"],
+        "model_sure_sn": round(model_sure, 3), "toplam_sure_sn": toplam,
+        "maliyet_usd": maliyet,
     })
 
     return SorguCevabi(
-        secim=secim, model=model, sql=sql, gecerli=gecerli,
-        ok=sonuc["ok"], rows=sonuc["rows"], hata=sonuc["error"],
-        model_sure_sn=cevap["sure_sn"], toplam_sure_sn=toplam,
-        maliyet_usd=cevap["maliyet_usd"],
+        secim=secim, neden=neden, model=model, kucuk_sql=kucuk_sql, sql=sql, onarildi=onarildi,
+        router_olasilik=olasilik, gecerli=gecti, ok=sonuc["ok"], rows=sonuc["rows"],
+        hata=sonuc["error"], model_sure_sn=round(model_sure, 3), toplam_sure_sn=toplam,
+        maliyet_usd=maliyet,
     )

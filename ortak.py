@@ -23,9 +23,8 @@ MODELLER = {
     "gpt4om": {"ad": "gpt-4o-mini",        "yer": "bulut", "giris_fiyat": 0.15, "cikis_fiyat": 0.60}, #yer
 }
 
-_yerel = OpenAI(base_url="http://localhost:11434/v1", api_key="ollama")  # anahtar önemsiz ama zorunlu alan
-_bulut = None  # OpenAI istemcisini sadece gerekince oluştur (anahtar yoksa yerel modeller yine çalışsın)
-
+_yerel = OpenAI(base_url="http://localhost:11434/v1", api_key="ollama", timeout=60)  # ilk yükleme için cömert
+_bulut = OpenAI(api_key=os.environ["OPENAI_API_KEY"], timeout=30)
 
 def _istemci(model_kisa):
     global _bulut
