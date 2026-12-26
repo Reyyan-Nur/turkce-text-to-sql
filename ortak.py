@@ -19,6 +19,8 @@ from openai import OpenAI
 # Bu yüzden hem yerel hem bulut modeli TEK bir istemciyle çağırıyoruz.
 MODELLER = {
     "qwen":   {"ad": "qwen2.5-coder:1.5b", "yer": "yerel", "giris_fiyat": 0.0,  "cikis_fiyat": 0.0}, #anahtar
+    "qwenv2": {"ad": "qwen2.5-coder:1.5b", "yer": "yerel", "giris_fiyat": 0.0, "cikis_fiyat": 0.0, "prompt": "v2"},
+    "qwen3b": {"ad": "qwen2.5-coder:3b", "yer": "yerel", "giris_fiyat": 0.0, "cikis_fiyat": 0.0},
     "llama":  {"ad": "llama3.2:3b",        "yer": "yerel", "giris_fiyat": 0.0,  "cikis_fiyat": 0.0}, #ad
     "gpt4om": {"ad": "gpt-4o-mini",        "yer": "bulut", "giris_fiyat": 0.15, "cikis_fiyat": 0.60}, #yer
 }
@@ -78,10 +80,16 @@ def ad_listesi(db_yolu):
 # 3) PROMPT: zero-shot, tüm modellere aynı metin
 SISTEM = "You are an expert SQLite assistant. Return only one SQL query, no explanation."
 
-def prompt_olustur(soru, sema):
+def prompt_olustur(soru, sema, surum="v1"):
+    if surum == "v2":
+        ek = ("Use table and column names exactly as written in the schema, including Turkish "
+              "characters (ç, ğ, ı, İ, ö, ş, ü). Never replace them with ASCII letters.\n")
+    else:
+        ek = ""
     return (
         f"Database schema:\n{sema}\n\n"
         f"Question (in Turkish): {soru}\n\n"
+        f"{ek}"
         "Write a single SQLite query that answers the question. Return only the SQL."
     )
 
@@ -122,7 +130,7 @@ def model_cagir(model_kisa, soru, sema, istem=None):
             model=m["ad"],
             messages=[
                 {"role": "system", "content": SISTEM},
-                {"role": "user", "content": istem or prompt_olustur(soru, sema)},
+                {"role": "user", "content": istem or prompt_olustur(soru, sema, m.get("prompt", "v1"))},
             ],
             temperature=0,   # aynı soruya hep aynı cevap -> tekrarlanabilir deney
             max_tokens=300,  # SQL için yeterli, model saçmalarsa da sınırlı
