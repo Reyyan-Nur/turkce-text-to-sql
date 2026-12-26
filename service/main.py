@@ -22,7 +22,7 @@ from ad_onarim import adlari_onar
 from dogrulama import dogrula
 from ortak import db_uri, log_yaz, model_cagir, sema_getir
 from run_sql import run_sql
-from service.db_log import log_kaydet
+from service.db_log import istatistik, log_kaydet
 
 DB_KOK = KOK / "data/TURSpider/database"
 LOG_DOSYASI = KOK / "results/servis_log.jsonl"  # deney loglarından ayrı
@@ -111,11 +111,10 @@ def query(istek: SorguIstegi):
     if gecti:
         olasilik = route(istek.soru, sql)
         secim = "buyuk" if olasilik >= ESIK else "kucuk"
-        neden = "router güvenmedi" if secim == "buyuk" else "router güvendi"
+        neden = "küçük modelin cevabı riskli bulundu" if secim == "buyuk" else "küçük modelin cevabı yeterli bulundu"
     else:
         secim = "buyuk"
-        neden = "küçük model hata verdi" if kucuk["hata"] else "doğrulamadan geçmedi"
-
+        neden = "küçük modele ulaşılamadı" if kucuk["hata"] else "küçük modelin SQL'i geçersiz"
     # 3) gerekirse büyük model
     model = "qwen"
     if secim == "buyuk":
@@ -156,3 +155,7 @@ def query(istek: SorguIstegi):
         hata=sonuc["error"], model_sure_sn=round(model_sure, 3), toplam_sure_sn=toplam,
         maliyet_usd=maliyet,
     )
+
+@app.get("/stats")
+def stats():
+    return istatistik()

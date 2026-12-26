@@ -1,6 +1,7 @@
 services:
   postgres:
     image: postgres:16
+    command: postgres -c timezone=Europe/Istanbul
     environment:
       POSTGRES_USER: ${POSTGRES_USER}
       POSTGRES_PASSWORD: ${POSTGRES_PASSWORD}
@@ -10,6 +11,20 @@ services:
     volumes:
       - pgdata:/var/lib/postgresql/data  # konteyner silinse de veriler kalsın
       - ./db/init.sql:/docker-entrypoint-initdb.d/init.sql  # ilk açılışta tabloyu kur
+
+  api:
+    build: .  # kökteki Dockerfile'dan kur
+    depends_on:
+      - postgres
+    environment:
+      OPENAI_API_KEY: ${OPENAI_API_KEY}
+      OLLAMA_URL: http://host.docker.internal:11434/v1
+      DATABASE_URL: postgresql://${POSTGRES_USER}:${POSTGRES_PASSWORD}@postgres:5432/${POSTGRES_DB}
+    ports:
+      - "8000:8000"
+    volumes:
+      - ./data/TURSpider/database:/app/data/TURSpider/database:ro  # salt okunur
+      - ./results:/app/results  # postgres kapalıysa yedek log buraya
 
 volumes:
   pgdata:
