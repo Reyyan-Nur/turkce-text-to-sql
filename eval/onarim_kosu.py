@@ -9,13 +9,14 @@ from dogrulama import dogrula
 from ortak import db_uri, log_oku, log_yaz, son_kayitlar
 
 DB_KOK = "data/TURSpider/database"
-CIKTI = "results/qwen_dev_duzeltme_onarim.jsonl"
+LOG = sys.argv[1] if len(sys.argv) > 1 else "results/qwen_dev_tam.jsonl"  # dosya verilmezse dev
+CIKTI = LOG.replace("_tam.jsonl", "_duzeltme_onarim.jsonl")
 
 if os.path.exists(CIKTI):
     os.remove(CIKTI)  # her çalıştırmada baştan yaz, model çağrısı olmadığı için hızlı
 
 adet = gecen = 0
-for k in son_kayitlar(log_oku("results/qwen_dev_tam.jsonl")):
+for k in son_kayitlar(log_oku(LOG)):
     db_yolu = os.path.join(DB_KOK, k["db_id"], f"{k['db_id']}.sqlite")
     conn = sqlite3.connect(db_uri(db_yolu), uri=True)
     gecti, _, _ = dogrula(conn, k["tahmin_sql"])

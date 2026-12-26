@@ -14,7 +14,7 @@ def dogrula(conn, sql):
 
     try:
         ifade = sqlglot.parse_one(sql, read="sqlite")
-    except sqlglot.errors.ParseError as e:
+    except sqlglot.errors.SqlglotError as e:  # ParseError ve TokenError ikisi de bunun alt türü
         return False, "sozdizimi", str(e)
 
     if not isinstance(ifade, SORGU_TIPLERI):

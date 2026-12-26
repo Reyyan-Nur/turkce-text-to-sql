@@ -26,8 +26,9 @@ from service.db_log import istatistik, log_kaydet
 
 DB_KOK = KOK / "data/TURSpider/database"
 LOG_DOSYASI = KOK / "results/servis_log.jsonl"  # deney loglarından ayrı
-ESIK = 0.5  # geçici, aşama 9'da train üzerinden seçilecek
-ROUTER = joblib.load(KOK / "router/model_tfidf.joblib")  # servis açılırken bir kez yüklenir
+ESIK = 0.37  # aşama 9'da train üzerinden b kuralıyla seçildi
+ONARIM = False  # aşama 9: onarımsız tasarım train'de daha iyi çıktı
+ROUTER = joblib.load(KOK / "router/model_tfidf_onarimsiz.joblib")  # servis açılırken bir kez yüklenir
 model_cagir("qwen", "test", "CREATE TABLE t (x INT);")  # ısınma: qwen'i gpu'ya şimdi yükle
 app = FastAPI(title="Maliyet Duyarlı Türkçe Text-to-SQL")
 
@@ -64,8 +65,8 @@ def kontrol_et(db_yolu, sql):
     conn = sqlite3.connect(db_uri(db_yolu), uri=True)
     try:
         gecti, _, _ = dogrula(conn, sql)
-        if gecti:
-            return sql, True, False
+        if gecti or not ONARIM:  # onarım kapalıysa geçersiz sql doğrudan gpt'ye
+            return sql, gecti, False
         yeni_sql, gecti = adlari_onar(conn, sql)
         return yeni_sql, gecti, yeni_sql != sql
     finally:
