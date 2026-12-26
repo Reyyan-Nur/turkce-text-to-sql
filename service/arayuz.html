@@ -415,7 +415,8 @@ soru.addEventListener("keydown", e => {
 });
 
 async function onerileriYukle() {
-  soruOnerileri = await (await fetch(`/ornekler?db_id=${encodeURIComponent(secilenDb)}`)).json();
+  const gelen = await (await fetch(`/ornekler?db_id=${encodeURIComponent(secilenDb)}`)).json();
+  soruOnerileri = [...new Set(gelen)];  // veri setinde aynı yazılmış sorular var, birer kez kalsın
   soru.value = "";  // veritabanı değişince eski soru silinsin
 }
 
