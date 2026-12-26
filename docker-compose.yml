@@ -7,7 +7,7 @@ services:
       POSTGRES_PASSWORD: ${POSTGRES_PASSWORD}
       POSTGRES_DB: ${POSTGRES_DB}
     ports:
-      - "5433:5432"  # bilgisayardaki 5433 -> konteynerdeki 5432
+      - "127.0.0.1:5433:5432"  # sadece bu bilgisayardan erişilebilir
     volumes:
       - pgdata:/var/lib/postgresql/data  # konteyner silinse de veriler kalsın
       - ./db/init.sql:/docker-entrypoint-initdb.d/init.sql  # ilk açılışta tabloyu kur
@@ -21,10 +21,11 @@ services:
       OLLAMA_URL: http://host.docker.internal:11434/v1
       DATABASE_URL: postgresql://${POSTGRES_USER}:${POSTGRES_PASSWORD}@postgres:5432/${POSTGRES_DB}
     ports:
-      - "8000:8000"
+      - "127.0.0.1:8000:8000"  # sadece bu bilgisayardan erişilebilir
     volumes:
       - ./data/TURSpider/database:/app/data/TURSpider/database:ro  # salt okunur
       - ./results:/app/results  # postgres kapalıysa yedek log buraya
+      - ./service/arayuz.html:/app/service/arayuz.html:ro  # arayüz değişince yeniden kurmaya gerek yok
 
 volumes:
   pgdata:

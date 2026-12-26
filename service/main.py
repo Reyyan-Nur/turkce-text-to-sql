@@ -7,11 +7,15 @@ import sys
 import time
 from datetime import datetime
 from pathlib import Path
-
+import csv
+from fastapi.responses import FileResponse
 import joblib
+import urllib.request
+import xml.etree.ElementTree as ET
 from dotenv import load_dotenv
 from fastapi import FastAPI, HTTPException
-from pydantic import BaseModel
+from pydantic import BaseModel, Field
+
 
 KOK = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(KOK / "eval"))  # dogrulama, ad_onarim, run_sql
@@ -31,10 +35,15 @@ ONARIM = False  # aşama 9: onarımsız tasarım train'de daha iyi çıktı
 ROUTER = joblib.load(KOK / "router/model_tfidf_onarimsiz.joblib")  # servis açılırken bir kez yüklenir
 model_cagir("qwen", "test", "CREATE TABLE t (x INT);")  # ısınma: qwen'i gpu'ya şimdi yükle
 app = FastAPI(title="Maliyet Duyarlı Türkçe Text-to-SQL")
+# veritabanı -> örnek sorular (öneriler için dev setinden)
+ORNEKLER = {}
+with open(KOK / "router/veri/dev.csv", encoding="utf-8") as f:
+    for satir in csv.DictReader(f):
+        ORNEKLER.setdefault(satir["db_id"], []).append(satir["soru"])
 
 
 class SorguIstegi(BaseModel):
-    soru: str
+    soru: str = Field(min_length=1, max_length=500)  # boş ya da aşırı uzun soru gpt'ye gitmesin
     db_id: str
 
     model_config = {"json_schema_extra": {"examples": [
@@ -51,6 +60,7 @@ class SorguCevabi(BaseModel):
     sql: str
     onarildi: bool  # ad onarımı uygulandı mı
     router_olasilik: float | None  # router'ın "qwen yanlış" olasılığı
+    esik: float  # router eşiği
     gecerli: bool
     ok: bool
     rows: list | None = None
@@ -152,7 +162,7 @@ def query(istek: SorguIstegi):
 
     return SorguCevabi(
         secim=secim, neden=neden, model=model, kucuk_sql=kucuk_sql, sql=sql, onarildi=onarildi,
-        router_olasilik=olasilik, gecerli=gecti, ok=sonuc["ok"], rows=sonuc["rows"],
+        router_olasilik=olasilik, esik=ESIK, gecerli=gecti, ok=sonuc["ok"], rows=sonuc["rows"],
         hata=sonuc["error"], model_sure_sn=round(model_sure, 3), toplam_sure_sn=toplam,
         maliyet_usd=maliyet,
     )
@@ -160,3 +170,33 @@ def query(istek: SorguIstegi):
 @app.get("/stats")
 def stats():
     return istatistik()
+
+@app.get("/", include_in_schema=False)
+def arayuz():
+    return FileResponse(KOK / "service/arayuz.html")
+
+@app.get("/dbs")
+def dbs():
+    return sorted(ORNEKLER)
+
+@app.get("/ornekler")
+def ornekler(db_id: str):
+    return ORNEKLER.get(db_id, [])
+
+_kur = {"deger": None, "tarih": None, "zaman": 0.0}  # tcmb kuru, bir saatlik önbellek
+
+
+@app.get("/kur")
+def kur():
+    """tcmb'nin günlük dolar satış kuru"""
+    if time.time() - _kur["zaman"] > 3600:  # bir saatte bir yenile
+        try:
+            istek = urllib.request.Request("https://www.tcmb.gov.tr/kurlar/today.xml",
+                                           headers={"User-Agent": "Mozilla/5.0"})
+            with urllib.request.urlopen(istek, timeout=5) as yanit:
+                kok = ET.fromstring(yanit.read())
+            usd = kok.find("Currency[@CurrencyCode='USD']")
+            _kur.update(deger=float(usd.find("ForexSelling").text), tarih=kok.get("Tarih"), zaman=time.time())
+        except Exception:
+            pass  # tcmb'ye ulaşılamazsa eldeki değer döner, hiç yoksa tl düğmesi pasif kalır
+    return {"usd_try": _kur["deger"], "tarih": _kur["tarih"], "kaynak": "TCMB"}
