@@ -230,3 +230,5 @@ data/*
 
 third_party/
 *.db
+
+results/servis_log.jsonl
