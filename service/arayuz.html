@@ -1,215 +1,541 @@
-# Maliyet Duyarlı Türkçe Text-to-SQL
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Türkçe Text-to-SQL</title>
+<style>
+  :root {
+    --lacivert: #0f1e3d;    /* kapak, büyük model rozeti */
+    --mavi: #1f6feb;        /* vurgu: düğme, küçük model rozeti, router çubuğu, tasarruf kutusu */
+    --mavi-koyu: #1550b8;   /* düğmenin üzerine gelince */
+    --mavi-acik: #9cc7ff;   /* router çubuğunun başı, odak çizgisi */
+    --bebek: #eef5fc;       /* sayfa zemini */
+    --bebek-koyu: #e1eefb;  /* kod kutuları, liste vurgusu */
+    --kenar: #b8c7da;       /* kart ve kutu çerçeveleri */
+    --golge: 0 2px 10px rgba(15,30,61,.08);
+    --yazi: #14213d; --soluk: #5b6b82;
+  }
+  * { box-sizing: border-box; }
+  [hidden] { display: none !important; }  /* css'teki display kuralları hidden'ı ezmesin */
 
-Türkçe doğal dil sorularını SQL'e çeviren ve maliyeti düşürmek için önce küçük,
-yerel bir modeli kullanan sistem. Küçük modelin SQL'i geçersizse ya da router
-cevabı riskli bulursa soru büyük modele aktarılır.
+  body { margin: 0; min-height: 100vh; display: flex; flex-direction: column;
+         font-family: system-ui, -apple-system, "Segoe UI", sans-serif; color: var(--yazi); background: var(--bebek); }
 
-- **Küçük model:** Qwen2.5-Coder 1.5B (Ollama ile yerel, ücretsiz)
-- **Büyük model:** GPT-4o-mini (OpenAI API)
-- **Veri seti:** TURSpider (Spider'ın Türkçe çevirisi)
+  /* ilk giriş: sayfa tam ekrana kilitli, kaydırma yok; ilk cevapla birlikte kilit kalkar */
+  @media (min-width: 1001px) {
+    body.bas { height: 100vh; overflow: hidden; }
+    body.bas .duzen { min-height: 0; grid-template-rows: minmax(0, 1fr); }
+    body.bas main, body.bas .yan, body.bas .kutular, body.bas .alan, body.bas .robot-alan { min-height: 0; }
+    body.bas .kutu { min-height: 0; }
+    body.bas .alan, body.bas .kutular { overflow: hidden; }
+  }
 
-![Arayüz](docs/arayuz.png)
+  header { flex: none; color: #fff; padding: clamp(12px, 2.4vh, 26px) 16px; text-align: center; background: linear-gradient(135deg, #1a3466, #1a3466); }
+  header h1 { margin: 0; font-size: clamp(22px, 3.2vh, 28px); }
+  header p { margin: 8px auto 0; max-width: 820px; opacity: .9; }
+  .akis { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; justify-content: center; margin-top: clamp(6px, 1.3vh, 14px); font-size: 13px; }
+  .akis span { background: rgba(255,255,255,.14); padding: 4px 10px; border-radius: 999px; } 
+  .akis i { font-style: normal; opacity: .75; }
+  /* üç sütun: sol istatistik, orta, sağ istatistik */
+  .duzen { flex: 1; width: 100%; max-width: 1240px; margin: 0 auto; padding: clamp(10px, 2vh, 20px) 16px;
+           display: grid; grid-template-columns: 220px minmax(0, 1fr) 220px; gap: 20px; }
+  .yan { display: flex; flex-direction: column; gap: clamp(8px, 1.4vh, 12px); }
+  .yan h2 { margin: 0; font-size: 13px; text-transform: uppercase; letter-spacing: .05em; color: var(--soluk); text-align: center; }
+  .kutular { flex: 1; display: flex; flex-direction: column; gap: clamp(8px, 1.4vh, 12px); }
+  main { display: flex; flex-direction: column; gap: clamp(10px, 2vh, 20px); }
 
-## Sonuçlar
+  .kart { background: #fff; border: 1px solid var(--kenar); border-radius: 14px; padding: clamp(12px, 2.2vh, 22px) 22px; box-shadow: var(--golge); }
+  label { display: block; font-weight: 600; margin: clamp(8px, 1.5vh, 16px) 0 6px; }
+  label:first-of-type { margin-top: 0; }
+  input { width: 100%; padding: clamp(8px, 1.2vh, 12px) 12px; font-size: 16px; border: 1px solid var(--kenar); border-radius: 10px; background: #fff; color: var(--yazi); }
+  input:focus { outline: 2px solid var(--mavi-acik); border-color: var(--mavi); }
+  .ipucu { color: var(--soluk); font-size: 13px; margin-top: 4px; }
+  .sor-dugmesi { margin-top: clamp(10px, 1.8vh, 18px); padding: clamp(8px, 1.2vh, 12px) 34px; font-size: 16px; font-weight: 600; background: var(--mavi); color: #fff;
+                 border: 0; border-radius: 10px; cursor: pointer; }
+  .sor-dugmesi:hover { background: var(--mavi-koyu); }
+  .sor-dugmesi:disabled { opacity: .6; cursor: wait; }
 
-TURSpider dev seti (1034 soru, eğitimde görülmeyen 20 veritabanı), execution accuracy:
+  /* cevap alanı: kalan yüksekliği doldurur, cevap uzunsa aşağı uzar */
+  .alan { flex: 1; display: flex; flex-direction: column; }
+  .robot-alan { flex: 1; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; }
+  .robot-alan svg { height: clamp(100px, 20vh, 150px); width: auto; overflow: visible; }  /* ekrana göre boyutlanır, zıplarken anten kesilmez */
+  .robot-alan p { margin: 10px 0 0; color: var(--soluk); }
 
-| Sistem | Doğruluk | Maliyet (1000 soru) | Ort. süre |
-|---|---|---|---|
-| Sadece Qwen | %31.7 | 0 $ | 0.62 sn |
-| Sadece GPT-4o-mini | %60.3 | 0.099 $ | 1.63 sn |
-| Fallback (geçersizse GPT) | %53.8 | 0.047 $ | |
-| Rastgele yönlendirme (aynı maliyet) | %58.2 | 0.092 $ | |
-| **Router (önerilen, eşik 0.37)** | **%60.1** | **0.091 $** | 2.11 sn |
-| Oracle (üst sınır) | %64.6 | 0.067 $ | |
+  /* dar ekranda tek sütun */
+  @media (max-width: 1000px) {
+    .duzen { display: flex; flex-direction: column; }
+    .kutular { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); }
+    .alan { min-height: 320px; }
+  }
 
-Router, GPT-4o-mini ile aynı doğruluğu yaklaşık %8 daha düşük maliyetle sağlıyor ve
-aynı maliyette rastgele yönlendirmeden 1.9 puan daha doğru. Eşik, dev setine bakılmadan
-train setinde seçildi. Ayrıntılar: `results/final.csv`, `results/final_grafik.png`.
+  /* açılır listeler (veritabanı ve soru) */
+  .secici { position: relative; }
+  .liste { position: absolute; z-index: 10; left: 0; right: 0; top: 100%; max-height: min(280px, 45vh); overflow-y: auto;
+           margin: 4px 0 0; padding: 4px; list-style: none; background: #fff; border: 1px solid var(--kenar);
+           border-radius: 10px; box-shadow: 0 8px 24px rgba(15,30,61,.14); }
+  .liste li { padding: 8px 10px; border-radius: 8px; cursor: pointer; }
+  .liste li:hover, .liste li.aktif { background: var(--bebek-koyu); }
+  .liste li.bos { color: var(--soluk); cursor: default; }
+  .liste li.bos:hover { background: none; }
 
-## Akış
+  .rozet { display: inline-block; padding: 5px 14px; border-radius: 999px; color: #fff; font-size: 14px; font-weight: 600; }
+  .qwen { background: var(--mavi); }
+  .gpt4om { background: var(--lacivert); }
+  .meta { color: var(--soluk); font-size: 14px; margin-left: 6px; }
+  h3 { font-size: 15px; margin: 18px 0 8px; color: var(--lacivert); }
+  pre { background: var(--bebek-koyu); padding: 12px; border-radius: 10px; white-space: pre-wrap; margin: 0; font-size: 14px; }
+  table { border-collapse: collapse; width: 100%; font-size: 14px; }
+  td { border: 1px solid var(--kenar); padding: 7px 10px; }
+  tr:nth-child(even) td { background: var(--bebek); }
+  details { margin-top: 12px; }
+  summary { cursor: pointer; color: var(--soluk); font-size: 14px; }
+  .soluk { color: var(--soluk); font-size: 14px; }
 
-```
-soru → Qwen 1.5B → SQL doğrulama ─┬─ geçersiz ──────────────────────→ GPT-4o-mini
-                                  │
-                                  └─ geçerli → router ─┬─ risk düşük → Qwen'in cevabı
-                                                       └─ risk yüksek → GPT-4o-mini
-```
+  /* router çubuğu */
+  .cubuk { position: relative; height: 12px; background: var(--bebek-koyu); border-radius: 999px; margin: 6px 0 8px; }
+  .dolu { height: 100%; border-radius: 999px; background: linear-gradient(90deg, var(--mavi-acik), var(--mavi)); }
+  .esik { position: absolute; top: -5px; width: 3px; height: 22px; background: var(--lacivert); border-radius: 2px; }
 
-- **Doğrulama:** boş SQL, sözdizimi (sqlglot), yalnızca SELECT, şema ve çalıştırma kontrolü.
-  Geçersiz SQL router'a sorulmadan büyük modele gider.
-- **Router:** TF-IDF (karakter 2–5 gram) + lojistik regresyon. Soruya ve Qwen'in SQL'ine
-  bakıp cevabın yanlış olma olasılığını tahmin eder. Olasılık eşiği (0.37) aşarsa soru
-  büyük modele gider.
+  /* istatistik kutuları: paneli eşit paylaşır, uzun cevapta da fazla büyümez */
+  .kutu { flex: 1; max-height: 210px; display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center;
+          background: #fff; border: 1px solid var(--kenar); border-radius: 14px; padding: clamp(8px, 1.4vh, 14px); box-shadow: var(--golge); }
+  .kutu b { display: block; font-size: 24px; color: var(--mavi); }
+  .kutu span { font-size: 13px; color: var(--soluk); margin-top: 4px; }
+  .kutu.vurgu { background: var(--mavi); border-color: var(--mavi); }
+  .kutu.vurgu b, .kutu.vurgu span { color: #fff; }
 
-## Kurulum
+  /* maliyet kutularının içindeki küçük $ | ₺ anahtarı */
+  .mini-para { display: inline-flex; margin-top: clamp(4px, .8vh, 8px); border: 1px solid var(--kenar); border-radius: 999px; overflow: hidden; }
+  .mini-para button { border: 0; background: #fff; color: var(--soluk); font-size: 12px; font-weight: 600; padding: 3px 11px; cursor: pointer; }
+  .mini-para button + button { border-left: 1px solid var(--kenar); }
+  .mini-para button.secili { background: var(--mavi); color: #fff; }
+  .mini-para button:disabled { opacity: .45; cursor: not-allowed; }
+  .kur { font-size: 12px; color: var(--soluk); text-align: center; }
 
-Gerekenler: [Docker Desktop](https://www.docker.com/products/docker-desktop/),
-[Ollama](https://ollama.com), OpenAI API anahtarı. Komutlar Windows PowerShell içindir.
+  /* robot: dönme noktaları */
+  .golge { fill: rgba(15,30,61,.13); transform-origin: 60px 152px; }
+  .govde { transform-origin: 60px 145px; }
+  .gozler { animation: kirp 3s infinite; transform-origin: 60px 54px; }
+  .anten { animation: yan 1.6s ease-in-out infinite; }
+  .kol-sol { transform-origin: 26px 96px; }
+  .kol-sag { transform-origin: 94px 96px; }
+  .bacak-sol { transform-origin: 47px 126px; }
+  .bacak-sag { transform-origin: 73px 126px; }
 
-### 1) Veriyi indir (Docker'dan önce)
+  /* boştayken 7 saniyelik döngü: el salla -> sağa sola -> iki kez bacak açarak zıpla -> mola */
+  .robot-alan:not(.calisiyor) .govde { animation: bostaGovde 7s ease-in-out infinite; }
+  .robot-alan:not(.calisiyor) .golge { animation: bostaGolge 7s ease-in-out infinite; }
+  .robot-alan:not(.calisiyor) .kol-sag { animation: bostaKol 7s ease-in-out infinite; }
+  .robot-alan:not(.calisiyor) .bacak-sol { animation: bostaBacakSol 7s ease-in-out infinite; }
+  .robot-alan:not(.calisiyor) .bacak-sag { animation: bostaBacakSag 7s ease-in-out infinite; }
 
-TURSpider'ı https://huggingface.co/datasets/AliBugra/TURSpider adresinden indirip
-şu yapıya yerleştir:
+  @keyframes bostaKol {
+    0% { transform: rotate(0deg); } 5% { transform: rotate(-150deg); } 10% { transform: rotate(-120deg); }
+    15% { transform: rotate(-155deg); } 20% { transform: rotate(-120deg); } 25%, 100% { transform: rotate(0deg); }
+  }
+  @keyframes bostaGovde {
+    0%, 25% { transform: translateY(0) rotate(0deg); }
+    31% { transform: translateY(0) rotate(-7deg); }
+    38% { transform: translateY(0) rotate(7deg); }
+    45%, 52% { transform: translateY(0) rotate(0deg); }
+    58% { transform: translateY(-16px) rotate(0deg); }
+    64% { transform: translateY(0) rotate(0deg); }
+    70% { transform: translateY(-16px) rotate(0deg); }
+    76%, 100% { transform: translateY(0) rotate(0deg); }
+  }
+  @keyframes bostaGolge {
+    0%, 52% { transform: scaleX(1); } 58% { transform: scaleX(.6); } 64% { transform: scaleX(1); }
+    70% { transform: scaleX(.6); } 76%, 100% { transform: scaleX(1); }
+  }
+  @keyframes bostaBacakSol {
+    0%, 52% { transform: rotate(0deg); } 58% { transform: rotate(20deg); } 64% { transform: rotate(0deg); }
+    70% { transform: rotate(20deg); } 76%, 100% { transform: rotate(0deg); }
+  }
+  @keyframes bostaBacakSag {
+    0%, 52% { transform: rotate(0deg); } 58% { transform: rotate(-20deg); } 64% { transform: rotate(0deg); }
+    70% { transform: rotate(-20deg); } 76%, 100% { transform: rotate(0deg); }
+  }
 
-```
-data/
-└── TURSpider/
-    ├── data/
-    │   ├── train.csv
-    │   └── dev.csv
-    └── database/
-        ├── araba_1/araba_1.sqlite
-        ├── dünya_1/dünya_1.sqlite
-        └── ...
-```
+  /* çalışırken: sürekli zıplar, kollarını ve bacaklarını açar */
+  .calisiyor .govde { animation: zipla .9s ease-in-out infinite; }
+  .calisiyor .golge { animation: golge .9s ease-in-out infinite; }
+  .calisiyor .kol-sol { animation: kolSol .9s ease-in-out infinite; }
+  .calisiyor .kol-sag { animation: kolSag .9s ease-in-out infinite; }
+  .calisiyor .bacak-sol { animation: bacakSol .9s ease-in-out infinite; }
+  .calisiyor .bacak-sag { animation: bacakSag .9s ease-in-out infinite; }
 
-Kontrol: `Test-Path data\TURSpider\database\araba_1\araba_1.sqlite` komutu `True` vermeli.
+  @keyframes zipla { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-14px); } }
+  @keyframes golge { 0%, 100% { transform: scaleX(1); } 50% { transform: scaleX(.65); } }
+  @keyframes kirp { 0%, 92%, 100% { transform: scaleY(1); } 96% { transform: scaleY(.1); } }
+  @keyframes yan { 0%, 100% { fill: #9cc7ff; } 50% { fill: #e3f0ff; } }
+  @keyframes kolSol { 0%, 100% { transform: rotate(0deg); } 50% { transform: rotate(75deg); } }
+  @keyframes kolSag { 0%, 100% { transform: rotate(0deg); } 50% { transform: rotate(-75deg); } }
+  @keyframes bacakSol { 0%, 100% { transform: rotate(0deg); } 50% { transform: rotate(18deg); } }
+  @keyframes bacakSag { 0%, 100% { transform: rotate(0deg); } 50% { transform: rotate(-18deg); } }
+</style>
+</head>
+<body class="bas">
+<header>
+  <h1>Maliyet Duyarlı Türkçe Text-to-SQL</h1>
+  <p>Türkçe sorudan SQL'e: kolay sorular ücretsiz yerel modelde, zor sorular GPT-4o-mini'de</p>
+  <div class="akis">
+    <span>Soru</span>→<span>Qwen 1.5B (yerel)</span>→<span>SQL doğrulama</span>→
+    <span>SQL geçerliyse: Router (risk düşükse Qwen, yüksekse GPT-4o-mini)</span>
+    <i>/</i>
+    <span>SQL geçersizse: doğrudan GPT-4o-mini</span>
+  </div>
+</header>
 
-> Veri, servisi başlatmadan önce yerinde olmalı. Klasör yoksa Docker onu boş olarak
-> oluşturur ve sonradan kopyalanan dosyalar iç içe klasörlere gidebilir.
+<div class="duzen">
+  <aside class="yan">
+    <h2>Trafik</h2>
+    <div class="kutular" id="solIstatistik"></div>
+  </aside>
 
-### 2) Küçük modeli indir
+  <main>
+    <div class="kart">
+      <label for="db">Veritabanı</label>
+      <div class="secici">
+        <input id="db" placeholder="Veritabanı seçin ya da yazın" autocomplete="off">
+        <ul id="dbListe" class="liste" hidden></ul>
+      </div>
 
-Ollama açıkken:
+      <label for="soru">Soru</label>
+      <div class="secici">
+        <input id="soru" placeholder="Yazmaya başlayın, öneriler çıkacak" autocomplete="off">
+        <ul id="soruListe" class="liste" hidden></ul>
+      </div>
+      <div class="ipucu">Önerilerden seçebilir ya da kendi sorunuzu yazabilirsiniz</div>
 
-```powershell
-ollama pull qwen2.5-coder:1.5b
-```
+      <button class="sor-dugmesi" id="sor">Sor</button>
+    </div>
 
-### 3) Ayar dosyasını oluştur
+    <div class="kart alan">
+      <div class="robot-alan" id="robotAlan">
+        <svg viewBox="0 0 120 160" aria-hidden="true">
+          <ellipse class="golge" cx="60" cy="152" rx="30" ry="5"/>
+          <g class="govde">
+            <!-- bacaklar ve ayaklar -->
+            <g class="bacak-sol">
+              <rect x="41" y="122" width="12" height="18" rx="5" fill="#1f5fbf"/>
+              <ellipse cx="46" cy="142" rx="9" ry="4.5" fill="#0f1e3d"/>
+            </g>
+            <g class="bacak-sag">
+              <rect x="67" y="122" width="12" height="18" rx="5" fill="#1f5fbf"/>
+              <ellipse cx="74" cy="142" rx="9" ry="4.5" fill="#0f1e3d"/>
+            </g>
+            <!-- kollar ve eller -->
+            <g class="kol-sol">
+              <rect x="20" y="93" width="12" height="22" rx="6" fill="#1f5fbf"/>
+              <circle cx="26" cy="118" r="6" fill="#0f1e3d"/>
+            </g>
+            <g class="kol-sag">
+              <rect x="88" y="93" width="12" height="22" rx="6" fill="#1f5fbf"/>
+              <circle cx="94" cy="118" r="6" fill="#0f1e3d"/>
+            </g>
+            <!-- gövde, göğüste kalp -->
+            <rect x="33" y="89" width="54" height="37" rx="15" fill="#3b8cff"/>
+            <path d="M60 114 l-7 -7 a4.5 4.5 0 0 1 7 -5.5 a4.5 4.5 0 0 1 7 5.5 z" fill="#f2f8ff"/>
+            <!-- anten, ucunda kalp -->
+            <line x1="60" y1="24" x2="60" y2="11" stroke="#0f1e3d" stroke-width="2.5" stroke-linecap="round"/>
+            <path class="anten" d="M60 11 l-6 -6 a4 4 0 0 1 6 -4.5 a4 4 0 0 1 6 4.5 z"/>
+            <!-- küçük kulaklıklar -->
+            <circle cx="20" cy="56" r="8" fill="#3b8cff"/>
+            <circle cx="20" cy="56" r="3.5" fill="#f2f8ff"/>
+            <circle cx="100" cy="56" r="8" fill="#3b8cff"/>
+            <circle cx="100" cy="56" r="3.5" fill="#f2f8ff"/>
+            <!-- yuvarlak kask ve ekran yüz -->
+            <rect x="22" y="24" width="76" height="62" rx="26" fill="#9cc7ff"/>
+            <rect x="31" y="35" width="58" height="38" rx="15" fill="#0f1e3d"/>
+            <ellipse cx="77" cy="40" rx="5" ry="2" fill="#fff" opacity=".3"/>
+            <g class="gozler">
+              <circle cx="47" cy="54" r="6.5" fill="#cfe6ff"/>
+              <circle cx="73" cy="54" r="6.5" fill="#cfe6ff"/>
+            </g>
+            <ellipse cx="39" cy="64" rx="4" ry="2" fill="#9cc7ff" opacity=".6"/>
+            <ellipse cx="81" cy="64" rx="4" ry="2" fill="#9cc7ff" opacity=".6"/>
+            <path d="M55 63 q5 4 10 0" fill="none" stroke="#cfe6ff" stroke-width="2.5" stroke-linecap="round"/>
+          </g>
+        </svg>
+        <p id="robotYazi">Bir veritabanı seçip sorunuzu sorun, cevap burada görünecek.</p>
+      </div>
+      <div id="sonuc" hidden></div>
+    </div>
+  </main>
 
-```powershell
-Copy-Item .env.example .env
-notepad .env
-```
+  <aside class="yan">
+    <h2>Maliyet</h2>
+    <div class="kutular" id="sagIstatistik"></div>
+    <div class="kur" id="kurYazi"></div>
+  </aside>
+</div>
 
-Açılan dosyada şu alanları doldur ve kaydet:
+<script>
+let DOLAR_KURU = null;  // tcmb'den /kur ile çekilir
 
-| Alan | Açıklama |
-|---|---|
-| `OPENAI_API_KEY` | OpenAI API anahtarı |
-| `POSTGRES_USER` | veritabanı kullanıcı adı (örn. `textsql`) |
-| `POSTGRES_PASSWORD` | yalnızca harf ve rakam (`@`, `:`, Türkçe karakter bağlantı adresini bozar) |
-| `POSTGRES_DB` | veritabanı adı (örn. `textsql`) |
+const db = document.getElementById("db");
+const dbListe = document.getElementById("dbListe");
+const soru = document.getElementById("soru");
+const soruListe = document.getElementById("soruListe");
+const sonuc = document.getElementById("sonuc");
+const dugme = document.getElementById("sor");
+const robotAlan = document.getElementById("robotAlan");
+const robotYazi = document.getElementById("robotYazi");
+let dbListesi = [];
+let soruOnerileri = [];
+let secilenDb = "";
+let sonCevap = null;
+const birimler = { harcanan: "usd", gpt: "usd" };  // her maliyet kutusunun kendi para birimi
 
-`.env` git'e yüklenmez, anahtarı kimseyle paylaşma.
+// veritabanından ya da kullanıcıdan gelen metni sayfaya güvenle yazmak için
+const kacis = t => String(t).replace(/[&<>"]/g, c => ({"&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;"}[c]));
 
-### 4) Servisi başlat
-
-```powershell
-docker compose up -d --build
-docker compose logs api --tail 5
-```
-
-`Application startup complete` görününce tarayıcıda **http://127.0.0.1:8000** adresini aç.
-Portlar yalnızca bu bilgisayara açıktır (`127.0.0.1`), aynı ağdaki başkaları erişemez.
-
-> Ollama modeli 5 dakika kullanılmayınca bellekten çıkarır. Ara sonrası ilk soru birkaç
-> saniye daha uzun sürer, demodan önce bir ısınma sorusu sormak iyi olur.
-
-Durdurmak için: `docker compose down` (sorgu kayıtları korunur).
-
-## Servis
-
-| Endpoint | Açıklama |
-|---|---|
-| `GET /` | arayüz |
-| `POST /query` | soruyu SQL'e çevirir, çalıştırır, sonucu döner |
-| `GET /stats` | toplam sorgu, büyük modele giden oran, maliyet, tahmini tasarruf |
-| `GET /dbs` | veritabanı listesi |
-| `GET /ornekler?db_id=...` | o veritabanı için örnek sorular (dev seti) |
-| `GET /kur` | TCMB günlük dolar kuru (bir saatlik önbellek) |
-| `GET /docs` | Swagger belgeleri |
-
-Her sorgu PostgreSQL'deki `query_log` tablosuna kaydedilir (`db/init.sql`).
-
-Örnek istek, `POST /query`:
-
-```json
-{"soru": "Kaç tane eyalet var?", "db_id": "seçmen_1"}
-```
-
-Yanıt:
-
-```json
-{
-  "secim": "kucuk",
-  "neden": "küçük modelin cevabı yeterli bulundu",
-  "model": "qwen",
-  "kucuk_sql": "SELECT count(DISTINCT eyalet) FROM ALAN_KODU_EYALET",
-  "sql": "SELECT count(DISTINCT eyalet) FROM ALAN_KODU_EYALET",
-  "onarildi": false,
-  "router_olasilik": 0.149,
-  "esik": 0.37,
-  "gecerli": true,
-  "ok": true,
-  "rows": [[51]],
-  "hata": null,
-  "model_sure_sn": 1.115,
-  "toplam_sure_sn": 1.195,
-  "maliyet_usd": 0
+// ---- para birimi ----
+function para(usd, basamak, birim) {
+  return birim === "try"
+    ? `${(usd * DOLAR_KURU).toFixed(basamak)} ₺`
+    : `${usd.toFixed(basamak)} $`;
 }
-```
 
-## Deneyleri yeniden çalıştırma
+function paraBiriminiSec(kutuAdi, birim) {
+  birimler[kutuAdi] = birim === "try" && DOLAR_KURU ? "try" : "usd";
+  try { localStorage.setItem("birimler", JSON.stringify(birimler)); } catch (e) {}  // seçimler hatırlansın
+  istatistikYukle();
+  if (kutuAdi === "harcanan" && sonCevap) cevabiGoster(sonCevap);  // cevap kartı harcanan kutusunu izler
+}
 
-```powershell
-python -m venv .venv
-.venv\Scripts\activate
-pip install -r requirements.txt
+// kutular her seferinde yeniden çizildiği için tıklamayı üstteki kapta yakalıyoruz
+document.getElementById("sagIstatistik").addEventListener("click", e => {
+  const b = e.target.closest("button[data-para]");
+  if (b && !b.disabled) paraBiriminiSec(b.dataset.kutu, b.dataset.para);
+});
 
-# bir modeli dev setinde çalıştır ve değerlendir
-python calistir.py --model qwen --csv data/TURSpider/data/dev.csv --db-kok data/TURSpider/database
-python eval/evaluate.py --log results/qwen_dev_tam.jsonl --db-kok data/TURSpider/database --detay results/qwen_dev_detay.csv
+function miniPara(kutuAdi) {
+  const sec = birim => (birimler[kutuAdi] === birim ? "secili" : "");
+  return `<div class="mini-para">
+    <button data-kutu="${kutuAdi}" data-para="usd" class="${sec("usd")}">$</button>
+    <button data-kutu="${kutuAdi}" data-para="try" class="${sec("try")}" ${DOLAR_KURU ? "" : "disabled"}>₺</button>
+  </div>`;
+}
 
-# hata analizi, doğrulama ve türkçe ad onarımı
-python eval/hata_analizi.py
-python eval/dogrulama_analizi.py
-python eval/onarim_kosu.py
+// ---- tıklayınca kutudaki yazının tamamı seçilsin, yazmaya başlayınca eskisi silinsin ----
+// tarayıcı fare bırakılınca seçimi kaldırdığı için seçimi tıklama bittikten sonra yapıyoruz
+function tiklayincaSec(kutu) {
+  kutu.addEventListener("focus", () => setTimeout(() => kutu.select(), 0));
+  kutu.addEventListener("mouseup", e => e.preventDefault());
+}
 
-# router verisi, eğitimi ve karşılaştırma
-python router/veri.py
-python router/tfidf.py
-python router/karsilastir.py
+// ---- iki kutunun ortak açılır listesi ----
+function acilirListe({ kutu, liste, ogeler, eslesir, sec, bosYazi }) {
+  let aktif = -1;
 
-# final tablo ve grafik
-python eval/final.py
-python eval/final_grafik.py
+  function goster(filtre) {
+    const f = filtre.toLocaleLowerCase("tr");
+    const eslesen = ogeler().filter(o => eslesir(o.toLocaleLowerCase("tr"), f));
+    aktif = -1;
+    liste.innerHTML = eslesen.length
+      ? eslesen.map(o => `<li data-deger="${kacis(o)}">${kacis(o)}</li>`).join("")
+      : `<li class="bos">${bosYazi}</li>`;
+    liste.hidden = false;
+  }
 
-# testler
-pytest tests/test_dogrulama.py
-python tests/uctan_uca.py   # servis açıkken
-```
+  function vurgula(yeni) {  // ok tuşlarıyla gezinme
+    const ogeLi = liste.querySelectorAll("li[data-deger]");
+    if (!ogeLi.length) return;
+    aktif = (yeni + ogeLi.length) % ogeLi.length;
+    ogeLi.forEach((li, i) => li.classList.toggle("aktif", i === aktif));
+    ogeLi[aktif].scrollIntoView({ block: "nearest" });
+  }
 
-**Türkçe ad onarımı:** Qwen tablo ve sütun adlarındaki Türkçe karakterleri bozuyor
-(`ülkedili` → `ulkedili`). `eval/ad_onarim.py` hatalı adı veritabanındaki en yakın adla
-eşleştirir. Dev setinde geçersiz 446 SQL'in 211'ini çalışır hale getirdi, ama onarılan
-SQL'lerin çoğu yine yanlış sonuç verdiği için final tasarımda kapalıdır
-(`service/main.py` içinde `ONARIM = False`).
+  tiklayincaSec(kutu);
+  kutu.addEventListener("focus", () => goster(""));  // tıklayınca hepsi görünsün
+  kutu.addEventListener("click", () => { if (liste.hidden) { goster(""); kutu.select(); } });  // odaktayken tekrar tıklanınca da açılsın
+  kutu.addEventListener("input", () => goster(kutu.value));
+  kutu.addEventListener("keydown", e => {
+    if (e.key === "ArrowDown") { e.preventDefault(); if (liste.hidden) goster(""); vurgula(aktif + 1); }
+    else if (e.key === "ArrowUp") { e.preventDefault(); vurgula(aktif - 1); }
+    else if (e.key === "Escape") liste.hidden = true;
+  });
+  liste.addEventListener("mousedown", e => {  // mousedown: kutu odağı kaybetmeden önce çalışsın
+    const li = e.target.closest("li[data-deger]");
+    if (li) { e.preventDefault(); liste.hidden = true; sec(li.dataset.deger); }
+  });
+  kutu.addEventListener("blur", () => { liste.hidden = true; });
 
-## Sınırlılıklar
+  return {
+    secili: () => {  // ok tuşlarıyla seçilmiş öğe, yoksa null
+      const li = liste.querySelectorAll("li[data-deger]")[aktif];
+      return !liste.hidden && li ? li.dataset.deger : null;
+    },
+    ilk: () => {
+      const li = liste.querySelector("li[data-deger]");
+      return !liste.hidden && li ? li.dataset.deger : null;
+    },
+    kapat: () => { liste.hidden = true; },
+  };
+}
 
-- Sistem cevaplanamayan soruları tanımıyor; anlamsız bir soruya da geçerli ama ilgisiz
-  bir SQL üretebiliyor.
-- Router'ın AUC değeri yaklaşık 0.68; Qwen'in doğru cevaplarının bir kısmı da gereksiz
-  yere büyük modele gidiyor (oracle ile aradaki fark).
-- TURSpider soruları çeviri kaynaklı yazım ve anlatım hataları içeriyor.
+// ---- veritabanı kutusu: yazılan harflerle başlayanlar ----
+function dbSec(ad) {
+  db.value = ad;
+  if (ad !== secilenDb) {
+    secilenDb = ad;
+    onerileriYukle();
+  }
+}
 
-## Klasörler
+const dbSecici = acilirListe({
+  kutu: db, liste: dbListe, ogeler: () => dbListesi,
+  eslesir: (o, f) => o.startsWith(f), sec: dbSec, bosYazi: "Eşleşen veritabanı yok",
+});
+db.addEventListener("keydown", e => {
+  if (e.key === "Enter") {
+    const ad = dbSecici.secili() || dbSecici.ilk();
+    if (ad) { dbSecici.kapat(); dbSec(ad); }
+  }
+});
+db.addEventListener("blur", () => { db.value = secilenDb; });  // yarım yazı kalmasın
 
-| Klasör | İçerik |
-|---|---|
-| `eval/` | SQL çalıştırma, değerlendirme, doğrulama, ad onarımı, final tablo ve grafik |
-| `router/` | kural, TF-IDF + LR ve BERTurk router'ları, kayıtlı modeller, router verisi |
-| `service/` | FastAPI servisi, arayüz (`arayuz.html`), PostgreSQL kaydı |
-| `db/` | `query_log` tablosunun tanımı |
-| `notebooks/` | veri keşfi ve BERTurk eğitimi (Colab) |
-| `results/` | model logları, sonuç tabloları, grafikler |
-| `tests/` | doğrulayıcı birim testleri ve uçtan uca servis testi |
-| `docs/` | README görselleri |
+async function dbleriYukle() {
+  const liste = await (await fetch("/dbs")).json();
+  dbListesi = liste.sort((a, b) => a.localeCompare(b, "tr"));  // türkçe alfabe sırası
+  dbSec(dbListesi[0]);
+}
 
-## Veri lisansı
+// ---- soru kutusu: yazılan kelimeyi içerenler ----
+const soruSecici = acilirListe({
+  kutu: soru, liste: soruListe, ogeler: () => soruOnerileri,
+  eslesir: (o, f) => o.includes(f), sec: s => { soru.value = s; },
+  bosYazi: "Eşleşen öneri yok, kendi sorunuzu yazabilirsiniz",
+});
+soru.addEventListener("keydown", e => {
+  if (e.key === "Enter") {
+    const s = soruSecici.secili();
+    soruSecici.kapat();
+    if (s) soru.value = s;  // ok tuşuyla öneri seçildiyse onu al
+    else sor();  // seçili öneri yoksa soruyu gönder
+  }
+});
 
-TURSpider ve TUR2SQL ([github.com/alibugra/TUR2SQL](https://github.com/alibugra/TUR2SQL))
-CC BY 4.0 lisanslıdır.
+async function onerileriYukle() {
+  const gelen = await (await fetch(`/ornekler?db_id=${encodeURIComponent(secilenDb)}`)).json();
+  soruOnerileri = [...new Set(gelen)];  // veri setinde aynı yazılmış sorular var, birer kez kalsın
+  soru.value = "";  // veritabanı değişince eski soru silinsin
+}
+
+// ---- cevap alanının durumu: bos, bekliyor, sonuc ----
+function durum(ad) {
+  robotAlan.hidden = ad === "sonuc";
+  sonuc.hidden = ad !== "sonuc";
+  robotAlan.classList.toggle("calisiyor", ad === "bekliyor");
+  robotYazi.textContent = ad === "bekliyor"
+    ? "Cevap hazırlanıyor..."
+    : "Bir veritabanı seçip sorunuzu sorun, cevap burada görünecek.";
+  if (ad === "sonuc") document.body.classList.remove("bas");  // ilk cevaptan sonra sayfa kayabilir
+}
+
+// ---- cevap ----
+function tablo(rows) {
+  if (!rows || rows.length === 0) return "<p class='soluk'>Sonuç boş.</p>";
+  const satirlar = rows.slice(0, 50)
+    .map(r => "<tr>" + r.map(h => `<td>${kacis(h)}</td>`).join("") + "</tr>").join("");
+  const not = rows.length > 50 ? `<p class='soluk'>İlk 50 satır gösteriliyor (toplam ${rows.length}).</p>` : "";
+  return `<table>${satirlar}</table>${not}`;
+}
+
+function routerCubugu(c) {
+  if (c.router_olasilik === null) {
+    return `<p class="soluk">Router'a sorulmadı: ${kacis(c.neden)}, soru doğrudan büyük modele gönderildi.</p>`;
+  }
+  const p = Math.round(c.router_olasilik * 100);
+  const e = Math.round(c.esik * 100);
+  const karar = c.secim === "kucuk" ? "küçük modelin cevabı kullanıldı" : "büyük modele gönderildi";
+  return `
+    <div class="cubuk"><div class="dolu" style="width:${p}%"></div><div class="esik" style="left:${e}%"></div></div>
+    <p class="soluk">Küçük modelin yanlış olma olasılığı %${p} · eşik %${e} → ${karar}</p>`;
+}
+
+function cevabiGoster(c) {
+  const model = c.model === "qwen" ? "Küçük model (Qwen, ücretsiz)" : "Büyük model (GPT-4o-mini)";
+  const kucukSql = c.model !== "qwen" && c.kucuk_sql
+    ? `<details><summary>Küçük modelin SQL'i</summary><pre>${kacis(c.kucuk_sql)}</pre></details>` : "";
+  const b = birimler.harcanan;  // cevap kartı harcanan kutusunun birimini izler
+  sonuc.innerHTML = `
+    <span class="rozet ${c.model}">${model}</span>
+    <span class="meta">${c.toplam_sure_sn} sn · ${para(c.maliyet_usd, b === "try" ? 5 : 6, b)}</span>
+    <h3>Router kararı</h3>${routerCubugu(c)}
+    <h3>Sonuç</h3>${c.ok ? tablo(c.rows) : `<p>${kacis(c.hata)}</p>`}
+    <h3>SQL</h3><pre>${kacis(c.sql)}</pre>
+    ${kucukSql}`;
+}
+
+async function sor() {
+  if (!soru.value.trim() || !secilenDb) return;
+  dugme.disabled = true;
+  durum("bekliyor");
+  try {
+    const yanit = await fetch("/query", {
+      method: "POST",
+      headers: {"Content-Type": "application/json"},
+      body: JSON.stringify({soru: soru.value, db_id: secilenDb}),
+    });
+    const c = await yanit.json();
+    if (!yanit.ok) {
+      throw new Error(Array.isArray(c.detail) ? "Soru 1 ile 500 karakter arasında olmalı." : c.detail);
+    }
+    sonCevap = c;
+    cevabiGoster(c);
+    istatistikYukle();
+  } catch (e) {
+    sonCevap = null;
+    sonuc.innerHTML = `<p>Hata: ${kacis(e.message)}</p>`;
+  } finally {
+    durum("sonuc");
+    dugme.disabled = false;
+  }
+}
+
+// ---- istatistikler: solda trafik, sağda maliyet ----
+const kutu = (deger, ad, sinif = "", ek = "") =>
+  `<div class="kutu ${sinif}"><b>${kacis(deger)}</b><span>${ad}</span>${ek}</div>`;
+
+async function istatistikYukle() {
+  const s = await (await fetch("/stats")).json();
+  const basamak = ad => (birimler[ad] === "try" ? 4 : 5);  // tl'de bir basamak az yeter
+  document.getElementById("solIstatistik").innerHTML =
+    kutu(s.toplam_sorgu, "sorgu") +
+    kutu(`%${s.buyuk_orani}`, "büyük modele giden") +
+    kutu(`${(s.ort_sure_ms / 1000).toFixed(1)} sn`, "ortalama süre");
+  document.getElementById("sagIstatistik").innerHTML =
+    kutu(para(Number(s.toplam_maliyet_usd), basamak("harcanan"), birimler.harcanan), "harcanan", "", miniPara("harcanan")) +
+    kutu(para(Number(s.tahmini_gpt_maliyet_usd), basamak("gpt"), birimler.gpt), "hepsi GPT'ye gitseydi (tahmini)", "", miniPara("gpt")) +
+    kutu(`%${s.tasarruf_yuzde}`, "tasarruf (tahmini)", "vurgu");
+}
+
+// ---- güncel kuru servisten al ----
+async function kurYukle() {
+  const kurYazi = document.getElementById("kurYazi");
+  try {
+    const k = await (await fetch("/kur")).json();
+    DOLAR_KURU = k.usd_try;
+    kurYazi.textContent = DOLAR_KURU
+      ? `kur: 1 $ = ${DOLAR_KURU.toFixed(2)} ₺ (${k.kaynak}, ${k.tarih})`
+      : "kur alınamadı, TL kapalı";
+  } catch (e) {
+    kurYazi.textContent = "kur alınamadı, TL kapalı";
+  }
+}
+
+dugme.addEventListener("click", sor);
+durum("bos");
+let kayitli = {};
+try { kayitli = JSON.parse(localStorage.getItem("birimler")) || {}; } catch (e) {}
+kurYukle().then(() => {  // önce kur gelsin, sonra istatistikler
+  for (const ad of ["harcanan", "gpt"]) birimler[ad] = kayitli[ad] === "try" && DOLAR_KURU ? "try" : "usd";
+  istatistikYukle();
+});
+dbleriYukle();
+</script>
+</body>
+</html>
