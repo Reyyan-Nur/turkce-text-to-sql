@@ -12,6 +12,7 @@ EGRILER = [
     ("tf-idf_router_onarimsiz", "TF-IDF router, onarımsız (önerilen)", "#4a0d2c", "-"),
 ]
 NOKTALAR = ["Sadece GPT-4o-mini", "Fallback", "Fallback + ad onarımı", "Oracle"]
+KAYMA = {"Fallback": dict(xytext=(-8, 6), ha="right")}  # bu etiket eğrilerin üstüne biniyordu, sol üste
 KOYU = "#5a1e3a"  # sabit sistemlerin noktaları ve yazıları
 
 fig, ax = plt.subplots(figsize=(8, 5))
@@ -22,9 +23,10 @@ for dosya, ad, renk, cizgi in EGRILER:
 for ad in NOKTALAR:
     x, y = final.loc[ad, "maliyet_1000"], final.loc[ad, "ex"]
     ax.scatter(x, y, color=KOYU, s=50, zorder=3)
-    ax.annotate(ad, (x, y), textcoords="offset points", xytext=(6, -12), fontsize=9, color=KOYU,
-                bbox=dict(facecolor="white", edgecolor="none", alpha=0.8, pad=1))  # eğri üstünde okunsun
-# train'de seçilen iki çalışma noktası
+    yer = KAYMA.get(ad, dict(xytext=(6, -12), ha="left"))  # varsayılan: noktanın sağ altı
+    ax.annotate(ad, (x, y), textcoords="offset points", fontsize=9, color=KOYU,
+                bbox=dict(facecolor="white", edgecolor="none", alpha=0.8, pad=1), **yer)  # eğri üstünde okunsun
+    # train'de seçilen iki çalışma noktası
 for ad, isaret, boyut, etiket in [
     ("TF-IDF router, onarımsız", "*", 260, "B: önerilen"),
     ("TF-IDF router (yarı bütçe)", "D", 90, "A: yarı bütçe, onarımlı"),
