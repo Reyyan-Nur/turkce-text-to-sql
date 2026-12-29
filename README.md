@@ -18,13 +18,13 @@ TURSpider dev seti (1034 soru, eğitimde görülmeyen 20 veritabanı), execution
 |---|---|---|---|
 | Sadece Qwen | %31.7 | 0 $ | 0.62 sn |
 | Sadece GPT-4o-mini | %60.3 | 0.099 $ | 1.63 sn |
-| Fallback (geçersizse GPT) | %53.8 | 0.047 $ | |
-| Rastgele yönlendirme (aynı maliyet) | %58.2 | 0.092 $ | |
+| Fallback (geçersizse GPT) | %53.8 | 0.047 $ | 1.35 sn |
+| Rastgele yönlendirme (aynı sayıda soru, 5000 tekrarın ortalaması) | %59.1 | 0.089 $ | |
 | **Router (önerilen, eşik 0.37)** | **%60.1** | **0.091 $** | 2.11 sn |
-| Oracle (üst sınır) | %64.6 | 0.067 $ | |
+| Oracle (bu tasarımın üst sınırı) | %63.7 | 0.072 $ | |
 
 Router, GPT-4o-mini ile aynı doğruluğu yaklaşık %8 daha düşük maliyetle sağlıyor ve
-aynı maliyette rastgele yönlendirmeden 1.9 puan daha doğru. Eşik, dev setine bakılmadan
+aynı sayıda soruyu rastgele göndermekten 1.0 puan daha doğru (`eval/router_analiz.py`). Eşik, dev setine bakılmadan
 train setinde seçildi. Ayrıntılar: `results/final.csv`, `results/final_grafik.png`.
 
 ## Akış
@@ -44,7 +44,7 @@ soru → Qwen 1.5B → SQL doğrulama ─┬─ geçersiz ───────�
 
 ## Kurulum
 
-Gerekenler: [Docker Desktop](https://www.docker.com/products/docker-desktop/),
+Gerekenler: Python, [Docker Desktop](https://www.docker.com/products/docker-desktop/),
 [Ollama](https://ollama.com), OpenAI API anahtarı. Komutlar Windows PowerShell içindir.
 
 ### 1) Veriyi indir (Docker'dan önce)
@@ -55,7 +55,14 @@ Proje klasöründe:
 git clone --depth 1 https://github.com/alibugra/TURSpider.git data/TURSpider
 ```
 
-İndirme sonunda yapı şöyle olmalı:
+Veritabanları iki zip dosyası halinde gelir, bir kez açılmaları gerekir. PowerShell'in
+`Expand-Archive` komutu Türkçe klasör adlarını bozabildiği için Python kullanılır:
+
+```powershell
+python -c "import zipfile, glob; [zipfile.ZipFile(z).extractall('data/TURSpider/database') for z in glob.glob('data/TURSpider/database/*.zip')]"
+```
+
+Sonunda yapı şöyle olmalı:
 
 ```
 data/
@@ -165,6 +172,9 @@ python -m venv .venv
 .venv\Scripts\activate
 pip install -r requirements.txt
 
+# ortak.py açılırken okunur, bu pencerede bir kez tanımlanır
+$env:OPENAI_API_KEY = "anahtarın"
+
 # bir modeli dev setinde çalıştır ve değerlendir
 python calistir.py --model qwen --csv data/TURSpider/data/dev.csv --db-kok data/TURSpider/database
 python eval/evaluate.py --log results/qwen_dev_tam.jsonl --db-kok data/TURSpider/database --detay results/qwen_dev_detay.csv
@@ -180,7 +190,10 @@ python router/tfidf.py
 python router/karsilastir.py
 
 # final tablo ve grafik
+python eval/onarim_kosu.py results/qwen_train_tam.jsonl
+python eval/sistem.py
 python eval/final.py
+python eval/router_analiz.py
 python eval/final_grafik.py
 
 # testler
@@ -196,8 +209,8 @@ SQL'lerin çoğu yine yanlış sonuç verdiği için final tasarımda kapalıdı
 
 ## Sınırlılıklar
 
-- Sistem cevaplanamayan soruları tanımıyor; anlamsız bir soruya da geçerli ama ilgisiz
-  bir SQL üretebiliyor.
+- Cevaplanamayan sorular için ayrı bir yanıt türü yok; anlamsız bir soruda da geçerli ama
+  ilgisiz bir SQL sonucu gösterilebiliyor.
 - Router'ın AUC değeri yaklaşık 0.68; Qwen'in doğru cevaplarının bir kısmı da gereksiz
   yere büyük modele gidiyor (oracle ile aradaki fark).
 - TURSpider soruları çeviri kaynaklı yazım ve anlatım hataları içeriyor.
