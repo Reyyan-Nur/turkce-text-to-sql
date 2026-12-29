@@ -179,6 +179,10 @@ $env:OPENAI_API_KEY = "anahtarın"
 python calistir.py --model qwen --csv data/TURSpider/data/dev.csv --db-kok data/TURSpider/database
 python eval/evaluate.py --log results/qwen_dev_tam.jsonl --db-kok data/TURSpider/database --detay results/qwen_dev_detay.csv
 
+# temel sonuç tablosu ve oracle (ideal yönlendirici) analizi
+python eval/baseline_tablo.py
+python eval/oracle.py --kucuk results/qwen_dev_detay.csv --buyuk results/gpt4om_dev_detay.csv
+
 # hata analizi, doğrulama ve türkçe ad onarımı
 python eval/hata_analizi.py
 python eval/dogrulama_analizi.py
@@ -195,6 +199,16 @@ python eval/sistem.py
 python eval/final.py
 python eval/router_analiz.py
 python eval/final_grafik.py
+
+# ek deney: türkçe karakter içermeyen sorular
+python eval/ascii_veri.py
+python calistir.py --model qwen --csv data/TURSpider/data/dev_ascii.csv --db-kok data/TURSpider/database --cikti results/qwen_dev_ascii_tam.jsonl
+python eval/evaluate.py --log results/qwen_dev_ascii_tam.jsonl --db-kok data/TURSpider/database --detay results/qwen_dev_ascii_detay.csv
+python eval/ascii_analiz.py
+python eval/ascii_hata.py
+
+# arayüzün öneri listesi (her sql için en kısa soru)
+python eval/ornek_sec.py
 
 # testler
 pytest tests/test_dogrulama.py
