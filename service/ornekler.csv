@@ -1,0 +1,572 @@
+db_id,soru
+konser_şarkıcı,Kaç tane şarkıcımız var?
+konser_şarkıcı,"Yaşlıdan gence doğru sıralanmış bir şekilde tüm şarkıcıların isim, ülke ve yaşlarını göster."
+konser_şarkıcı,"Azalan yaş sırasıyla bütün şarkıcıların ismi, ülkesi ve yaşları nelerdir?"
+konser_şarkıcı,"Fransız şarkıcıların ortalama, minimım ve maksimum yaşları nelerdir?"
+konser_şarkıcı,En genç şarkıcının şarkısının ismi ve çıkış tarihini göster.
+konser_şarkıcı,En genç şarkıcının bütün şarkılarının isimleri ve çıkış yılları nelerdir?
+konser_şarkıcı,Yaşı 20'den fazla olan şarkıcıların olduğu ülkeler hangileridir?
+konser_şarkıcı,Bütün ülkeleri ve her ülkedeki şarkıcı sayısını göster.
+konser_şarkıcı,Her ülkeden kaç şarkıcı var?
+konser_şarkıcı,Şarkıcısının yaşı ortalamanın üstünde olan bütün şarkıları listele.
+konser_şarkıcı,Kapasitesi 5000 ve 10000 arasında olan bütün stadyumların ismi ve konumu nedir?
+konser_şarkıcı,Bütün stadyumların maksimum kapasitesi ve ortalaması nelerdir?
+konser_şarkıcı,Stadyumların ortalama ve maksimum kapasiteleri nelerdir?
+konser_şarkıcı,En yüksek ortalama katılıma sahip stadyumun ismi ve kapasitesi nedir?
+konser_şarkıcı,En yüksek ortalama katılıma sahip stadyumun ismi ve kapasitesi nedir?
+konser_şarkıcı,2014 veya 2015 yılında kaç konser vardır?
+konser_şarkıcı,Stadyumlarda kaçar konser yapılıyor?
+konser_şarkıcı,2014 yılı ve sonrasında en çok konser gerçekleşen stadyumun ismini ve kapasitesini göster.
+konser_şarkıcı,2013 sonrası en fazla konser yapılmış stadyumun ismi ve kapasitesi nedir?
+konser_şarkıcı,En çok konser yapılan yıl hangisidir?
+konser_şarkıcı,Konser yapılmamış bütün stadyumları göster.
+konser_şarkıcı,40 yaş üstü ve 30 yaş altı şarkıcıların olduğu ülkeleri göster.
+konser_şarkıcı,2014'te konser yapılmamış olan stadyumların isimleri nelerdir?
+konser_şarkıcı,Bütün konserlerin ismini ve temalarını ve her konserdeki şarkıcı sayısını göster.
+konser_şarkıcı,"Her konserin ismi, teması ve şarkıcı sayısı nelerdir?"
+konser_şarkıcı,Her kişi için şarkıcı ismi ve konser sayısı nelerdir?
+konser_şarkıcı,2014'te konser veren şarkıcıların isimleri nelerdir?
+konser_şarkıcı,İsminde '%Hey%' geçen şarkıya sahip şarkıcının ismi ve ülkesi nedir?
+konser_şarkıcı,Şarkılarının başlıklarında 'Hey' kelimesi olan bütün şarkıcıların isimleri ve ülkeleri nelerdir?
+konser_şarkıcı,2014 ve 2015 yıllarında konser gerçekleşen stadyumların isimlerini ve konumlarını bulun.
+konser_şarkıcı,En yüksek kapasiteli stadyumda gerçekleşen konser sayısı nedir?
+evcil_hayvanlar_1,Kaç tane evcil hayvanın ağırlığı 10'dan yüksektir?
+evcil_hayvanlar_1,En genç köpeğin ağırlığını bul.
+evcil_hayvanlar_1,Her tip evcil hayvan için maksimum ağırlığı ve türü listele.
+evcil_hayvanlar_1,20 yaşından büyük öğrencilerin sahip olduğu evcil hayvan sayısını bul.
+evcil_hayvanlar_1,Kız öğrenciler tarafından kaç tane köpek yetiştiriliyor?
+evcil_hayvanlar_1,Kaç farklı evcil hayvan türü var?
+evcil_hayvanlar_1,Kedi veya köpek sahibi olan öğrencilerin ilk ismini bul.
+evcil_hayvanlar_1,Köpek ve kedisi olan öğrencilerin ismini bul.
+evcil_hayvanlar_1,Evcil kedisi olmayan öğrencilerin anadalı ve yaşı nelerdir?
+evcil_hayvanlar_1,Kedisi olmayan öğrencilerin öğrenci numarasını bul.
+evcil_hayvanlar_1,Evcil kedisi olmayan öğrencilerin numaraları nelerdir?
+evcil_hayvanlar_1,Köpeği olan ama kedisi olmayan bütün öğrencilerin ilk ismi nedir?
+evcil_hayvanlar_1,En genç evcil hayvanın türünü ve ağırlığını bul.
+evcil_hayvanlar_1,En genç evcil hayvanın türü ve ağırlığı nedir?
+evcil_hayvanlar_1,1 yaşından büyük olan bütün evcil hayvanların evcil hayvan numarası ve ağırlığını bul.
+evcil_hayvanlar_1,1 yaşından büyük bütün evcil hayvanların numarasını ve ağırlığı nelerdir?
+evcil_hayvanlar_1,Her evcil hayvan türünün ortalama ve maksimum yaşı nedir?
+evcil_hayvanlar_1,Her tür evcil hayvan için ortalama ağırlık nedir?
+evcil_hayvanlar_1,Evcil hayvana sahip öğrencilerin adları ve yaşlarını bul.
+evcil_hayvanlar_1,Evcil hayvana sahip öğrencilerin farklı ilk isimleri ve yaşları nelerdir?
+evcil_hayvanlar_1,Soyadı 'Smith' olan öğrencinin sahip olduğu evcil hayvanın evcil hayvan numarasını bul.
+evcil_hayvanlar_1,Evcil hayvanı olan öğrencilerin kaçar evcil hayvanı var? İsim yerine numaralarını listele.
+evcil_hayvanlar_1,Birden fazla evcil hayvana sahip öğrencinin ilk ismini ve cinsiyetini bul.
+evcil_hayvanlar_1,Birden fazla evcil hayvana sahip öğrencilerin ilk isimleri ve cinsiyetleri nelerdir?
+evcil_hayvanlar_1,Kedisi 3 yaşında olan öğrencinin soyadı nedir?
+evcil_hayvanlar_1,Evcil hayvana sahip olmayan öğrencilerin ortalama yaşını bul.
+araba_1,Kaç tane kıta var?
+araba_1,Kıta sayısı kaçtır?
+araba_1,"Her kıta için numarasını, ismini ve kaç tane ülkesi olduğunu listele."
+araba_1,Kaç tane ülke var?
+araba_1,"Her araba imalatçısı kaç tane model üretiyor? İmalatçının tam ismini, imalatçı numarasını ve ürettiği model sayısını listele."
+araba_1,"Her araba imalatçısının tam ismi, numarası ve ürettiği model sayısı nedir?"
+araba_1,Hangi model araba en az beygir güzüne sahip?
+araba_1,Ortalama ağırlığın altında ağırlığa sahip araba modelini bul.
+araba_1,1970 yılında araba üretmiş araba imalatçılarının ismini bul.
+araba_1,En erken yılda üretilen arabaların yapım ve üretim zamanlarını bul?
+araba_1,1980 sonrasında üretilen farklı araba modelleri nelerdir?
+araba_1,Her kıtada kaç araba imalatçısı var? Kıta ismi ve sayıyı listele.
+araba_1,En çok araba imalatçısının olduğu ülkenin ismi nedir?
+araba_1,Her imalatçı tarafından üretilen araba modeli sayısı ve her bir imalatçının kimliği ve ismi nedir?
+araba_1,AMC Hornet Sportabout modelinin ivmesi nedir?
+araba_1,Fransa'da kaç araba imalatçısı vardır?
+araba_1,ABD'de kaç tane araba modeli üretilmektedir?
+araba_1,4 silindirli araçların ortalama galon başı mili nedir?
+araba_1,1974'te üretilmiş ve 8 silindirli en küçük arabanın ağırlığı nedir?
+araba_1,İmalatçılar ve modeller nelerdir?
+araba_1,En az bir tane araba imalatçısına sahip ülkelerin isimleri ve numaraları nelerdir?
+araba_1,Beygir gücü 150'den büyük olan arabaların sayısı nedir?
+araba_1,Her yıl arabaların ortalama ağırlıkları nelerdir?
+araba_1,En az 3 araba imalatçısı olan Avrupa'daki ülkeler nelerdir?
+araba_1,3 silindirli araba modellerinin maksimum beygir gücü ve modeli nedir?
+araba_1,Hangi araba modeli en yüksek galon başına mile sahiptir?
+araba_1,1980 öncesindeki arabaların ortalama beygir gücü nedir?
+araba_1,Volvo model arabalar için ortalama motor hacmi nedir?
+araba_1,Farklı silindirler için en yüksek ivme nedir?
+araba_1,En çok farklı versiyonlara sahip marka hangisidir?
+araba_1,Kaç arabanın 4'ten fazla silindiri var?
+araba_1,1980'de kaç araba üretilmiştir?
+araba_1,American Motor Company tarafından üretilen araba modeli sayısı nedir?
+araba_1,3'ten fazla modeli olan bütün imalatçıların ismi ve imalatçı numarası nedir?
+araba_1,General Motors tarafından üretilen veya ağırlığı 3500'den fazla olan farklı modeller nelerdir?
+araba_1,Ağırlığı 3000'den az ve 4000'den fazla olmayan arabalar hangi yıllarda üretildi?
+araba_1,En yüksek ivmesi olan arabanın beygir gücü nedir?
+araba_1,"Bir volvo modeli için, en az ivmeli modelin kaç silindiri vardır?"
+araba_1,Beygir gücü en fazla olan arabadan daha fazla ivmeye sahip kaç araba vardır?
+araba_1,Kaç ülkenin 2'den fazla araba imalatçısı var?
+araba_1,6'dan fazla silindiri olan araba sayısı kaçtır?
+araba_1,4 silindirli arabalar arasında hangi markanın beygir gücü en fazladır?
+araba_1,En az beygir gücüne sahip olan araçlardan hangilerinin 3'ten fazla silindiri yoktur? Model numaralarını ve isimlerini listele.
+araba_1,Minimum beygir gücüne sahip olmayan arabaların arasından 4 silindirden az olanların model numaraları ve isimleri nelerdir?
+araba_1,1980'den önce üretilen veya 8 silindire sahip araçların maksimum galon başına mili nedir?
+araba_1,1980'den önce üretilen veya 8 silindiri olan arabaların maksimum galon başına mili nedir?
+araba_1,3500'den hafif olan ama Ford Motor Company tarafından üretilmemiş modeller hangileridir?
+araba_1,Araba imalatçısı olmayan ülkelerin isimleri nelerdir?
+araba_1,En az 2 model ve 3'ten fazla araba üreten araba imalatçılarının numaraları ve imalatçıları nedir?
+araba_1,3 taneden fazla araba imalatçısı olan veya 'fiat' modeli üreten ülkelerin numaraları ve isimleri nelerdir?
+uçuş_2,Jetblue Airways hangi ülkeye bağlıdır?
+uçuş_2,"""JetBlue Airways"" hava yolunun kısaltması nedir?"
+uçuş_2,ABD'deki hava yollarının isimleri ve kısaltmaları nedir?
+uçuş_2,Anthony şehrindeki havalimanı kodu ve ismini listele.
+uçuş_2,Kaç tane hava yolları vardır?
+uçuş_2,Havaalanı sayısını döndür.
+uçuş_2,Kaç uçuş var?
+uçuş_2,Hangi hava yolunun kısaltması 'UAL' idir?
+uçuş_2,ABD'de kaç tane hava yolu var?
+uçuş_2,Alton havaalanı hangi şehir ve ülkededir?
+uçuş_2,Alton havaalanı için olan şehir ve ülkeyi ver.
+uçuş_2,AKO' kodlu havalimanının ismini göster.
+uçuş_2,Aberdeen'deki havaalanlarının isimleri nelerdir?
+uçuş_2,APG'den kalkan uçuşların say.
+uçuş_2,Kaç uçuşun varışı ATO'dur?
+uçuş_2,Kaç uçuş Aberdeen'e varıyor?
+uçuş_2,Aberdeen'e varan uçuş sayısını döndür.
+uçuş_2,Aberdeen'den Ashley'e giden kaç uçuş vardır?
+uçuş_2,JetBlue Airways uçuşlarının sayısını ver.
+uçuş_2,ASY havaalanına varan United Airlines uçuşlarını say.
+uçuş_2,AHD havalimanından kalkan United Airlines uçuş sayısını göster.
+uçuş_2,Aberdeen'e varan United Airlines uçuşları sayısını say.
+uçuş_2,Hangi şehir en sık gidilen havaalanına sahiptir?
+uçuş_2,En fazla ayrılan uçuşa sahip şehir hangisidir?
+uçuş_2,En fazla uçuşa sahip havaalanının kodu nedir?
+uçuş_2,En az uçuş yapılan havaalanının kodunu ver.
+uçuş_2,Hangi hava yolu en çok uçuşu yapar?
+uçuş_2,En az uçuşa sahip hava yolunun kısaltmasını ve ülkesini bul?
+uçuş_2,Hangi hava yolları AHD havaalanından kalkan uçuşa sahiptir?
+uçuş_2,AHD varış havalimanına sahip hava yolları nelerdir?
+uçuş_2,APG ve CVO havaalanlarından kalkan uçuşların hava yolları hangileridir?
+uçuş_2,Hangi hava yollarının CVO'dan kalkışı var ama APG havaalanından yok?
+uçuş_2,Hangi hava yolları en az 10 uçuşa sahiptir?
+uçuş_2,200'den az uçuşu olan tüm hava yollarını bul.
+uçuş_2,United Airlines' hava yollarının uçuş numaraları nelerdir?
+uçuş_2,APG'den kalkan uçuş sayısını göster.
+uçuş_2,"""APG"" havaalanına varan uçuşların numaraları nelerdir?"
+uçuş_2,APG'ye inecek uçuşların uçuş numaralarını ver.
+uçuş_2,Aberdeen şehrinden kalkan uçuş sayısı nedir?
+uçuş_2,Aberdeen'e varan uçuş numaralarını göster.
+uçuş_2,Aberdeen veya Abilene'ye inen kaç tane uçuş vardır?
+uçuş_2,Hangi havaalanları kalkış ve varış uçuşları yoktur?
+eleman_işe_alım_değerlendirme,Kaç tane çalışan vardır?
+eleman_işe_alım_değerlendirme,Artan yaş sırasıyla çalışanların isimlerini listele.
+eleman_işe_alım_değerlendirme,Her şehir için eleman sayısını say.
+eleman_işe_alım_değerlendirme,Yaşı 30'dan küçük birden fazla çalışanı olan şehirleri bul.
+eleman_işe_alım_değerlendirme,Her konumdaki mağaza sayısını say.
+eleman_işe_alım_değerlendirme,En çok ürün satan mağazanın müdür ismi ve semtini bul.
+eleman_işe_alım_değerlendirme,Her mağaza için minimum ve maksimum ürün sayısı nedir?
+eleman_işe_alım_değerlendirme,"Azalan sırada ürün sayılarına göre bütün mağazaların isim, konum ve semtini döndür."
+eleman_işe_alım_değerlendirme,Ürün sayısı ortalama ürün sayısından fazla olan mağaza isimlerini bul.
+eleman_işe_alım_değerlendirme,Değerlendirme en fazla ödüllendirilen çalışanın ismini bulun.
+eleman_işe_alım_değerlendirme,En fazla tek seferlik bonusu almış elemanın ismini bul.
+eleman_işe_alım_değerlendirme,Hiç değerlendirme almamış elemanların isimleri nelerdir?
+eleman_işe_alım_değerlendirme,En fazla çalışana sahip mağazanın ismi nedir?
+eleman_işe_alım_değerlendirme,Eleman almayan mağazaların isimlerini bul.
+eleman_işe_alım_değerlendirme,Her mağaza için orada çalışan eleman sayısını ve mağaza ismini döndür.
+eleman_işe_alım_değerlendirme,Bütün değerlendirmeden çıkan toplam bonus nedir?
+eleman_işe_alım_değerlendirme,İşe alımdaki bütün bilgiler nelerdir?
+eleman_işe_alım_değerlendirme,Hangi semtin hem 3000 üründen az hem de 10000 üründen fazla mağazaları var?
+eleman_işe_alım_değerlendirme,Farklı mağaza konumlarını say.
+cre_Doküman_Şablon_İşletme,Doküman sayısını sayın.
+cre_Doküman_Şablon_İşletme,"Tüm dokümanlar için doküman numaraları, isimleri ve açıklamaları nelerdir?"
+cre_Doküman_Şablon_İşletme,Açıklamada 'w' harfine sahip dokümanların isimleri ve şablon kimlikleri nelerdir?
+cre_Doküman_Şablon_İşletme,Robbin CV isimli dokümanın doküman ve şablon numaralarını ile tanımını gösterin.
+cre_Doküman_Şablon_İşletme,Dokümanlar kaç farklı şablon kullanıyor?
+cre_Doküman_Şablon_İşletme,PPT şablon türünü kullanan dokümanları say.
+cre_Doküman_Şablon_İşletme,Her şablon için şablon numaralarını ve kaç dokümanda kullanıldığını göster.
+cre_Doküman_Şablon_İşletme,En çok kullanılan şablonun numarası ve tür kodu nedir?
+cre_Doküman_Şablon_İşletme,Birden fazla dokümanda kullanılan şablonların şablon numarası nedir?
+cre_Doküman_Şablon_İşletme,Hiçbir dokümanda kullanılmamış şablonların numaraları nelerdir?
+cre_Doküman_Şablon_İşletme,Kaç tane şablon var?
+cre_Doküman_Şablon_İşletme,"Şablonların şablon numaraları, versiyon sayıları ve tür kodları nelerdir?"
+cre_Doküman_Şablon_İşletme,Farklı şablon türü kodları nelerdir?
+cre_Doküman_Şablon_İşletme,Kodu PP veya PPT olan şablonların numaralarını döndür.
+cre_Doküman_Şablon_İşletme,CV tipindeki şablon sayısını say.
+cre_Doküman_Şablon_İşletme,Sürüm numarası 5'ten sonra olan şablonun sürüm numarası ve şablon türü kodu nedir?
+cre_Doküman_Şablon_İşletme,Tüm şablonlar için şablon tür kodunu ve şablon sayısını göster.
+cre_Doküman_Şablon_İşletme,En çok şablona sahip olan şablon türünü döndür.
+cre_Doküman_Şablon_İşletme,3'ten az şablona sahip şablon türleriin kodları nelerdir?
+cre_Doküman_Şablon_İşletme,En küçük sürüm numarası ve onun şablon tür kodu nedir?
+cre_Doküman_Şablon_İşletme,"""Data base"" isimli dokümanda kullanılan şablonun tür kodu nedir?"
+cre_Doküman_Şablon_İşletme,BK koduna sahip şablonları kullanan dokümanların isimleri nelerdir?
+cre_Doküman_Şablon_İşletme,"Farklı şablon türü kodları nelerdir, ve her tür kaç dokümanda kullanıldı?"
+cre_Doküman_Şablon_İşletme,Dokümanlarda en çok kullanılan şablon tipinin kodunu döndür.
+cre_Doküman_Şablon_İşletme,Hiçbir dokümanda kullanılmamış şablon türü kodlarını göster.
+cre_Doküman_Şablon_İşletme,Tüm şablon tür kodlarını ve açıklamalarını göster.
+cre_Doküman_Şablon_İşletme,AD kodlu şablon tür açıklamalarını döndür.
+cre_Doküman_Şablon_İşletme,Kitap' tanımlı şablon türünün tür kodunu döndür.
+cre_Doküman_Şablon_İşletme,Dokümanda kullanılmış olan şablonların farklı açıklamalarını döndür.
+cre_Doküman_Şablon_İşletme,Sunum' tanımlı şablon türünün şablon numaraları nelerdir?
+cre_Doküman_Şablon_İşletme,Paragraf sayısını sayın.
+cre_Doküman_Şablon_İşletme,Summer Show' isimli dökümanda kaç paragraf bulunuyor?
+cre_Doküman_Şablon_İşletme,Kore' metnine sahip olan paragrafın detayları nelerdir?
+cre_Doküman_Şablon_İşletme,Welcome to NY' başlıklı dokümanın paragraflarının numaraları ve yazıları nelerdir?
+cre_Doküman_Şablon_İşletme,Customer reviews' isimli doküman için paragraf yazıları nelerdir?
+cre_Doküman_Şablon_İşletme,Her dokümanın doküman numarasını ve paragraf sayısını gösterin. Doküman numarasına göre sıralayın.
+cre_Doküman_Şablon_İşletme,"Her dokümanın numarası ve isimleri, aynı zamanda paragraf sayıları nelerdir?"
+cre_Doküman_Şablon_İşletme,En az 2 paragrafa sahip olan dokümanların numaralarını listele.
+cre_Doküman_Şablon_İşletme,En fazla paragraf sayısına sahip doküman numarası ve ismi nedir?
+cre_Doküman_Şablon_İşletme,En az paragrafa sahip dokümanın numarası nedir?
+cre_Doküman_Şablon_İşletme,1 ile 2 arasında paragrafı olan dokümanın numarası nedir?
+cre_Doküman_Şablon_İşletme,Brezilya' ve 'İrlanda' paragraf yazısına sahip doküman numarasını gösterin.
+ders_öğret,Kaç tane öğretmen var?
+ders_öğret,Öğretmenlerin isimlerini artan yaş sırasına göre listele.
+ders_öğret,Öğretmenlerin yaş ve memleketleri nelerdir?
+ders_öğret,Memleketi 'Little Lever Urban District' olmayan öğretmenlerin isimlerini listele.
+ders_öğret,Yaşı 32 ya da 33 olan öğretmenlerin isimleri nelerdir?
+ders_öğret,En genç öğretmen nerelidir?
+ders_öğret,Her memleket için kaç tane öğretmen vardır?
+ders_öğret,Öğretmenler için en yaygın memleket nedir?
+ders_öğret,En az iki öğretmenin memleketi olan yerler nerelerdir?
+ders_öğret,Her öğretmenin ismi nedir ve hangi dersi öğretmektedirler?
+ders_öğret,Öğretmen isimlerinin alfabetik sırasıyla öğretmenlerin isimleri ve öğretecekleri dersler nelerdir?
+ders_öğret,Matematik dersi öğretenlerin isimleri nelerdir?
+ders_öğret,Öğretmen isimleri ve öğrettikleri ders sayısını göster.
+ders_öğret,En az iki der veren öğretmenlerin isimleri nelerdir?
+ders_öğret,Ders ayarlanmayan öğretmenlerin isimlerini göster.
+müze_ziyareti,30 yaşından küçük kaç tane ziyaretçi var?
+müze_ziyareti,"Üyelik seviyesi 4'ten fazla olan ziyaretçilerin isimlerini bul, ve sonuçları en yüksek seviyeden en düşük seviyeye doğru sırala."
+müze_ziyareti,Üyelik seviyesi 4'ten fazla olmayan ziyaretçilerin ortalama yaşı kaçtır?
+müze_ziyareti,Üyelik seviyesi 4'ten fazla olan ziyaretçilerin isimlerini bul ve en yaşlıdan gence doğru sırala.
+müze_ziyareti,En fazla personele sahip olan müzenin numarasını ve ismini bul.
+müze_ziyareti,2009'dan önce açılmış olan müzelerde çalışan personellerin ortalama sayısını bul.
+müze_ziyareti,Plaza Müzesi'nin açılış yılı ve personel sayısı nedir?
+müze_ziyareti,2010'den sonra açılmış bütün müzelerin minimumdan fazla personele sahip müzelerin isimlerini bul.
+müze_ziyareti,"Bazı müzeleri birden fazla ziyaret eden ziyaretçilerin numara, isim ve yaşlarını bul."
+müze_ziyareti,"Tüm müze biletlerine en çok parayı harcamış ziyaretçinin numarası, ismi ve üyelik seviyesi nedir?"
+müze_ziyareti,En fazla ziyaret edilen müzenin numarasını ve ismi ne?
+müze_ziyareti,Daha hiç ziyaretçisi bulunmayan müzenin ismi nedir?
+müze_ziyareti,Tek seferde en çok bilet almış ziyaretçinin ismini ve yaşını bul.
+müze_ziyareti,Bütün ziyaretlerde satın alınan ortalama ve maksimum bilet sayısı ne?
+müze_ziyareti,Üyelik seviyesi 1 olan ziyaretçilerin toplam bilet harcaması nedir?
+müze_ziyareti,2009'dan önce ve 2011'den sonra açılmış bir müzeyi ziyaret eden ziyaretçinin ismi nedir?
+müze_ziyareti,2010'dan sonra açılan hiçbir müzeyi gezmemiş ziyaretçi sayısını bul.
+müze_ziyareti,2013'ten sonra veya 2008'den önce kaç müze açılmıştır?
+ktb_1,Kaç tane oyuncu var?
+ktb_1,Maç sayısını say.
+ktb_1,ABD'li oyuncuların isimleri ve doğum tarihleri nelerdir?
+ktb_1,Bütün maçların kaybeden ve kazananların yaş ortalamasını bul.
+ktb_1,Bütün maçlardaki kazananların ortalama sıralamasını bul.
+ktb_1,Bütün maçlardaki kaybedenlerden en büyük sıralamayı bul.
+ktb_1,Oyuncular kaç farklı ülkeden gelmektedir?
+ktb_1,Farklı kaybeden isim sayısını bul.
+ktb_1,10 maçtan fazla maça sahip turnuvaların isimlerini bul.
+ktb_1,2013 ve 2016'da kazanmış oyuncuların isimleri nelerdir?
+ktb_1,2013 veya 2016'da oynanmış kaç tane maç var?
+ktb_1,WTA Şampiyonaları ve Avustralya Açık turnuvalarının ikisini de kazanmış oyuncuların ülke kodu ve ilk ismi nelerdir?
+ktb_1,En yaşlı oyuncunun ilk ismi ve ülke kodu nedir?
+ktb_1,Tüm oyuncuların isimleri ve soyisimlerini listele.
+ktb_1,"Doğum tarihine göre, solak oyuncuların isim ve soyisimlerini sırala."
+ktb_1,En fazla tura sahip oyuncunun ismi ve ülke kodu nedir?
+ktb_1,En fazla maç olan yılı bul.
+ktb_1,En çok maç kazanan oyuncunun ismi ve sıra puanı nedir?
+ktb_1,Avustralya Açık'ta yarışmış en fazla sıra puanına sahip kazananın ismi nedir?
+ktb_1,En fazla dakika oynayan kaybeden ve kazananın isimlerini bul.
+ktb_1,Her oyuncunun ortalama sıralaması ve ismi nelerdir?
+ktb_1,Her oyuncunun toplam sıralama puanını ve isimlerini bul.
+ktb_1,Her ülkede kaç tane oyuncu var?
+ktb_1,En çok oyuncusu olan ülkenin kodu nedir?
+ktb_1,50'den fazla oyuncuya sahip ülkelerin kodlarını bul.
+ktb_1,Her sıralama tarihi için toplam tur sayısını bul.
+ktb_1,Her yılda kaç maç yapılmıştır?
+ktb_1,Bütün maçlar arasındaki en genç 3 kazananın ismini ve sıralamasını bul.
+ktb_1,Kaç farklı kazanan hem WTA Şampiyonası'na katılmıştır hem de solaktır?
+ktb_1,WTA Championships'e katılmış solak kazananların sayısını bul.
+ktb_1,"Bütün maçlar arasında en fazla sıra puanına sahip kazanın ismini, ülke kodunu ve doğum tarihini bul."
+ktb_1,"Bütün maçlar arasında en çok sıra puana sahip olan kazananın ismi, ülke kodu ve doğum tarihi nedir?"
+ktb_1,Her el türüne göre kaç tane oyuncu vardır?
+muharebe_ölüm,Kaç gemi 'Zapt edildi'?
+muharebe_ölüm,İsimleri azalan alfabetik sıraya göre sıralanmış olarak isim ve tonajı listele.
+muharebe_ölüm,"Her muharebenin ismini, tarihini ve sonucunu listele."
+muharebe_ölüm,Maksimum ve minimum ölü sayısı nedir?
+muharebe_ölüm,Her sefer meydana gelen yaralanmaların ortalama sayısı nedir?
+muharebe_ölüm,t' tonajına sahip geminin sebep olduğu ölüm ve yaralanma durumları nelerdir?
+muharebe_ölüm,Bulgar komutanın 'Boril' olmadığı muharebelerin isimleri ve sonuçları nelerdir?
+muharebe_ölüm,Brik' türü gemilerin kaybedildiği farklı muharebelerin numaraları ve isimleri nelerdir?
+muharebe_ölüm,10'dan fazla kişi öldürmüş muharebelerin numaraları ve isimleri nelerdir?
+muharebe_ölüm,En fazla yaralanmaya sebebiyet veren geminin numarası nedir?
+muharebe_ölüm,Bulgar komutan 'Kaloyan' ve latin komutan 'I. Baudouin' arasında gerçekleşmiş farklı muhaberenin ismi nedir?
+muharebe_ölüm,Muharebelerde kaç farklı sonuç vardır?
+muharebe_ölüm,Kaç muharebede tonajı '225' olan hiçbir gemi kaybedilmedi?
+muharebe_ölüm,HMS Atalanta' ve 'Lettice' isimli gemilerin kaybedildiği muhaberenin ismini ve tarihini listele.
+muharebe_ölüm,"Manş Denizi' içindeki gemi olmayan muharebelerin isimlerini, sonuçlarını ve Bulgar komutanlarını göster."
+muharebe_ölüm,İçinde 'Doğu' yazısı geçen ölüm olaylarının notları nelerdir?
+öğrenci_transkript_takip,Bütün adreslerin ilk ve ikinci satırı nelerdir?
+öğrenci_transkript_takip,Kaç tane ders var?
+öğrenci_transkript_takip,Matematik dersi nasıl açıklanmaktadır?
+öğrenci_transkript_takip,Port Chelsea'nin posta kodu nedir?
+öğrenci_transkript_takip,Hangi departmanlar en fazla lisansa sahip? Departman isimlerini ve numaralarını listele.
+öğrenci_transkript_takip,En çok lisansa sahip departmanın ismi ve numarası nedir?
+öğrenci_transkript_takip,Kaç farklı departman lisans programı sağlıyor?
+öğrenci_transkript_takip,Kaç farklı lisans sunulmaktadır?
+öğrenci_transkript_takip,Mühendislik departmanı kaç lisans programı sağlıyor?
+öğrenci_transkript_takip,Mühendislik departmanının kaç tane lisans programı var?
+öğrenci_transkript_takip,Bütün dalların isimleri ve açıklamaları nelerdir?
+öğrenci_transkript_takip,En fazla 2 dala sahip derslerin isimleri ve numaraları nelerdir?
+öğrenci_transkript_takip,Ters alfabetik sırada dalların isimleri nelerdir?
+öğrenci_transkript_takip,En fazla öğrencinin kaydolduğu sömestirin ismi ve nosu nedir?
+öğrenci_transkript_takip,Bilgisayar substring'ini içeren isme sahip departmanın açıklaması nedir?
+öğrenci_transkript_takip,"Kim bir sömestirde 2 lisans programına kaydolmuştur? İlk ismi, orta ismi ve soyismini ve numarasını listele."
+öğrenci_transkript_takip,"Lisans programına katılanların ilk, orta ve soyisimleri nelerdir?"
+öğrenci_transkript_takip,En çok öğrencinin kayıt olduğu program türünü bul.
+öğrenci_transkript_takip,En çok öğrencinin kayıt olduğu lisansın program numarası ve özeti nedir?
+öğrenci_transkript_takip,"Herhangi bir programa en fazla kaydolan öğrencinin ilk, orta ismi, soyismi, numarası ve kayıt sayısı nedir?"
+öğrenci_transkript_takip,Hiçbir öğrencinin kaydolmadığı sömestrin ismi nedir?
+öğrenci_transkript_takip,Herhangi bir öğrencinin kaydolduğu ders isimleri nelerdir?
+öğrenci_transkript_takip,En fazla kayda sahip dersin ismi nedir?
+öğrenci_transkript_takip,North Carolina'da yaşayıp herhangi bir lisansa kaydolmamış öğrencilerin soyisimleri nelerdir?
+öğrenci_transkript_takip,En az 2 dersin listelendiği transkriptin tarihi ve numarası nedir?
+öğrenci_transkript_takip,Timmothy Ward'ın telefon numarası nedir?
+öğrenci_transkript_takip,"İlk kaydolan öğrencinin ilk ismi, orta ismi ve soyismi nelerdir?"
+öğrenci_transkript_takip,"Okuldan ilk mezun olanın ilk, ikinci ve soyismi nedir?"
+öğrenci_transkript_takip,Kalıcı adresi şimdiki adresinden farklı olan öğrencinin ilk ismi nedir?
+öğrenci_transkript_takip,"En fazla öğrenciye sahip adresin numarası, birinci ve ikinci satırları nelerdir?"
+öğrenci_transkript_takip,Ortalama transkript tarihi nedir?
+öğrenci_transkript_takip,İlk transkript ne zaman yayınlanmıştır? Tarihi ve detayları listele.
+öğrenci_transkript_takip,Kaç tane transkript yayınlandı?
+öğrenci_transkript_takip,Son transkript ne zaman yayınlandı?
+öğrenci_transkript_takip,Bir dersin en çok farklı transkripte gösterilme sayısı ve bu dersin kayıt kimliği nedir?
+öğrenci_transkript_takip,En az sonuca sahip transkriptin tarihi ve numarası nedir?
+öğrenci_transkript_takip,Hem doktora hem de lisans öğrencilerinin kaydolduğu sömestrı bul.
+öğrenci_transkript_takip,Öğrencilerin yaşadığı kaç farklı adres vardır?
+öğrenci_transkript_takip,Bütün öğrenci detaylarını ters sözlük sıralaması ile listele.
+öğrenci_transkript_takip,h dalını açıkla.
+öğrenci_transkript_takip,Temelli olarak Haiti'de yaşayan veya telefon numarası 09700166582 olan öğrencilerin ilk isimlerini bul.
+tvprogramı,Bütün çizgi filmlerin başlıklarını alfabetik sırayla listele.
+tvprogramı,"""Ben Jones"" tarafından yönetilmiş bütün çizgi filmleri listele."
+tvprogramı,"Kaç tane çizgi dizi ""Joseph Kuhr"" tarafından yazılmıştır?"
+tvprogramı,Bütün çizgi film başlıklarını ve yönetmenlerini yayın tarihine göre listele.
+tvprogramı,Ben Jones veya Brandon Vietti tarafından yönetilmiş bütün çizgi filmlerin başlıkları nelerdir?
+tvprogramı,En fazla televizyon kanalına sahip ülke nedir ve kaç kanalı vardır?
+tvprogramı,Televizyon kanalı tablosunda kaç farklı seri ve içerik listelenmiştir?
+tvprogramı,Sky Radio dizisinin içeriği nedir?
+tvprogramı,"Dizi ismi ""Sky Radio"" olan televizyon kanalı paket seçeneği nedir?"
+tvprogramı,Kaç televizyon kanalı İngilizce dilini kullanmaktadır?
+tvprogramı,Televizyon kanalları tarafından en az kullanılan dil hangisidir ve kaç tane kanal kullanıyor?
+tvprogramı,"Her dil için, o dili kullanan televizyon kanalı sayısını listele."
+tvprogramı,"""The Rise of the Blue Beetle"" çizgi dizisini gösteren televizyon kanallarının dizi ismi nedir?"
+tvprogramı,"""Sky Radio"" ismiyle televizyon kanalına çıkan tüm çizgi filmlerin başlıklarını listele."
+tvprogramı,Puana göre sıralanmış şekilde tüm bölümler nelerdir?
+tvprogramı,Televizyon serileri tablosunda en yüksek puanlı 3 bölüm ve bölümlerin puanları nelerdir?
+tvprogramı,Televizyon serilerinin minimum ve maksimum payı nedir?
+tvprogramı,"""A Love of a Lifetime"" ne zaman yayınlandı?"
+tvprogramı,"""A Love of a Lifetime"" bölümünün haftalık sırası nedir?"
+tvprogramı,"""A Love of a Lifetime"" bölümüne sahip dizinin ismi nedir?"
+tvprogramı,"""Sky Radio"" isimli dizinin bölümü nedir?"
+tvprogramı,Her yönetmen kaç çizgi dizi yaratmıştır?
+tvprogramı,En yeni çizgi filmin prodüksiyon kodu ve kanalı nedir?
+tvprogramı,Yüksek çözünürlüklü televizyona sahip televizyon kanallarının paket seçeneğini ve dizi ismini bul.
+tvprogramı,Todd Casey tarafından yazılmış çizgi dizilere sahip ülkeler hangileridir?
+tvprogramı,Todd Casey tarafından yazılan çizgi film hangi ülkelerin televizyon kanallarında yayınlanmıyor?
+tvprogramı,Ben Jones ve Michael Chang tarafından yönetilen bazı çizgi dizileri oynayan televizyon programının dizi ismini ve ülkesini bul.
+tvprogramı,İngilizce kullanmayan televizyon kanallarının piksel çerçeve oranlarını ve ülkelerini bul.
+tvprogramı,İkiden fazla TV kanalı olan tüm TV kanallarının numaraları nelerdir?
+tvprogramı,Ben Jones tarafından yönetilmemiş çizgi dizileri oynatan televizyon kanallarının numarasını bul.
+tvprogramı,Ben Jones tarafından yönetilmemiş çizgi filmleri yayınlayan televizyon kanallarının paket seçeneklerini bul.
+poker_oyuncusu,Kaç tane poker oyuncusu var?
+poker_oyuncusu,Azalan sırada poker oyuncularının kazançlarını listele.
+poker_oyuncusu,Poker oyuncuları tarafından yapılan son masa ve en iyi bitişleri listele.
+poker_oyuncusu,Bütün poker oyuncularının ortalama kazancı nedir?
+poker_oyuncusu,En yüksek kazanca sahip poker oyuncusunun para kademesi nedir?
+poker_oyuncusu,200000'den az kazanca sahip bütün poker oyuncularının maksimum son masasını döndür.
+poker_oyuncusu,Poker oyuncularının isimleri nelerdir?
+poker_oyuncusu,300000'den fazla kazancı olan poker oyuncularının isimlerini ver.
+poker_oyuncusu,"Yaptıkları son masaya göre artan sırada, poker oyuncularının isimleri nelerdir?"
+poker_oyuncusu,En az kazanca sahip olan poker oyuncusunun doğum tarihi nedir?
+poker_oyuncusu,En uzun poker oyuncusunun para kademesi nedir?
+poker_oyuncusu,200'den uzun poker oyuncularının ortalama kazancını ver.
+poker_oyuncusu,Kazançları azalan sırada poker oyuncularının isimlerini döndür.
+poker_oyuncusu,Her milletten kaç insan var?
+poker_oyuncusu,Kişilerin en sık milliyeti nedir?
+poker_oyuncusu,En az iki kişinin olduğu milliyetler nelerdir?
+poker_oyuncusu,İsme göre alfabetik sırada kişilerin isimleri ve doğum tarihleri nedir?
+poker_oyuncusu,Rusya'dan olmayan insanların isimleri nelerdir?
+poker_oyuncusu,Poker oynamayan kişilerin isimleri nelerdir?
+poker_oyuncusu,Farklı uyrukları say.
+seçmen_1,Kaç tane eyalet var?
+seçmen_1,Yarışmacı ismine göre azalan sırada yarışmacı numaralarını ve isimlerini listele.
+seçmen_1,"Oy numaralarını, telefon numaralarını ve oyların eyaletlerini listele."
+seçmen_1,Alan kodlarının maksimum ve minimum değerleri nelerdir?
+seçmen_1,CA' eyaletinde oluşturulmuş en son oyun tarihi nedir?
+seçmen_1,İsmi 'Jessie Alloway' olmayan adayların isimleri nelerdir?
+seçmen_1,Bütün oylar için farklı eyaletler ve oluşturulma zamanı nelerdir?
+seçmen_1,En az iki oya sahip yarışmacıların numaraları ve isimleri nelerdir?
+seçmen_1,En az oy alan adayın aday numarası ve ismi nedir?
+seçmen_1,NY' veya 'CA' eyaletindeki oy sayısı nedir?
+seçmen_1,Kaç yarışmacıya oy verilmemiştir?
+seçmen_1,En fazla oy verilen yerin alan kodu nedir?
+seçmen_1,"Tabatha Gehling' isimli aday için olan oyların oluşturulma tarihleri, eyaletleri ve telefon numaraları nelerdir?"
+seçmen_1,Yarışmacı 'Tabatha Gehling' ve 'Kelly Clauss'un ikisine de oy verenlerin alan kodlarını listele.
+seçmen_1,İsmi 'Al' içeren adayların isimlerini döndür.
+dünya_1,1950'den sonra kurulmuş ülkelerin isimlerini ver.
+dünya_1,Hükûmet biçimi cumhuriyet olan kaç ülke var?
+dünya_1,Karayipler bölgesindeki ülkelerin toplam yüzey alanı nedir?
+dünya_1,Angola hangi kıtada bulunuyor?
+dünya_1,Kabul şehri nerededir?
+dünya_1,Aruba'da en çok konuşulan dil nedir?
+dünya_1,Brezilya'da nüfus ve ortalama yaşam süresi nedir?
+dünya_1,Angola'nın bölgesi ve nüfusu nedir?
+dünya_1,Orta Afrika bölgesindeki ülkelerin ortalama yaşam süresi nedir?
+dünya_1,Asya'da ortalama yaşam süresi en az olan ülkenin ismi nedir?
+dünya_1,Asya kıtasındaki toplam nüfus ve maksimum gayrisafi milli hasıla nedir?
+dünya_1,Afrika'daki cumhuriyetlerin ortalama yaşam süresi nedir?
+dünya_1,Asya ve Avrupa kıtasının toplam yüzey alanı nedir?
+dünya_1,Gelderland semtinde kaç kişi yaşıyor?
+dünya_1,Hükûmeti ABD toprağı olan bütün ülkelerin gayrisafi milli hasılaları ve toplam nüfusu nelerdir?
+dünya_1,Dünyada kaç tane benzersiz dil konuşuluyor?
+dünya_1,Afrika'da kaç tip hükümet vardır?
+dünya_1,Aruba'da kaç dil konuşuluyor?
+dünya_1,Afganistan'ın kaç tane resmi dili mevcuttur?
+dünya_1,En çok dili kullanan ülkenin ismi nedir?
+dünya_1,Hangi kıta en fazla dili konuşur?
+dünya_1,Kaç tane ülke hem İngilizce hem de Felemenkçe konuşuyor?
+dünya_1,Hem İngilizce hem de Fransızca konuşan ülkelerin isimlerini ver.
+dünya_1,Resmi dilleri İngilizce ve Fransızca olan ülkelerin isimlerini ver.
+dünya_1,Kaç kıta Çince konuşmaktadır?
+dünya_1,Hangi bölgelerde Felemenkçe ve İngilizce konuşuluyor?
+dünya_1,İngilizce veya Felemenkçe'nin resmi dil olduğu ülkeler nelerdir?
+dünya_1,Hangi ülkelerim resmi dili ya İngilizce ya da Felemenkçe'dir?
+dünya_1,Asya kıtasında en popüler olan dil hangisidir?
+dünya_1,Hangi diller yalnızca cumhuriyet ile yönetilen tek bir ülkede konuşulmaktadır?
+dünya_1,İngilizce konuşan en kalabalık şehir nedir?
+dünya_1,"Toprağa göre en büyük Asya ülkesinin ismi, nüfusu ve ortalama yaşam süresi nelerdir?"
+dünya_1,İngilizce'nin resmi dil olmadığı ülkelerdeki tahmini yaşam süresini getir.
+dünya_1,İngilizce konuşmayan ülkelerde kaç kişi yaşıyor?
+dünya_1,Devlet başkanının ismi Beatrix olan ülkenin resmi dili nedir?
+dünya_1,1930'dan önce kurulmuş ülkelerin toplam farklı resmi dil sayısı nedir?
+dünya_1,Hangi ülkeler Avrupa'daki herhangi bir ülkeden daha büyük alana sahip?
+dünya_1,Asya'daki herhangi bir ülkeden daha az nüfusa sahip Afrika ülkeleri nelerdir?
+dünya_1,Hangi Asya ülkeleri Afrika'daki herhangi bir ülkeden daha fazla nüfusa sahiptir?
+dünya_1,Afrika'daki herhangi bir ülkeden daha fazla nüfusa sahip Asya ülkeleri nelerdir?
+dünya_1,İngilizce konuşmayan ülkelerin ülke kodunu döndür.
+dünya_1,İnsanları İngilizce konuşmayan ülkelerin ülke kodları nelerdir?
+dünya_1,İngilizce konuşmayan ve cumhuriyet ile yönetilmeyen ülkelerin kodları nelerdir?
+dünya_1,Avrupa'da İngilizcenin resmi dil olmadığı şehirler nelerdir?
+dünya_1,Hangi benzersiz şehirler Çincenin resmi dil olduğu Asya ülkelerindedir?
+dünya_1,"En az nüfusa sahip ülkenin ismi, bağımsızlık yılı ve yüzey alanı nedir?"
+dünya_1,"En fazla alana sahip ülkenin ismini, nüfusunu ve başkanını ver."
+dünya_1,En az 3 dil konuşulan her ülke için ülke ismini ve konuşulan dil sayısını döndür.
+dünya_1,Her semtteki kaç şehrin nüfusu bütün şehirler arasında ortalamadan yüksektir?
+dünya_1,Ortalama yaşam süresinin 72'den fazla olduğu her yönetim biçiminin ismini ve toplam nüfusunu bul.
+dünya_1,Tahmini yaşam süresi 72'den az olan kıtaların tahmini yaşam sürelerini ve toplam nüfusunu bul.
+dünya_1,En büyük yüzey alanlı 5 ülkenin isimleri ve alanları nelerdir?
+dünya_1,En kalabalık 3 ülkenin isimlerini döndür.
+dünya_1,Nüfusu en az olan 3 ülkenin isimleri nelerdir?
+dünya_1,Asya'da kaç ülke vardır?
+dünya_1,Avrupa kıtasında olan ve nüfusu 80000 olan ülkelerin isimlerini ver.
+dünya_1,Yüzey alanı 3000'den büyük olup Kuzey Amerika'da bulunan ülkelerin toplam nüfusu ve ortalama yüzey alanı nedir?
+dünya_1,Nüfusu 16000 ile 900000 arasında olan şehirler nelerdir?
+dünya_1,En çok ülkede konuşulan dili göster.
+dünya_1,Her ülke  için yüzdelik olarak en fazla konuşulan dil nedir?
+dünya_1,İspanyolcayı konuşan nüfusun en çok olduğu ülke sayısı nedir?
+dünya_1,Ağırlıklı olarak İspanyolca konuşulan ülkelerin kodunu döndür.
+orkestra,Kaç tane orkestra şefi var?
+orkestra,Yaşlarına göre sıralanmış olarak orkestra şeflerinin isimleri nelerdir?
+orkestra,ABD' uyruklu olmayan orkestra şeflerinin isimleri nelerdir?
+orkestra,Kuruldukları yıllara göre azalacak sırada orkestraların kayıt şirketleri nelerdir?
+orkestra,Gösterilerin ortalama katılımı nedir?
+orkestra,Performans türü 'Canlı final' olmayan performansların maksimum ve minimum paylarını döndür.
+orkestra,Orkestra şeflerinin kaç farklı uyruğu vardır?
+orkestra,Çalışma yıllarına göre orkestra şeflerinin isimlerini listele.
+orkestra,En çok yıl çalışmış orkestra şefinin ismini listele.
+orkestra,Orkestra şeflerinin isimleri ve yönettikleri orkestralar nelerdir?
+orkestra,Birden fazla orkestrayı yönetmiş orkestra şeflerinin isimlerini göster.
+orkestra,En fazla orkestrayı yönetmiş orkestra şefinin ismini göster.
+orkestra,2008'den sonra orkestra yönetmiş orkestra şeflerinin isimleri nelerdir?
+orkestra,Her kayıt şirketi kaç tane orkestrayı yönetiyor?
+orkestra,Lütfen orkestra sayısına göre artacak şekilde sıralanmış orkestraların kayıt şeklini göster.
+orkestra,En fazla orkestra tarafından kullanılmış kayıt şirketi nedir?
+orkestra,Hiçibr performans gerçekleştirmemiş orkestralar nelerdir?
+orkestra,2003'den önce ve sonra bulunmuş orkestralar tarafından paylaşılan kayıt şirketlerini göster.
+orkestra,Kayıt formatı CD veya DVD olan orkestraların sayısını say.
+orkestra,Birden fazla gösteri yapmış orkestraların kurulduğu yılları göster.
+ağ_1,Lise öğrencilerini say.
+ağ_1,Her lise öğrencisinin isimleri ve sınıfları nelerdir?
+ağ_1,Lise öğrencisinin sınıfı nedir?
+ağ_1,Kyle hangi sınıftadır?
+ağ_1,10'uncu sınıftaki bütün lise öğrencilerinin isimleri nelerdir?
+ağ_1,10'uncu sınıftaki bütün lise öğrencilerinin isimleri nelerdir?
+ağ_1,Kyle'ın numarası nedir?
+ağ_1,9 veya 10. sınıfta olan lise öğrencilerini say.
+ağ_1,Her sınıf için lise öğrencisi sayısını göster.
+ağ_1,Her sınıfta kaç tane lise öğrencisi vardır?
+ağ_1,En çok lise öğrencisine sahip sınıfı döndür.
+ağ_1,En az 4 öğrenciye sahip bütün sınıfları göster.
+ağ_1,Her öğrenci kaç tane arkadaşa sahiptir?
+ağ_1,Lise öğrencilerinin isimlerini ve arkadaş sayılarını göster.
+ağ_1,En fazla arkadaşa sahip lise öğrencisinin ismi nedir?
+ağ_1,En az 3 arkadaşı olan lise öğrencilerinin isimlerini göster.
+ağ_1,Lise öğrencisi Kyle'ın arkadaşlarının isimlerini döndür.
+ağ_1,Kyle'ın arkadaş sayısını say.
+ağ_1,Arkadaşı olmayan lise öğrencilerinin numaraları nelerdir?
+ağ_1,Arkadaşı olmayan öğrencilerin isimleri nelerdir?
+ağ_1,Hem arkadaşa sahip hem de beğenilen öğrencilerin numaraları nelerdir?
+ağ_1,Hem arkadaşları olan hem de beğenilen öğrencilerin isimleri nelerdir?
+ağ_1,Her öğrenci numarası için beğeni sayısını say.
+ağ_1,Beğenilen öğrencilerin isimlerini ve kaç kere beğenildiklerini göster.
+ağ_1,En fazla beğeniye sahip öğrencinin ismini ver.
+ağ_1,En az 2 beğenisi olan öğrencilerin isimlerini göster.
+ağ_1,Sınıfı en az 5 veya en az 2 arkadaşı olan lise öğrencilerinin isimleri nelerdir?
+ağ_1,Kyle'ın kaç ne beğenisi var?
+ağ_1,Arkadaşı olan tüm öğrencilerin ortalama sınıfını bul.
+ağ_1,Arkadaşı olmayan öğrencilerin minimum sınıfını bul.
+köpek_kulübeleri,Sahiplerin ve profesyonellerin yaşadığı eyaletleri bul.
+köpek_kulübeleri,Tedavi görmüş köpeklerin ortalama yaşı nedir?
+köpek_kulübeleri,"Indiana'da yaşayan veya 2'den fazla tedavi yapmış olan profesyonellerin numarası, soyismi ve telefon numarasını bul."
+köpek_kulübeleri,Sahibin tedavisi için 1000'den fazla harcama yapmadığı köpeklerin isimleri neler?
+köpek_kulübeleri,Profesyoneller veya sahipler için kullanılan fakat köpek ismi olarak kullanılmayan isimleri bul.
+köpek_kulübeleri,"Herhangi bir tedavi yapmamış olan profesyonellerin numarasını, rolünü ve eposta adresini ver."
+köpek_kulübeleri,"En fazla köpeğe sahip kişinin numarasını, ismini ve soyismini döndür."
+köpek_kulübeleri,"İki veya daha fazla tedavi gerçekleştirmiş profesyonellerin numarası, rolü ve ismi nelerdir?"
+köpek_kulübeleri,En fazla köpeğin bulunduğu cinsin ismi nedir?
+köpek_kulübeleri,Kendi köpeğinin tedavisi için en çok ödemiş sahip hangisidir? Sahip numarasını ve soyadını listele.
+köpek_kulübeleri,Toplam maliyeti en az olan tedavinin açıklamasını ver.
+köpek_kulübeleri,Köpekleri için en çok para harcayan sahibin sahip numarasını ve posta kodunu bul.
+köpek_kulübeleri,İki veya daha fazla tedavi yapmış profesyonellerin numaralarını ve telefon numaralarını göster.
+köpek_kulübeleri,Ortalamanın altında maliyetle tedavi yapmış profesyonellerin isimleri ve soyisimleri nelerdir?
+köpek_kulübeleri,Tedavilerin tarihi ve tedaviyi yapmış profesyonellerin isimleri nelerdir?
+köpek_kulübeleri,Her tedavinin maliyeti ve açıklaması nelerdir?
+köpek_kulübeleri,"Her sahibin ismi, soyismi ve köpeğinin boyutu nedir?"
+köpek_kulübeleri,Sahiplerin ve köpeklerinin ismi nelerdir?
+köpek_kulübeleri,En nadir köpek cinsinin isimlerini ve tedavi tarihlerini listele.
+köpek_kulübeleri,Hangi köpeklerin sahipleri Virginia'da yaşıyor? Sahibin ve köpeğin ismini listele.
+köpek_kulübeleri,Tedavi yapılmış köpeklerin varış ve ayrılış tarihlerini bul.
+köpek_kulübeleri,En genç köpeğin sahibinin soyismini listele.
+köpek_kulübeleri,Hawaii ya da Winsconsin'de yaşayan profesyonellerin eposta adreslerii listele.
+köpek_kulübeleri,Bütün köpeklerin varış ve ayrılış tarihleri nelerdir?
+köpek_kulübeleri,Kaç tane köpek herhangi bir tedavi geçirdi?
+köpek_kulübeleri,"Kaç profesyonel, köpek tedavi etmiştir?"
+köpek_kulübeleri,"West' kelimesini içeren bir şehirde yaşayan profesyonellerin rolünü, sokağını, şehrini ve eyaletini bul."
+köpek_kulübeleri,"North' substring'ini içeren eyalette yaşayan sahipler hangileridir? İsmini, soyismini ve epostasını listele."
+köpek_kulübeleri,Kaç köpeğin yaş ortalamanın altındadır?
+köpek_kulübeleri,En son tedavinin masrafı nedir?
+köpek_kulübeleri,Kaç tane köpek hiç tedavi geçirmedi?
+köpek_kulübeleri,Kaç sahibin geçici süreliğine köpeği yok?
+köpek_kulübeleri,Hiçbir köpeğe tedavi yapmamış profesyonel sayısını bul.
+köpek_kulübeleri,"Terk edilmiş köpeklerin isimlerini, yaşlarını ve ağırlıklarını listele. 1 evet, 0 ise hayır anlamına geliyor."
+köpek_kulübeleri,Köpeklerin ortalama yaşı kaçtır?
+köpek_kulübeleri,En yaşlı köpeğin yaşı nedir?
+köpek_kulübeleri,Her masraf türünü ve miktarını sırala.
+köpek_kulübeleri,En pahalı masraf türü ne kadar tutuyor?
+köpek_kulübeleri,"Her profesyonelin eposta adresi, telefon numarası ve ev telefonu numarası nedir?"
+köpek_kulübeleri,Köpeklerin farklı cins ve boyut türü kombinasyonlarını bul.
+köpek_kulübeleri,Her profesyonelin ismi ve gerçekleştirdikleri tedavinin açıklaması nelerdir?
+şarkıcı,Kaç tane şarkıcı var?
+şarkıcı,Artan öz varlıklarına göre şarkıcıların isimleri nelerdir?
+şarkıcı,Şarkıcıların doğum yılları ve vatandaşlıkları nelerdir?
+şarkıcı,Fransa' vatandaşı olmayan şarkıcıların isimlerini sırala.
+şarkıcı,1948 veya 1948'da doğmuş olan şarkıcıların isimlerini göster.
+şarkıcı,En değerli şarkıcının ismi nedir?
+şarkıcı,Her vatandaşlık için o ülkeden kaç şarkıcı var?
+şarkıcı,En yaygın şarkıcı vatandışlığı nedir?
+şarkıcı,Her vatandaşlık için maksimum öz varlık nedir?
+şarkıcı,Şarkı ve şarkıcı isimleri nelerdir?
+şarkıcı,300000'den fazla satış yapan şarkıcıların farklı isimleri nelerdir?
+şarkıcı,Birden fazla şarkısı olan şarkıcıların isimleri nelerdir?
+şarkıcı,Her şarkıcı ismi için şarkılarının toplam satışı kaçtır?
+şarkıcı,Hiçibr şarkısı olmayan şarkıcıların isimlerini listele.
+şarkıcı,Doğum yılı 1945'ten önce ve 1955'ten sonra olan şarkıcıların vatandaşlıklarını göster.
+gayrimenkuller,Toplamda kaç farklı mevcut özellik vardır?
+gayrimenkuller,Aircon'un özellik türü ismi nedir?
+gayrimenkuller,O koda ait olan mülklerin mülk türü açıklamalarını göster.
+gayrimenkuller,1'den fazla odaya sahip evlerin veya apartmanların mülklerinin isimleri nelerdir?

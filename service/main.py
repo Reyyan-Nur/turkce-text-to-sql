@@ -37,7 +37,7 @@ model_cagir("qwen", "test", "CREATE TABLE t (x INT);")  # ısınma: qwen'i gpu'y
 app = FastAPI(title="Maliyet Duyarlı Türkçe Text-to-SQL")
 # veritabanı -> örnek sorular (öneriler için dev setinden)
 ORNEKLER = {}
-with open(KOK / "router/veri/dev.csv", encoding="utf-8") as f:
+with open(KOK / "service/ornekler.csv", encoding="utf-8") as f:  # her sql için tek soru (eval/ornek_sec.py)
     for satir in csv.DictReader(f):
         ORNEKLER.setdefault(satir["db_id"], []).append(satir["soru"])
 
